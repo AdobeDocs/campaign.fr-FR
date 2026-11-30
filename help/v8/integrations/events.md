@@ -248,7 +248,7 @@ Les événements peuvent être affichés avec un formulaire simple basé sur le 
 
 >[!NOTE]
 >
->Le nœud d’événement de pipeline n’est pas natif et doit être ajouté, de même que le formulaire associé doit être créé dans Campaign. Ces opérations sont limitées aux utilisateurs experts uniquement. Pour plus d’informations, consultez la section [Modification des formulaires](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
+>Le nœud d’événement de pipeline n’est pas natif et doit être ajouté, de même que le formulaire associé doit être créé dans Campaign. Ces opérations sont limitées aux utilisateurs experts uniquement. Pour plus d’informations, consultez la section [Modification des formulaires](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
 
 ![](assets/triggers_7.png)
 

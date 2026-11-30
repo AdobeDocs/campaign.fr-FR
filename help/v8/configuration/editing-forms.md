@@ -76,7 +76,7 @@ Vous pouvez créer différents types de formulaires de saisie. Le type de formul
 
 * Gestion de contenu
 
-  Utilisez ce type de formulaire pour la gestion de contenu. Consultez ce [cas d’utilisation](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Utilisez ce type de formulaire pour la gestion de contenu. Consultez ce [cas d’utilisation](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
 
   ![](assets/d_ncs_content_form13.png)
 

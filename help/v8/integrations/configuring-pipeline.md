@@ -66,7 +66,7 @@ L&#39;authentification est requise, car le pipeline est hébergé dans le [!DNL 
 
 Vous devez activer votre organisation avec des jetons de compte Adobe Developer pour l’intégration de Triggers.
 
-Découvrez comment créer votre compte technique Adobe sur [cette page](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. Notez que vous devez sélectionner **[!UICONTROL Adobe Analytics]** lorsque vous ajoutez une API aux informations d’identification d’Adobe Developer.
+Découvrez comment créer votre compte technique Adobe sur [cette page](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}. Notez que vous devez sélectionner **[!UICONTROL Adobe Analytics]** lorsque vous ajoutez une API aux informations d’identification d’Adobe Developer.
 
 ## Étape 2 : configurer l’option de pipeline {#configuring-nmspipeline}
 
