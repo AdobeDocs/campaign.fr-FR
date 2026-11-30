@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 79%
+source-wordcount: '1222'
+ht-degree: 78%
 ---
 # Instructions d’implémentation de Campaign{#gs-implementation}
 
@@ -71,11 +71,11 @@ Adobe Campaign est fourni avec des processus et des paramètres qui vous permett
 
 * **Acquisition des données** : Adobe Campaign vous permet de collecter des données, y compris des informations personnelles et sensibles. Il est donc essentiel que vous receviez et gériez le consentement de vos destinataires.
 
-  Apprenez-en davantage en consultant la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=fr#data-acquisition){target="_blank"}.
+  En savoir plus sur la section [Acquisition des données](../config/security.md#data-acquisition)
 
 * **Consentement de l’utilisateur ou de l’utilisatrice et conservation des données** : vous devez obtenir le consentement de l’utilisateur ou de l’utilisatrice, configurer des mécanismes d’abonnement au double opt-in, faciliter la désinscription et configurer la conservation des données.
 
-  En savoir plus dans la [documentation sur la confidentialité de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=fr#consent){target="_blank"}
+  En savoir plus sur les [rôles, conservation et consentement](../config/security.md#consent)
 
 * **Règlements relatifs à la confidentialité et à la protection des données** : consultez la section [Gérer les demandes d’accès à des informations personnelles dans Campaign](privacy.md) pour plus d’informations sur les exigences en matière de confidentialité et sur l’impact de ces règlements sur votre entreprise et Adobe Campaign.
 

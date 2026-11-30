@@ -5,9 +5,9 @@ user-guide-description: Documentation du produit pour Adobe Campaign v8 (conso
 title: Documentation Adobe Campaign v8
 description: Documentation Campaign v8
 breadcrumb-title: Documentation Campaign v8
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1201'
+source-wordcount: '1210'
 ht-degree: 85%
 ---
 
@@ -284,6 +284,7 @@ ht-degree: 85%
   + [Panneau de contrôle](config/self-service.md)
 + Confidentialité et sécurité {#privacy}
   + [Gérer les demandes d&#39;accès à des informations personnelles](start/privacy.md)
+  + [Droit d&#39;opposition (opt-out) à la vente des informations personnelles (CCPA)](start/privacy-ccpa.md)
   + [Directives de sécurité](config/security.md)
   + [Module complémentaire de sécurité améliorée](config/enhanced-security.md)
 + Architecture {#architecture}
@@ -364,7 +365,7 @@ ht-degree: 85%
       + [Contrôle d&#39;un workflow](dev/api/controlling-a-workflow.md)
       + [Déclenchement d&#39;une activité de signal](dev/api/triggering-a-signal-activity.md)
 + Documentation des API {#api-documentation}
-  + [Documentation de l’API Campaign >](https://experienceleague.adobe.com/fr/docs/campaign/campaign-api/home)
+  + [Documentation de l’API Campaign >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + Autres ressources {#resources}
   + [Notes techniques de Campaign >](https://experienceleague.adobe.com/fr/docs/campaign/technotes-ac/technotes-home)
   + [Documentation de l’interface utilisateur web de Campaign >](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/campaign-web-home)
