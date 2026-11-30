@@ -25,10 +25,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '587'
-ht-degree: 76%
+source-wordcount: '564'
+ht-degree: 73%
 ---
 # Gestion des abonnements et des désabonnements {#optin-optout}
 
@@ -57,7 +57,7 @@ Pour abonner (opt-in) un profil à un service, les options disponibles sont les 
 
 * Importez des destinataires et abonnez-les automatiquement à un service d’information. Pour cela, sélectionnez le service visé dans la dernière étape de l&#39;assistant d&#39;import.
 
-  Apprenez-en davantage en consultant la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=fr#step-5---additional-step-when-importing-recipients){target="_blank"}.
+  En savoir plus dans [Utiliser les assistants d&#39;import et d&#39;export](import.md#step-5---additional-step-when-importing-recipients).
 
 * Utiliser un formulaire web pour que les destinataires puissent s&#39;abonner à un service.
 
@@ -99,5 +99,5 @@ Apprenez-en davantage en consultant la [documentation de Campaign Classic v7](
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=fr#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html#viral-marketing--forward-to-a-friend){target="_blank"}
 -->

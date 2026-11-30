@@ -1,6 +1,6 @@
 ---
-title: Prise en main des profils
-description: Prise en main des profils
+title: Utilisation des assistants d’import et d’export
+description: Découvrez comment configurer et exécuter des imports et des exports de données dans Campaign avec les assistants d'import et d'export
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -29,12 +29,14 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '4826'
-ht-degree: 80%
+source-wordcount: '4877'
+ht-degree: 79%
 ---
-# Import de données dans Campaign {#ootb-profiles}
+# Utilisation des assistants d’import et d’export {#ootb-profiles}
+
+Cette page fait partie de [Importer et exporter des données](../platform/import-and-export-data.md).
 
 Campaign vous aide à ajouter des contacts à la base de données. Vous pouvez charger un fichier, planifier et automatiser plusieurs mises à jour des contacts, collecter des données sur le Web ou saisir des informations de profil directement dans la table des destinataires.
 
@@ -55,7 +57,7 @@ Adobe Campaign vous permet d&#39;importer des données dans la base de données
 
 L’assistant d’import vous permet de configurer un import, de définir ses options (comme la transformation de données) et de lancer son exécution. Il s’agit d’une série d’écrans dont le contenu dépend du type d’import (simple ou multiple) et des droits de l’opérateur ou de l’opératrice.
 
-L’assistant d’import s’affiche après la création d’un traitement d’import.
+L’assistant d’import s’affiche après la création d’un traitement d’import. Pour obtenir des exemples de travail, voir [Importer des exemples](../platform/import-operations-samples.md).
 
 ![Liste des tâches avec le menu Créer affichant Nouvelle importation et Nouvelle exportation, et la boîte de dialogue Fichier à importer de l&#39;assistant d&#39;importation.](assets/new-import.png)
 
@@ -331,7 +333,7 @@ La dernière étape de l’assistant permet de lancer l’import des données. P
 
 ![Écran d&#39;exécution de l&#39;import de données avec le bouton Démarrer, les logs d&#39;exécution, le nombre traité et une barre de progression de 100 %.](assets/s_ncs_user_import_wizard06_1.png)
 
-Vous pouvez ensuite surveiller l’exécution du traitement d’import (consultez [Surveillance de l’exécution des workflows](../../automation/workflow/monitor-workflow-execution.md)).
+Vous pouvez ensuite surveiller l’exécution du traitement d’importation (voir [Surveiller l’exécution des traitements](../platform/monitoring-jobs-execution.md) et [Surveiller l’exécution des workflows](../../automation/workflow/monitor-workflow-execution.md)).
 
 ## Exporter des données
 
@@ -453,7 +455,7 @@ Cliquez sur **[!UICONTROL Démarrer]** pour lancer l’export des données.
 
 ![Écran d&#39;exécution de l&#39;export des données avec le bouton Démarrer, les logs d&#39;exécution et une barre de progression de 100 %.](assets/s_ncs_user_export_wizard08.png)
 
-Vous pouvez ensuite surveiller l’exécution du traitement d’exportation.
+Vous pouvez ensuite surveiller l&#39;exécution du traitement d&#39;exportation (voir [Surveiller l&#39;exécution des traitements](../platform/monitoring-jobs-execution.md)).
 
 
 ## Collecte de profils via des applications web
@@ -466,6 +468,8 @@ Découvrez comment créer des formulaires web dans [Prise en main des formulaire
 
 **Rubriques connexes :**
 
+* [Bonnes pratiques en matière d&#39;import et d&#39;export](../platform/import-export-best-practices.md)
+* [Compresser et chiffrer des fichiers](../platform/compress-encrypt-files.md)
 * [Création d’audiences](audiences.md)
 * [Dédupliquer les profils](../../automation/workflow/deduplication-merge.md)
 * [Enrichir les données de profil](../../automation/workflow/enrich-data.md)
