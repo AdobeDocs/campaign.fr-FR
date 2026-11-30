@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1798'
-ht-degree: 81%
+source-wordcount: '1776'
+ht-degree: 80%
 ---
 # Créer votre première diffusion {#create-a-msg}
 
@@ -164,7 +164,7 @@ Vous pouvez envoyer des messages à des profils qui ne sont pas stockés dans la
 1. Sélectionnez le fichier contenant les personnes destinataires.
 1. Lors de l&#39;import des destinataires, cliquez sur le lien **[!UICONTROL Définition du format du fichier...]** pour sélectionner et configurer le fichier externe.
 
-   Pour plus d’informations sur l’import de données, consultez la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}.
+   Pour plus d&#39;informations sur l&#39;import de données, consultez la section [Utiliser les assistants d&#39;import et d&#39;export](import.md#step-2---source-file-selection).
 
 1. Cliquez sur **[!UICONTROL Terminer]** et configurez votre diffusion comme une diffusion standard.
 

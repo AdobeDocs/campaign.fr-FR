@@ -22,10 +22,10 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1198'
-ht-degree: 71%
+source-wordcount: '1200'
+ht-degree: 70%
 ---
 # Publier, suivre et utiliser les données collectées{#publish-track-and-use-collected-data}
 
@@ -129,7 +129,7 @@ Les réponses à un questionnaire peuvent être exportées dans un fichier exter
 
    >[!NOTE]
    >
-   >Les exports de données et les étapes de leur configuration sont détaillés dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/data/import){target="_blank"} (documentation Campaign v8).
+   >Les exports de données et les étapes de leur configuration sont détaillés dans [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation Campaign v8).
 
 ## Utiliser les données collectées {#using-the-collected-data}
 

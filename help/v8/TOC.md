@@ -5,10 +5,10 @@ user-guide-description: Documentation du produit pour Adobe Campaign v8 (conso
 title: Documentation Adobe Campaign v8
 description: Documentation Campaign v8
 breadcrumb-title: Documentation Campaign v8
-source-git-commit: 2da6239843538ec459e7d3dfe0514a56e4a941be
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1102'
-ht-degree: 88%
+source-wordcount: '1210'
+ht-degree: 85%
 ---
 
 # Documentation Adobe Campaign v8 (console) {#campaign-v8}
@@ -128,6 +128,10 @@ ht-degree: 88%
   + Création d’audiences {#create-audiences}
     + [Créer une liste de contacts](audiences/create-audiences.md)
     + {hide-from-toc}[Partage d’audiences avec les solutions Adobe](start/shared-audiences.md)
+    + [Envoi d’une requête à Adobe](integrations/submitting-request-to-adobe.md)
+    + [Configuration de l’intégration des audiences partagées](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
+    + [Importation et exportation des audiences](integrations/importing-and-exporting-audiences.md)
+    + {hide-from-toc}[Résolution des problèmes de partage d’audience](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[Bonnes pratiques](audiences/audiences-best-practices.md)
   + [Gérer les abonnements](start/subscriptions.md)
 + Landing pages et formulaires {#content}
@@ -216,7 +220,14 @@ ht-degree: 88%
     + [Utiliser le requêteur](start/query-editor.md)
     + [Requêtes de conception](start/design-queries.md)
     + [Définition des conditions de filtre](start/filter-conditions.md)
-  + [Importer des données](start/import.md)
+  + Importer et exporter {#import-export}
+    + [Importer et exporter des données](platform/import-and-export-data.md)
+    + [Utilisation des assistants d’import et d’export](start/import.md)
+    + [Importer des exemples](platform/import-operations-samples.md)
+    + [Surveillance de l’exécution des traitements](platform/monitoring-jobs-execution.md)
+    + [Compresser et chiffrer des fichiers](platform/compress-encrypt-files.md)
+    + [Bonnes pratiques relatives au serveur SFTP](platform/sftp-server-usage.md)
+    + [Bonnes pratiques en matière d&#39;import et d&#39;export](platform/import-export-best-practices.md)
 + Rapports et suivi {#analytics}
   + Tracking des messages {#tracking}
     + [Commencer avec le tracking](send/tracking.md)
@@ -248,8 +259,16 @@ ht-degree: 88%
   + [Campaign + Journey Optimizer](connect/ac-ajo.md)
   + [Campaign + Analytics](connect/ac-aa.md)
   + [Campaign + Experience Manager](connect/ac-aem.md)
+  + [Configuration de l’intégration avec Adobe Experience Manager](integrations/configuring-the-integration.md)
+  + [Partage de ressources avec Adobe CX Enterprise](integrations/sharing-assets-with-adobe-experience-cloud.md)
+  + [Configuration de l&#39;accès à Assets](integrations/configuring-access-to-assets.md)
   + [Campaign + Target](connect/ac-at.md)
   + [Campaign + triggers Experience Cloud](connect/ac-triggers.md)
+  + [Configuration du pipeline](integrations/configuring-pipeline.md)
+  + [Configuration d’événements pour une implémentation personnalisée](integrations/events.md)
+  + [Surveillance du pipeline](integrations/pipeline-monitoring.md)
+  + [Dépannage du pipeline](integrations/pipeline-troubleshooting.md)
+  + {hide-from-toc}[Option de pipeline NmsPipeline_Config](integrations/nmspipeline-config.md)
   + [Campaign + Workfront](connect/ac-workfront.md)
   + [Campaign + X (Twitter)](connect/ac-tw.md)
   + [Campaign + base de données externe](connect/fda.md)
@@ -265,6 +284,7 @@ ht-degree: 88%
   + [Panneau de contrôle](config/self-service.md)
 + Confidentialité et sécurité {#privacy}
   + [Gérer les demandes d&#39;accès à des informations personnelles](start/privacy.md)
+  + [Droit d&#39;opposition (opt-out) à la vente des informations personnelles (CCPA)](start/privacy-ccpa.md)
   + [Directives de sécurité](config/security.md)
   + [Module complémentaire de sécurité améliorée](config/enhanced-security.md)
 + Architecture {#architecture}
@@ -304,8 +324,17 @@ ht-degree: 88%
     + [Gestion des liens](dev/database-links.md)
     + [Limitation de l&#39;affichage des PI](dev/restrict-pi-view.md)
     + [Utilisation d’une table des destinataires personnalisée](dev/custom-recipient.md)
+    + [Caractéristiques du schéma](configuration/schema-characteristics.md)
+    + [Mapping de ciblage](configuration/target-mapping.md)
+    + [Configuration de l&#39;interface](configuration/configuring-the-interface.md)
+    + [Adresses de contrôle](configuration/seed-addresses.md)
+    + [Création de filtres](configuration/creating-filters.md)
+    + [Création d’une liste de profils avec un workflow](configuration/creating-a-profile-list-with-a-workflow.md)
+    + [Gestion des workflows](configuration/managing-workflows.md)
+    + [Gérer des rapports](configuration/managing-reports.md)
     + [mettre à jour la base de données.](dev/update-database-structure.md)
     + [Formulaires de saisie](dev/forms.md)
+    + [Modifier des formulaires](configuration/editing-forms.md)
   + [Utiliser les packages de données](dev/packages.md)
   + [API Campaign](dev/api.md)
   + {hide-from-toc}[Interroger la base de données avec queryDef](dev/query-api.md)
