@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2842'
+source-wordcount: '2841'
 ht-degree: 89%
 ---
 # Prise en main des formulaires de saisie {#gs-ac-forms}
@@ -114,7 +114,7 @@ Le contrôle d&#39;édition s&#39;adapte automatiquement au type de données cor
 
 Par défaut, chaque champ est affiché sur une seule ligne et occupe tout l&#39;espace disponible selon le type de données.
 
-Tous les attributs de formulaires sont répertoriés dans la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/fr/tools/campaign-api){target="_blank"}.
+Tous les attributs de formulaires sont répertoriés dans la [documentation de l’API Campaign](https://experienceleague.adobe.com/fr/tools/campaign-api){target="_blank"}.
 
 ## Mise en forme {#formatting}
 
