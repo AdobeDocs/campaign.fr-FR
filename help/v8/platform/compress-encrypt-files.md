@@ -126,7 +126,7 @@ Les étapes pour traiter ce cas pratique sont les suivantes :
 
 Cette vidéo montre comment chiffrer des données à l’aide d’une clé GPG.
 
->[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41327?captions=fre_fr&quality=12)
 
 ## Décompression ou déchiffrement d’un fichier avant importation {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +203,4 @@ Les étapes pour traiter ce cas pratique sont les suivantes :
 
 Cette vidéo montre comment utiliser une clé GPG pour déchiffrer des données.
 
->[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41358?captions=fre_fr&quality=12)
