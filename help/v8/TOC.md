@@ -5,10 +5,10 @@ user-guide-description: Documentation du produit pour Adobe Campaign v8 (conso
 title: Documentation Adobe Campaign v8
 description: Documentation Campaign v8
 breadcrumb-title: Documentation Campaign v8
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 84%
+source-wordcount: '1279'
+ht-degree: 85%
 ---
 
 # Documentation Adobe Campaign v8 (console) {#campaign-v8}
@@ -241,6 +241,7 @@ ht-degree: 84%
   + [Journal d’audit](reporting/audit-trail.md)
   + Utiliser des rapports{#reports}
     + [Commencer avec les rapports](reporting/gs-reporting.md)
+    + [Bonnes pratiques en matière de reporting](reporting/best-practices.md)
     + Créer des cubes{#cubes}
       + [Prise en main des cubes](reporting/gs-cubes.md)
       + [Créer un cube](reporting/cube-indicators.md)
@@ -252,6 +253,23 @@ ht-degree: 84%
       + [Rapports sur les diffusions](reporting/delivery-reports.md)
       + [Calcul des mesures intégrées](reporting/metrics-calculation.md)
     + [Rapports personnalisés](reporting/custom-reports.md)
+    + Analyser les populations {#analyzing-populations}
+      + [Présentation de l’analyse descriptive](reporting/about-descriptive-analysis.md)
+      + [Création de votre premier rapport d’analyse descriptive](reporting/using-the-descriptive-analysis-wizard.md)
+      + [Gestion et configuration de votre rapport d’analyse](reporting/processing-a-report.md)
+      + [Cas dʼutilisation de rapports d’analyse](reporting/use-cases.md)
+    + Créer des rapports {#creating-new-reports}
+      + [Création d’un rapport](reporting/creating-a-new-report.md)
+      + [Collecte des données à analyser](reporting/collecting-data-to-analyze.md)
+      + [Utilisation du contexte](reporting/using-the-context.md)
+      + [Création d’un tableau](reporting/creating-a-table.md)
+      + [Création d’un graphique](reporting/creating-a-chart.md)
+      + [Disposer les éléments](reporting/element-layout.md)
+      + [Définition d’un contenu conditionnel](reporting/defining-a-conditional-content.md)
+      + [Fonctionnalités avancées](reporting/advanced-functionalities.md)
+      + [Propriétés du rapport](reporting/properties-of-the-report.md)
+      + [Configuration de l’accès au rapport](reporting/configuring-access-to-the-report.md)
+      + [Agir sur les rapports](reporting/actions-on-reports.md)
 + Intégrations {#connect}
   + [Connecter des campagnes à d’autres solutions](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}

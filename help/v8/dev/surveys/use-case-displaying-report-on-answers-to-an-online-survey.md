@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '686'
-ht-degree: 68%
+source-wordcount: '678'
+ht-degree: 67%
 ---
 # Cas d’utilisation : affichage d’un rapport sur les réponses à un questionnaire en ligne{#use-case-displaying-report-on-answers-to-an-online-survey}
 
@@ -67,11 +67,11 @@ Pour collecter les réponses du questionnaire, les étapes sont les suivantes :
 1. Editez l&#39;activité et sélectionnez le questionnaire dont vous souhaitez analyser les réponses.
 1. Activez l&#39;option **[!UICONTROL Sélectionner toutes les données des réponses]** afin de collecter toutes les informations.
 
-   ![Activité Réponses à un questionnaire dans le workflow Questionnaire en ligne avec un questionnaire sélectionné et l&#39;option Sélectionner toutes les données de réponse activée.](assets/reporting_usecase_1_01.png)
+   ![Activité Réponses à un questionnaire dans le workflow Questionnaire en ligne avec un questionnaire sélectionné et Select toutes les données de réponse activées.](assets/reporting_usecase_1_01.png)
 
-1. Sélectionnez les colonnes à extraire (ici, sélectionnez tous les champs archivés). Les réponses sont contenues dans ces champs.
+1. Select les colonnes à extraire (dans ce cas, sélectionnez tous les champs archivés). Les réponses sont contenues dans ces champs.
 
-   ![Boîte de dialogue Sélectionner des colonnes supplémentaires pour choisir les champs archivés à ajouter aux colonnes de sortie.](assets/reporting_usecase_1_02.png)
+   ![Boîte de dialogue des colonnes supplémentaires Select pour choisir les champs archivés à ajouter aux colonnes de sortie.](assets/reporting_usecase_1_02.png)
 
 1. Une fois la boîte de collecte des réponses paramétrée, positionnez une activité de type **[!UICONTROL Mise à jour de liste]** pour sauvegarder ces données.
 
@@ -93,7 +93,7 @@ Pour collecter les réponses du questionnaire, les étapes sont les suivantes :
 
 ## Etape 2 - Créer le cube, ses mesures et ses indicateurs {#step-2---creating-the-cube--its-measures-and-its-indicators}
 
-Vous pouvez ensuite créer le cube et paramétrer ses mesures : elles seront utilisées lors de la création des indicateurs. Ces indicateurs seront affichés dans le rapport. La création et le paramétrage des cubes sont présentés dans la section [À propos des cubes](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/reporting/ac-cubes){target="_blank"}.
+Vous pouvez ensuite créer le cube et paramétrer ses mesures : elles seront utilisées lors de la création des indicateurs. Ces indicateurs seront affichés dans le rapport. Pour plus d&#39;informations sur la création et la configuration des cubes, consultez la section [Prise en main des cubes](../../reporting/gs-cubes.md).
 
 Dans cet exemple, le cube est basé sur les données de la liste alimentée par le workflow créé à l&#39;étape précédente.
 

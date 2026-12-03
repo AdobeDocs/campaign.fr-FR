@@ -24,10 +24,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 89%
+source-wordcount: '183'
+ht-degree: 85%
 ---
 # Étapes clés de la création dʼun rapport personnalisé{#key-steps-to-create-a-report}
 
@@ -35,13 +35,13 @@ Afin de produire des statistiques sur les données de la base de données de Cam
 
 >[!NOTE]
 >
->Les rapports personnalisés s’adressent aux utilisateurs avancés. Les étapes de création et de configuration sont décrites en détail dans la documentation d’Adobe Campaign Classic v7.
+>Les rapports personnalisés s’adressent aux utilisateurs avancés. Les étapes détaillées de création et de configuration sont décrites dans les pages répertoriées ci-dessous.
 
 Les étapes nécessaires pour créer, publier et diffuser un rapport d&#39;analyse sur vos données sont les suivantes :
 
-1. Création dʼun rapport : consultez la section [Création dʼun rapport](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-new-report.html?lang=fr){target="_blank"},
-1. Collectez les données à analyser : consultez les sections [Collecter les données à analyser](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=fr){target="_blank"}, et [Utiliser le contexte](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=fr){target="_blank"}
-1. Définition du contenu du rapport avec les activités et leurs conteneurs : consultez les sections [Création dʼun tableau](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-table.html?lang=fr){target="_blank"}, [Création dʼun graphique](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=fr){target="_blank"} et [Disposition des éléments](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/element-layout.html?lang=fr){target="_blank"},
-1. Configurez les options d’affichage : type d’affichage, rapports partagés : consultez les sections [Définir un contenu conditionnel](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/defining-a-conditional-content.html?lang=fr){target="_blank"} et [Configurer l’accès au rapport](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=fr){target="_blank"},
-1. Publication du rapport (assistant de publication) : consultez la section [Publication du rapport](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=fr#publishing-the-report){target="_blank"},
-1. Conversion du rapport (export, historique, affichage dans un navigateur) : consultez la section [Actions sur les rapports](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports.html?lang=fr){target="_blank"}.
+1. Création dʼun rapport : consultez la section [Création dʼun rapport](creating-a-new-report.md),
+1. Collectez les données à analyser : consultez les sections [Collecter les données à analyser](collecting-data-to-analyze.md) et [Utiliser le contexte](using-the-context.md)
+1. Définition du contenu du rapport avec les activités et leurs conteneurs : consultez les sections [Création dʼun tableau](creating-a-table.md), [Création dʼun graphique](creating-a-chart.md) et [Disposition des éléments](element-layout.md),
+1. Configuration des options d’affichage (type d’affichage, rapports partagés) : consultez les sections [Contexte d’affichage des rapports](configuring-access-to-the-report.md#report-display-context), [Définition dʼun contenu conditionnel](defining-a-conditional-content.md) et [Configuration de l’accès au rapport](configuring-access-to-the-report.md),
+1. Publication du rapport (assistant de publication) : consultez la section [Publication du rapport](configuring-access-to-the-report.md#publishing-the-report),
+1. Conversion du rapport (export, historique, affichage dans un navigateur) : consultez la section [Actions sur les rapports](actions-on-reports.md).

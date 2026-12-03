@@ -22,9 +22,9 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1200'
+source-wordcount: '1185'
 ht-degree: 70%
 ---
 # Publier, suivre et utiliser les données collectées{#publish-track-and-use-collected-data}
@@ -103,7 +103,7 @@ Les réponses à un questionnaire peuvent être exportées dans un fichier exter
 
    Pour exporter les données d&#39;un rapport, cliquez sur le bouton **[!UICONTROL Exporter]** et sélectionnez le format d&#39;export.
 
-   L&#39;export des données d&#39;un rapport est présenté dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}.
+   Pour plus d&#39;informations sur l&#39;exportation des données de rapport, voir [Exporter un rapport](../../reporting/actions-on-reports.md#exporting-a-report).
 
 1. Exporter les réponses
 
@@ -129,7 +129,7 @@ Les réponses à un questionnaire peuvent être exportées dans un fichier exter
 
    >[!NOTE]
    >
-   >Les exports de données et les étapes de leur configuration sont détaillés dans [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation Campaign v8).
+   >Les exports de données et les étapes de leur configuration sont détaillés dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation Campaign v8).
 
 ## Utiliser les données collectées {#using-the-collected-data}
 
