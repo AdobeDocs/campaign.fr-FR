@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '929'
-ht-degree: 79%
+source-wordcount: '915'
+ht-degree: 78%
 ---
 # Utiliser les données d&#39;un workflow{#how-to-use-workflow-data}
 
@@ -62,7 +62,7 @@ Sélectionnez pour cela le menu correspondant :
 
   Ce menu donne accès à l’assistant d’analyse descriptive, qui permet de générer des statistiques et des rapports sur les données de la transition.
 
-  Découvrez comment commencer à utiliser l’assistant d’analyse descriptive dans la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=fr){target="_blank"}.
+  Découvrez comment utiliser l&#39;assistant d&#39;analyse descriptive dans [cette section](../../v8/reporting/about-descriptive-analysis.md).
 
 Les données de la cible sont purgées au fur et à mesure de l’exécution du workflow. Seule la dernière table de travail est accessible. Vous pouvez paramétrer le workflow pour que toutes les tables de travail restent accessibles. Pour cela, cochez l&#39;option **[!UICONTROL Conserver le résultat des populations intermédiaires entre deux exécutions]** dans les propriétés du workflow.
 

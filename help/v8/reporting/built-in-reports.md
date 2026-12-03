@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1192'
-ht-degree: 90%
+source-wordcount: '1326'
+ht-degree: 78%
 ---
 # Rapports intégrés d’Adobe Campaign {#ootb-reports}
 
@@ -48,7 +48,7 @@ Vous pouvez accéder aux rapports intégrés à partir de la page d’accueil de
 
 Une liste des principaux rapports est disponible sur la page d’accueil et permet d’accéder rapidement aux données de diffusion. Cette liste peut être modifiée en fonction de vos besoins. Vous pouvez également apprendre à ajouter vos propres rapports à l’onglet **[!UICONTROL Rapports.]**
 
-Pour plus d’informations sur ces configurations personnalisées, consultez la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=fr){target="_blank"}.
+Pour plus d&#39;informations sur ces configurations personnalisées, consultez la section [Configurer l&#39;accès au rapport](configuring-access-to-the-report.md). Les autres actions possibles sur un rapport en cours de modification sont présentées dans la section [Actions sur les rapports](actions-on-reports.md).
 
 
 ## Accéder aux rapports intégrés {#access-ootb-reports}
@@ -77,6 +77,13 @@ Le principe est le même pour les listes, les services, les offres, etc., comme 
 
 ![Tableau de bord de liste avec le lien Rapports mis en surbrillance pour accéder aux rapports de liste.](assets/reporting-on-offer.png)
 
+
+## Actualisation des données et taux de diffusion des e-mails {#data-freshness}
+
+Les rapports de diffusion sont basés sur les logs de diffusion et sur les compteurs, qui ne sont pas actualisés en même temps :
+
+* Les logs de diffusion sont copiés de l’instance de mid-sourcing vers l’instance marketing toutes les heures et les compteurs sont mis à jour toutes les 10 minutes. Les données affichées dans un rapport peuvent donc être légèrement retardées, selon leur source.
+* Lorsque les retours par e-mail sont gérés par le [service de retour d&#39;e-mail (EFS)](../send/send.md#email-feedback-service), le taux de **[!UICONTROL succès]** d&#39;une diffusion par e-mail commence à 0 % et peut être masqué dans un premier temps. Elle augmente à mesure que le fournisseur de services de messagerie signale le statut des messages. Un hard bounce ne modifie pas le taux immédiatement (le journal est **En échec**), un bounce temporaire ne le modifie pas non plus et une nouvelle tentative réussie l&#39;augmente (le journal est **Envoyé**).
 
 ## Rapports sur les diffusions {#reports-on-deliveries}
 

@@ -26,10 +26,10 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '529'
-ht-degree: 96%
+source-wordcount: '565'
+ht-degree: 90%
 ---
 # Prise en main des rapports d’analyse de Campaign {#gs-cube}
 
@@ -40,6 +40,11 @@ Utilisez les fonctionnalités d’analyse marketing pour analyser et mesurer les
 Vous pouvez ainsi d&#39;étendre les capacités d&#39;exploration et d&#39;analyse des données de la base, tout en simplifiant le paramétrage des rapports et tableaux pour les utilisateurs finaux : ils n&#39;ont plus qu&#39;à sélectionner un cube existant, entièrement paramétré, lors de la création de leur rapport ou tableau pour en exploiter les calculs, mesures et statistiques.
 
 Les cubes sont utilisés pour la génération de certains rapports intégrés, notamment les [rapports de diffusion](delivery-reports.md) (suivi des diffusions, clics, ouvertures, etc.).
+
+>[!NOTE]
+>
+>Selon votre topologie de données (FDA ou FFDA), un cube peut être stocké dans Snowflake, ce qui peut améliorer les performances des requêtes analytiques. Un seul cube ne peut pas combiner les données de la base de données locale et de Snowflake.
+
 
 Une fois créés et paramétrés, les cubes sont utilisés dans les boîtes de requête des rapports et les applications web. Ils peuvent être utilisés et manipulés dans des tableaux croisés dynamiques.
 
