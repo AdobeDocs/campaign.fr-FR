@@ -129,7 +129,7 @@ Les réponses à un questionnaire peuvent être exportées dans un fichier exter
 
    >[!NOTE]
    >
-   >Les exports de données et les étapes de leur configuration sont détaillés dans [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation Campaign v8).
+   >Les exports de données et les étapes de leur configuration sont détaillés dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation Campaign v8).
 
 ## Utiliser les données collectées {#using-the-collected-data}
 

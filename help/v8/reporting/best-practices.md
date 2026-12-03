@@ -126,7 +126,7 @@ Adobe Campaign vous recommande, en complément, les axes d&#39;optimisation sui
 
   Pour repérer rapidement un champ indexé, observez le nom de la colonne dans l&#39;interface d&#39;Adobe Campaign : la flèche de tri est soulignée en rouge lorsque le champ est indexé.
 
-  Pour plus d&#39;informations sur les index, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
+  Pour plus d&#39;informations sur les index, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
 
 * Assurez-vous que le rapport est évolutif : le volume de données peut augmenter considérablement au fil du temps.
 
