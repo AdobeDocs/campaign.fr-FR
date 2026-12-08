@@ -91,7 +91,7 @@ Découvrez comment vous connecter à [!DNL CX Enterprise] et accéder à l’int
 
 Oui ! Grâce à l&#39;intégration avec l&#39;IMS (système Adobe Identity Management), les utilisateurs se connectent à la console Adobe Campaign à l&#39;aide de leur Adobe ID. Cette intégration présente les avantages suivants :
 
-* Le même ID peut être utilisé pour toutes les solutions [!DNL CX Enterprise].
+* Le même identifiant peut être utilisé pour toutes les solutions [!DNL CX Enterprise].
 * mémorisation de la connexion lors de l&#39;utilisation d&#39;Adobe Campaign avec les différentes intégrations
 * politique de gestion de mot de passe plus sécurisée
 * utilisation de comptes de type Federated ID (fournisseur d&#39;identité externe)
@@ -154,7 +154,7 @@ La création de votre premier e-mail dans Campaign v8 est simple. Commencez à p
 **5 étapes clés :**
 
 1. **Créer une diffusion** - Commencez à partir d’un modèle d’e-mail ou créez-en une
-2. **Définir l&#39;audience** - Sélectionnez les destinataires à l&#39;aide de requêtes, de listes ou de workflows
+2. **Définir une audience** - Destinataires Select à l’aide de requêtes, de listes ou de workflows
 3. **Concevoir du contenu** - Utilisez le concepteur d’e-mail pour créer votre message avec des champs de personnalisation
 4. **Envoyer des BAT de test** - Valider le rendu et le contenu sur les appareils et les clients de messagerie
 5. **Analyser et envoyer** - Exécutez l’analyse de diffusion pour rechercher les erreurs, puis envoyez votre e-mail
@@ -279,7 +279,7 @@ La mise à niveau vers la dernière version de Campaign est essentielle pour la 
 * **Performances améliorées** - Optimisations des bases de données et des workflows, meilleure évolutivité, opérations plus fiables
 * **Nouvelles fonctionnalités** - Dernières fonctionnalités, intégrations améliorées [!DNL CX Enterprise], améliorations de l’interface utilisateur moderne
 
-Adobe recommande vivement d’exécuter la version la plus récente. En tant que client(e) Managed Cloud Services, Adobe effectue les mises à niveau avec un minimum d’interruption.
+Adobe recommande vivement d’exécuter la version la plus récente. En tant que client Managed Cloud Services, les mises à niveau sont effectuées par Adobe avec un minimum d’interruption.
 
 **Rubriques connexes :**
 
@@ -289,7 +289,7 @@ Adobe recommande vivement d’exécuter la version la plus récente. En tant que
 
 +++ Quel est le processus et la chronologie d’une mise à niveau ?
 
-En tant que client(e) Managed Cloud Services, Adobe gère l’ensemble du processus de mise à niveau avec un impact minimal sur vos opérations.
+En tant que client Managed Cloud Services, Adobe gère l’ensemble du processus de mise à niveau avec un impact minimal sur vos opérations.
 
 **Processus :**
 
@@ -967,7 +967,7 @@ Utilisez des workflows avec l’activité **Planificateur** pour automatiser les
 **Modèle d&#39;installation :**
 
 1. **Planificateur** - Définissez la fréquence (par exemple, « Tous les lundis à 9 h »).
-2. **Requête** - Sélectionner l’audience cible avec les critères dynamiques
+2. **Requête** - Audience cible Select avec critères dynamiques
 3. **Enrichissement** (facultatif) : ajoutez des données de personnalisation
 4. **Diffusion** - Configurez votre message (e-mail, SMS, notification push)
 5. **Fin** - Le workflow se termine et attend la prochaine exécution planifiée
@@ -1455,7 +1455,7 @@ Utilisez l’outil d’analyse descriptive de Campaign pour générer rapidement
 * Statistiques de diffusion et modèles d’engagement
 * Valeurs de champ personnalisées et mesures de qualité des données
 
-**Comment créer :** Sélectionnez une liste ou le résultat d&#39;une requête → Cliquez avec le bouton droit de la souris → **[!UICONTROL Actions > Analyser]** → Choisissez le type d&#39;analyse (qualitative ou quantitative) → Configurez les options d&#39;affichage → Générez le rapport.
+**Comment créer :** Select toute liste ou résultat de requête → Cliquez avec le bouton droit de la souris → **[!UICONTROL Actions > Analyser]** → Choisissez le type d&#39;analyse (qualitative ou quantitative) → Configurez les options d&#39;affichage → Générez le rapport.
 
 **Partage :** exportez les rapports vers Excel/PDF ou enregistrez-les dans le dossier **[!UICONTROL Rapports]** pour permettre à l’équipe d’y accéder avec les autorisations appropriées.
 
@@ -1552,7 +1552,7 @@ Oui, Campaign prend en charge plusieurs formats d’exportation pour les rapport
 **Comment exporter :**
 
 * **Console cliente :** ouvrez le rapport → cliquez sur le bouton **[!UICONTROL Exporter]** → choisissez le format → enregistrez le fichier
-* **Interface utilisateur web :** Ouvrir le tableau de bord → Cliquer sur l’icône d’exportation → Sélectionner le format → Télécharger
+* **Interface utilisateur web :** Ouvrir le tableau de bord → Cliquer sur l’icône d’exportation → format Select → Télécharger
 * **Exportations automatisées :** planification d’exportations régulières à l’aide de workflows avec des activités d’exportation
 
 **Bonnes pratiques :**
@@ -1693,7 +1693,7 @@ Après avoir modifié les schémas (ajout de champs, création de tables, modifi
 
 **Si nécessaire :** Ajout de champs, création/extension de tables, modification des propriétés de champ, ajout/suppression de liens, création d&#39;index.
 
-**Important :** Sauvegarde d’abord, test en développement, planification des temps d’arrêt pour les modifications importantes, coordination avec l’assistance d’Adobe (Managed Cloud Services), notez que certaines modifications peuvent entraîner une perte de données.
+**Important :** Sauvegarde d’abord, test en développement, planification des temps d’arrêt pour les modifications importantes, coordination avec la prise en charge d’Adobe (Managed Cloud Services), notez que certaines modifications peuvent entraîner une perte de données.
 
 
 **Rubriques connexes :**

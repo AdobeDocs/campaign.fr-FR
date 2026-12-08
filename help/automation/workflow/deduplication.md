@@ -88,7 +88,7 @@ Pour paramétrer une déduplication, vous devez renseigner son libellé, la mét
 
 1. L&#39;option **[!UICONTROL Autre]** permet, à l&#39;étape suivante, de sélectionner le ou les critères à utiliser en cas de valeurs identiques :
 
-   ![Étape d&#39;identification des doublons avec la fenêtre Sélectionner une expression et le champ Date de naissance sélectionnés](assets/s_user_segmentation_dedup_param3.png)
+   ![Étape d&#39;identification des doublons avec la fenêtre Select an expression et le champ Date de naissance sélectionné](assets/s_user_segmentation_dedup_param3.png)
 
 1. Sélectionnez dans la liste déroulante la méthode de déduplication à utiliser et indiquez le nombre de doublons à conserver.
 
