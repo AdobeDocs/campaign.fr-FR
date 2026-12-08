@@ -82,7 +82,7 @@ Pour configurer ces règles, procédez comme suit :
 
 1. Indiquez l&#39;identifiant et le libellé du groupe de champs à fusionner.
 
-   ![Étape Identifiant et libellé de l&#39;assistant de sélection des données à fusionner, avec le nom de l&#39;identifiant et le nom du libellé saisis.](assets/uc_merge_identifier.png)
+   ![Étape d&#39;identifiant et de libellé de l&#39;assistant Select des données à fusionner, avec le nom d&#39;identifiant et le nom de libellé saisis.](assets/uc_merge_identifier.png)
 
 1. Indiquez les conditions de sélection des enregistrements à prendre en compte.
 

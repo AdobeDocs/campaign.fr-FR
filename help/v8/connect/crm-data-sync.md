@@ -67,7 +67,7 @@ La configuration de cette activité dépend ensuite du traitement à réaliser. 
 
 Pour importer des données depuis le CRM dans Adobe Campaign, vous devez réaliser un workflow du type :
 
-![Workflow d&#39;import avec un connecteur CRM Utilisateurs, Sélectionner le dossier, Mettre à jour l&#39;utilisateur et Enregistrer les dernières activités de mise à jour de l&#39;utilisateur](assets/crm-wf-import.png)
+![Workflow d&#39;import avec un connecteur CRM Utilisateurs, dossier Select, Mise à jour utilisateur et Enregistre les dernières activités de mise à jour utilisateur](assets/crm-wf-import.png)
 
 1. Sélectionnez une opération de type **[!UICONTROL Import depuis le CRM]**.
 1. Dans la liste déroulante **[!UICONTROL Objet distant]**, sélectionnez l’objet à importer. Cet objet correspond à l’une des tables créées dans Adobe Campaign lors de la configuration du connecteur.
