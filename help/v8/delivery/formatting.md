@@ -590,7 +590,7 @@ Dans le formulaire, le champ de sélection de l&#39;image sera ajouté via la sy
 
 >[!NOTE]
 >
->Les **[!UICONTROL Ressources publiques]**, leur paramétrage et leur mode d&#39;utilisation sont présentés dans [cette section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}.
+>Les **[!UICONTROL Ressources publiques]**, leur paramétrage et leur mode d&#39;utilisation sont présentés dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}.
 
 ## Affichage des dates {#date-display}
 
