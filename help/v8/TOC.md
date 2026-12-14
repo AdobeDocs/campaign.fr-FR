@@ -5,10 +5,10 @@ user-guide-description: Documentation du produit pour Adobe Campaign v8 (conso
 title: Documentation Adobe Campaign v8
 description: Documentation Campaign v8
 breadcrumb-title: Documentation Campaign v8
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 85%
+source-wordcount: '1386'
+ht-degree: 86%
 ---
 
 # Documentation Adobe Campaign v8 (console) {#campaign-v8}
@@ -93,6 +93,23 @@ ht-degree: 85%
     + [Coupons personnalisés](send/personalized-coupons.md)
     + [Génération de documents PDF personnalisés](send/generating-personalized-pdf-documents.md)
     + [Personnaliser la liste des émoticônes](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[Instructions de pré-traitement](delivery/pre-processing-instructions.md)
+  + Utiliser des adresses de contrôle {#using-seed-addresses}
+    + [Cas d’utilisation : sélectionner des adresses de contrôle selon des critères](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [Cas d’utilisation : configurer la substitution des champs](delivery/use-case-configuring-the-field-substitution.md)
+  + Tests A/B {#a-b-testing}
+    + [Prise en main des tests A/B](delivery/get-started-a-b-testing.md)
+    + [Configuration des tests AB](delivery/configuring-a-b-testing.md)
+    + Cas d’utilisation {#use-case}
+      + [À propos de ce cas d&#39;utilisation](delivery/a-b-testing-use-case.md)
+      + [Création d’un workflow de ciblage](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [Configuration des échantillons de population](delivery/a-b-testing-uc-population-samples.md)
+      + [Création des modèles de diffusion](delivery/a-b-testing-uc-delivery-templates.md)
+      + [Configuration des diffusions](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [Création du script](delivery/a-b-testing-uc-script.md)
+      + [Définition de la diffusion finale](delivery/a-b-testing-uc-final-delivery.md)
+      + [Démarrez le workflow](delivery/a-b-testing-uc-start-workflow.md)
+      + [Analyse du résultat](delivery/a-b-testing-uc-analyzing.md)
   + Valider et envoyer votre diffusion {#validate}
     + [Prévisualiser et créer des BAT](send/preview-and-proof.md)
     + [Analyse des diffusions](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 85%
       + [Collecter et traiter les événements](send/event-processing.md)
       + [Comprendre la description des événements](send/event-description.md)
       + [Envoyer et surveiller des messages](send/delivery-execution.md)
+  + Services et abonnements {#subscriptions-and-referrals}
+    + [Gestion des abonnements](delivery/managing-subscriptions.md)
+    + [Marketing viral et réseaux sociaux](delivery/viral-and-social-marketing.md)
+  + Module de gestion de contenu {#content-management}
+    + [À propos de la gestion de contenu](delivery/about-content-management.md)
+    + [Ressources et principes de la gestion de contenu](delivery/content-manager-resources-and-principles.md)
+    + [Cas pratique : utiliser la gestion de contenu](delivery/use-case-creating-content-management.md)
+    + [Schémas de données](delivery/data-schemas.md)
+    + [Formulaires de saisie](delivery/input-forms.md)
+    + [Mise en forme](delivery/formatting.md)
+    + [Modèle de publication](delivery/publication-templates.md)
+    + [Utilisation d’un modèle de contenu](delivery/using-a-content-template.md)
+    + [Enrichissement du contenu](delivery/enriching-content.md)
+    + [Automatisation par workflows](delivery/automating-via-workflows.md)
 + Profils &amp; audiences {#audience}
   + [Prise en main des profils et des audiences](audiences/gs-audiences.md)
   + [Utiliser les audiences](start/audiences.md)

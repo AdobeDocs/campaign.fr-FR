@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Modifier des formulaires
+title: Modification de formulaires
 description: Modifier des formulaires
 feature: Configuration
 version: Campaign v8, Campaign Classic v7
@@ -30,10 +30,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1094'
-ht-degree: 95%
+source-wordcount: '1078'
+ht-degree: 97%
 ---
 # Modifier des formulaires{#editing-forms}
 
@@ -76,7 +76,7 @@ Vous pouvez créer différents types de formulaires de saisie. Le type de formul
 
 * Gestion de contenu
 
-  Utilisez ce type de formulaire pour la gestion de contenu. Consultez ce [cas d’utilisation](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Utilisez ce type de formulaire pour la gestion de contenu. Consultez ce [cas d’utilisation](../delivery/use-case-creating-content-management.md).
 
   ![](assets/d_ncs_content_form13.png)
 
