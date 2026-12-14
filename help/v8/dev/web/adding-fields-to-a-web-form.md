@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '3245'
+source-wordcount: '3231'
 ht-degree: 74%
 ---
 # Ajouter des champs à un formulaire web{#adding-fields-to-a-web-form}
@@ -163,7 +163,7 @@ Définissez les libellés et les valeurs de la liste dans la section inférieure
 
 Si les données sont stockées dans une table liée, vous pouvez sélectionner le champ où sont enregistrées les valeurs à proposer dans la liste. Par exemple, si vous sélectionnez le tableau des pays, cliquez sur **[!UICONTROL Initialiser la liste des valeurs depuis la base de données]** et sélectionnez le champ souhaité.
 
-![Boîte de dialogue de l&#39;application Web pour sélectionner le champ Libellé dans la table Pays, avec la boîte de dialogue Sélectionner une expression](assets/s_ncs_admin_survey_preload_values.png)
+![Boîte de dialogue de l&#39;application Web pour sélectionner le champ Libellé dans la table Pays, avec la boîte de dialogue Select une expression](assets/s_ncs_admin_survey_preload_values.png)
 
 Cliquez ensuite sur le lien **[!UICONTROL Charger]** pour récupérer les valeurs :
 
@@ -332,11 +332,11 @@ Indiquez le libellé de la case à cocher et sélectionnez le service d&#39;info
 
 >[!NOTE]
 >
->Les services d&#39;informations sont présentés dans cette [page](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
+>Les services d&#39;informations sont présentés dans cette [page](../../delivery/managing-subscriptions.md).
 
 L&#39;utilisateur sera abonné au service spécifié s&#39;il coche l&#39;option correspondante.
 
-![Formulaire de confirmation de profil rendu et de sélection de newsletters avec cases à cocher de newsletter et bouton Valider](assets/s_ncs_admin_survey_subscribe.png)
+![Formulaire de confirmation de profil et de newsletters Select rendu avec cases à cocher de newsletter et bouton Valider](assets/s_ncs_admin_survey_subscribe.png)
 
 >[!CAUTION]
 >

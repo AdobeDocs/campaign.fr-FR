@@ -25,22 +25,22 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '564'
-ht-degree: 73%
+source-wordcount: '528'
+ht-degree: 72%
 ---
 # Gestion des abonnements et des désabonnements {#optin-optout}
 
 Utilisez Adobe Campaign pour créer et surveiller vos services d’information, tels que les newsletters, et pour gérer les abonnements/désabonnements à ces services. Plusieurs services peuvent être définis en parallèle, par exemple : des newsletters spécialisées pour certaines catégories de produits, certains thèmes ou des zones particulières d’un site Web, des abonnements à divers types de messages d’alerte et des notifications en temps réel.
 
-Découvrez comment créer un service d&#39;information, envoyer des newsletters et gérer l&#39;opt-in et l&#39;opt-out dans la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=fr){target="_blank"}
+Découvrez comment créer un service d&#39;information, envoyer des newsletters et gérer l&#39;opt-in et l&#39;opt-out dans [cette section](../delivery/managing-subscriptions.md)
 
 Pour abonner (opt-in) un profil à un service, les options disponibles sont les suivantes :
 
 * Ajouter manuellement ce service au profil du destinataire : pour cela, depuis l&#39;onglet **[!UICONTROL Abonnements]** de son profil, cliquez sur le bouton **[!UICONTROL Ajouter]** et sélectionnez le service d&#39;information visé.
 
-  ![Onglet Abonnements d’un profil de destinataire avec la boîte de dialogue Sélectionner les services ouverte à partir de l’option Ajouter](assets/subscribe-to-a-service.png)
+  ![Onglet Abonnements d’un profil de destinataire avec le Select la boîte de dialogue des services s’est ouverte à partir de l’option Ajouter](assets/subscribe-to-a-service.png)
 
   Apprenez-en davantage en consultant la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=fr#deliveries-tab){target="_blank"}.
 
@@ -89,7 +89,7 @@ Pour désabonner (opt-out) un profil d&#39;un service, les options disponibles s
 * Définissez une limite de durée du service d&#39;information : les destinataires seront automatiquement désabonnés à l&#39;expiration de la période de validité. Cette période est spécifiée dans l&#39;onglet Édition des propriétés du service. Elle est exprimée en jours.
 * Configurez un workflow de désinscription pour une population.
 
-Apprenez-en davantage en consultant la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=fr#unsubscribing-a-recipient-from-a-service){target="_blank"}.
+En savoir plus dans [cette section](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service).
 
 
 >[!CAUTION]
@@ -99,5 +99,5 @@ Apprenez-en davantage en consultant la [documentation de Campaign Classic v7](
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=fr#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->

@@ -25,10 +25,10 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1486'
-ht-degree: 61%
+source-wordcount: '1470'
+ht-degree: 62%
 ---
 # Cas pratiques : formulaires web{#use-cases-web-forms}
 
@@ -45,7 +45,7 @@ Le scénario mis en oeuvre dans cet exemple est le suivant :
 
 ### Etape 1 - Créer les services d’information {#step-1---creating-information-services}
 
-1. Créez le service d’inscription à la newsletter que vous souhaitez proposer à vos personnes destinataires. Pour plus d’informations sur la création d’une newsletter, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/about-services-and-subscriptions){target="_blank"}.
+1. Créez le service d’inscription à la newsletter que vous souhaitez proposer à vos personnes destinataires. Pour plus d’informations sur la création d’une newsletter, consultez [cette section](../../delivery/managing-subscriptions.md).
 
    ![Boîte de dialogue Service pour le service Newsletter hebdomadaire avec les champs Libellé, Nom interne, Type d&#39;e-mail et Mode Newsletter.](assets/s_ncs_admin_survey_double-opt-in_sample_1.png)
 
@@ -61,7 +61,7 @@ Les messages de confirmation sont adressés via un modèle de diffusion dédié,
 1. Créez un modèle de diffusion pour adresser les messages de confirmation d’abonnement.
 1. Cliquez sur le bouton **[!UICONTROL Pour]** dans les **[!UICONTROL Paramètres de l’email]** pour associer le modèle de diffusion au mapping de ciblage Abonnements au lieu de Destinataires.
 
-   ![Sélectionnez la boîte de dialogue de ciblage sur le modèle de diffusion avec le mapping de ciblage Abonnements (nms:subscription) sélectionné.](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
+   Boîte de dialogue de ciblage de ![Select sur le modèle de diffusion avec le mapping de ciblage Abonnements (nms:subscription) sélectionné.](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
 
 1. Comme les destinataires de cette diffusion n&#39;ont pas confirmé leur approbation, ils sont toujours sur la liste bloquée de la base de données. Pour qu’ils puissent recevoir cette communication, vous devez autoriser les diffusions basées sur ce modèle à cibler les destinataires sur la place sur la liste bloquée.
 
@@ -207,7 +207,7 @@ Ainsi, l&#39;inscription à la newsletter est réalisée selon les étapes suiva
 
 Dans l’exemple suivant, la personne est invitée à sélectionner un type de véhicule. Vous pouvez afficher les catégories de véhicules disponibles en fonction du type sélectionné. Cela signifie que les éléments affichés dans la colonne de droite dépendent de la sélection de l’utilisateur ou de l’utilisatrice :
 
-![Page de sélection des voitures avec une liste déroulante Type de voiture définie sur Sélectionner.](assets/s_ncs_admin_survey_condition_sample0.png)
+![Page de sélection de voitures avec une liste déroulante Type de voiture définie sur Select.](assets/s_ncs_admin_survey_condition_sample0.png)
 
 * Lorsqu&#39;il sélectionne un véhicule particulier, il pourra choisir entre un véhicule &quot;Voiture individuelle&quot; ou &quot;Monospace&quot; :
 
@@ -219,7 +219,7 @@ Dans l’exemple suivant, la personne est invitée à sélectionner un type de v
 
 Dans cet exemple, le type de véhicule n’est pas stocké dans la base de données. La liste déroulante est configurée comme suit :
 
-![Type de propriétés de zone de liste modifiable de voiture avec les valeurs Sélectionner, Voiture personnelle et Camion mobile.](assets/s_ncs_admin_survey_condition_config1.png)
+![Type de propriétés de zone de liste modifiable de voiture avec les valeurs Select, Voiture personnelle et Camion mobile.](assets/s_ncs_admin_survey_condition_config1.png)
 
 Cette information est stockée dans une variable locale.
 
