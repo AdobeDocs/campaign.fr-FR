@@ -25,16 +25,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 43%
+source-wordcount: '576'
+ht-degree: 38%
 ---
 # Documentation Adobe Campaign v8 (console) {#campaign-documentation}
 
 ## Nouveautés
 
 Découvrez les dernières améliorations apportées à Adobe Campaign v8 (console cliente) et à sa documentation. Pour obtenir la liste complète des fonctionnalités, des améliorations et des correctifs, consultez les [Notes de mise à jour](start/release-notes.md). Tenez-vous au courant des dernières modifications apportées à notre documentation en consultant la page recensant les [mises à jour de la documentation](start/documentation-updates.md).
+
+Pour en savoir plus sur les déploiements on-premise et hybrides de Campaign Classic v7, consultez la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/campaign-classic-home){target="_blank"}.
 
 >[!BEGINTABS]
 
@@ -43,6 +45,13 @@ Découvrez les dernières améliorations apportées à Adobe Campaign v8 (cons
 La dernière version d’Adobe Campaign est désormais en ligne. Lisez les notes de mise à jour pour plus d’informations.
 
 [![Image](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
+
+
+>[!TAB Collègue dans Campaign v8]
+
+Vous pouvez désormais utiliser **Adobe Coworker** avec Campaign v8. Demandez dans le langage courant pour trouver des campagnes, des workflows et des diffusions, créer et surveiller des workflows, créer et mettre à jour des diffusions et explorer votre modèle de données, avec votre approbation avant toute modification.
+
+[![Image](assets/do-not-localize/learn-more-button.svg)](start/coworker.md)
 
 
 >[!TAB Nouvelle interface utilisateur web de Campaign]
