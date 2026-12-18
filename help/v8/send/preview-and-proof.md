@@ -66,7 +66,7 @@ Le BAT est un message spécifique qui permet de tester un message avant son envo
 
 La cible du BAT peut être définie dans le modèle de diffusion ou être spécifique à une diffusion. Dans les deux cas, accédez à l’écran de définition de la cible à partir du lien **[!UICONTROL À]** et cliquez sur l’onglet **[!UICONTROL Cible des BAT]**.
 
-Boîte de dialogue Select Target, onglet Cible des BAT, avec la liste déroulante Mode de ciblage et le bouton Ajouter](assets/target-of-proofs.png)![
+Boîte de dialogue Select Target, onglet Cible des BAT, avec la liste déroulante Mode de ciblage et le bouton Ajouter![&#128279;](assets/target-of-proofs.png)
 
 Sélectionnez le type de cible du BAT dans la liste déroulante **[!UICONTROL Mode de ciblage]**.
 

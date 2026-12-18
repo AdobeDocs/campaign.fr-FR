@@ -175,7 +175,7 @@ Pour envoyer des notifications sur les appareils Android, procédez comme suit 
 
 1. Pour définir la cible de la notification, cliquez sur le lien **[!UICONTROL Pour]**, puis sur **[!UICONTROL Ajouter]**.
 
-   Boîte de dialogue Select Target avec le mappage Applications abonnées et le bouton Ajouter pour la diffusion Android](assets/push-android-select-target.png)![
+   Boîte de dialogue Select Target avec le mappage Applications abonnées et le bouton Ajouter pour la diffusion Android![&#128279;](assets/push-android-select-target.png)
 
 1. Sélectionnez **[!UICONTROL Abonnés d&#39;une application mobile Android]**, choisissez le service correspondant à votre application mobile (Neotrips, dans notre exemple), puis sélectionnez la version Android de l&#39;application.
 
