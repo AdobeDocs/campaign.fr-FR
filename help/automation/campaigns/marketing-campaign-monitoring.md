@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 82%
+source-wordcount: '322'
+ht-degree: 73%
 ---
 # Surveillance des campagnes marketing {#monitor-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser l&#39;onglet Tracking et la liste des diffusions afin de pouvoir visualiser tous les traitements et leurs statuts et d&#39;accéder aux indicateurs clés tels que le statut et le nombre de destinataires ciblés.
+
+>[!ENDSHADEBOX]
 
 ## Suivi d’une campagne {#tracking-a-campaign}
 

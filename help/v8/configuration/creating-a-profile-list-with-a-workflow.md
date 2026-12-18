@@ -25,13 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '205'
-ht-degree: 100%
+source-wordcount: '242'
+ht-degree: 84%
 ---
 # Création d&#39;une liste de profils avec un workflow{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un workflow de ciblage avec une activité Requête et une activité Mise à jour de liste , puis exécutez-le afin de créer une liste de type Liste basée sur la nouvelle table des destinataires.
+
+>[!ENDSHADEBOX]
 
 Pour créer une liste de type **[!UICONTROL Liste]** basée sur la nouvelle table des destinataires, vous devez créer un workflow de ciblage qui va générer la liste.
 

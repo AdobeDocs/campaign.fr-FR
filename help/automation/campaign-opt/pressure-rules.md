@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3752'
-ht-degree: 87%
+source-wordcount: '3787'
+ht-degree: 86%
 ---
 # Règles de pression{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une règle de pression, définir des seuils et des poids, ainsi que définir la période afin d’éviter la sur-sollicitation de la population dans la base de données, également appelée fatigue marketing.
+
+>[!ENDSHADEBOX]
 
 La mise en œuvre de la pression commerciale permet d’éviter la sur-sollicitation de la population dans la base de données, également appelée lassitude marketing. Pour ce faire, vous pouvez définir un nombre maximum de messages par destinataire. Elle permet également d’implémenter des règles d’arbitrage entre les campagnes afin d’envoyer le meilleur message à l’audience ciblée.
 
@@ -156,7 +162,7 @@ Dans l’exemple suivant, nous souhaitons lier le poids des newsletters consacr�
 1. Créez un nouveau champ afin de stocker les scores de propension des destinataires. Ce champ, ici, **@Music** pourra être alimenté par des réponses aux enquêtes et questionnaires en ligne, les données de tracking collectées, etc.
 1. Créez une règle de typologie afin de calculer le poids des messages en fonction de ce champ.
 
-   ![Sélectionnez une boîte de dialogue d&#39;expression ouverte à partir de la formule Poids, avec le champ Musique sélectionné dans les champs disponibles.](assets/campaign_opt_pressure_weight_sample.png)
+   ![Select une boîte de dialogue d&#39;expression s&#39;est ouverte à partir de la formule Poids, avec le champ Musique sélectionné dans les champs disponibles.](assets/campaign_opt_pressure_weight_sample.png)
 
 1. Appliquez cette règle aux messages sur ce sujet : newsletters, offres spéciales, etc. Le poids de ces diffusions, donc leur niveau priorité, dépendra ainsi du niveau d&#39;appétence de chaque destinataire.
 
@@ -244,7 +250,7 @@ Les étapes de création de cette règle sont les suivantes :
 
    Cliquez sur le bouton **[!UICONTROL Sélection avancée]** pour définir la formule de calcul.
 
-   ![Sélectionnez une boîte de dialogue d&#39;expression ouverte à partir du champ Formule, avec le champ Statut sélectionné.](assets/campaign_opt_pressure_sample_1_1.png)
+   ![Select une boîte de dialogue d&#39;expression s&#39;est ouverte à partir du champ Formule, avec le champ Statut sélectionné.](assets/campaign_opt_pressure_sample_1_1.png)
 
 1. Choisissez l&#39;option **[!UICONTROL Editer la formule à partir d&#39;une expression]** et cliquez sur **[!UICONTROL Suivant]**.
 

@@ -22,12 +22,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '484'
-ht-degree: 79%
+source-wordcount: '519'
+ht-degree: 73%
 ---
 # Interactions anonymes {#anonymous-interactions}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un environnement anonyme, identifier les visiteurs à partir de leur historique de navigation et stocker les données de visiteurs non identifiés afin de pouvoir proposer des offres spécifiquement destinées à ce type de visiteur.
+
+>[!ENDSHADEBOX]
 
 ## Environnement pour les interactions anonymes {#environment-for-anonymous-interactions}
 

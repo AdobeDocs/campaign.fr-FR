@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '475'
-ht-degree: 100%
+source-wordcount: '504'
+ht-degree: 94%
 ---
 # Cas d’utilisation : configurer la substitution des champs{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer la substitution aléatoire des champs pour les adresses de contrôle en modifiant leur schéma de données et en configurant la personnalisation, afin de gagner du temps lors de la création de la diffusion.
+
+>[!ENDSHADEBOX]
 
 La substitution aléatoire des champs permet d&#39;attribuer une valeur issue de la liste des destinataires à des adresses de contrôle qui en sont dépourvues lorsque l&#39;utilisateur utilise cette valeur dans une diffusion (exemple : le nom, la ville, etc.).
 

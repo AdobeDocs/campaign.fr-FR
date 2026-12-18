@@ -5,6 +5,7 @@ feature: Monitoring
 role: User, Developer
 level: Beginner
 exl-id: ed88e1d6-c0d5-4a85-9f3e-be670f4bcc10
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/VeDV3OsmWKOlAGNhUiDb5uDmjX0lXWa1RnA3KHm6F-w'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -28,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 47%
+source-wordcount: '676'
+ht-degree: 44%
 ---
 # Configuration des liens trackés {#how-to-configure-tracked-links}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment afficher les URL, définir le mode et la catégorie de suivi de chaque lien, et placer les URL dans des délimiteurs afin de suivre le comportement des destinataires et d’éviter les liens rompus.
+
+>[!ENDSHADEBOX]
 
 Pour chaque diffusion, vous pouvez suivre la réception des messages et l&#39;activation des liens insérés dans le contenu des messages. Vous pouvez ainsi suivre le comportement des destinataires à la suite des actions de diffusion qui les ont ciblés.
 
@@ -88,8 +95,8 @@ Nous vous recommandons vivement de placer les URL dans des délimiteurs dans l&#
 * Crochets [ ]
 * Accolades { }
 
-Dans cet exemple, l&#39;URL https://www.adobe.com/fr est suivie d&#39;un point-virgule. Le point-virgule peut être interprété par les clients de messagerie des destinataires comme faisant partie de l&#39;URL. Par conséquent, le lien peut être rompu. Pour éviter ce problème, vous pouvez placer l&#39;URL dans des délimiteurs de l&#39;une des façons suivantes :
+Dans cet exemple, l&#39;URL https://www.adobe.com est suivie d&#39;un point-virgule. Le point-virgule peut être interprété par les clients de messagerie des destinataires comme faisant partie de l&#39;URL. Par conséquent, le lien peut être rompu. Pour éviter ce problème, vous pouvez placer l&#39;URL dans des délimiteurs de l&#39;une des façons suivantes :
 
-* (https://www.adobe.com/fr);
-* [https://www.adobe.com/fr];
-* {https://www.adobe.com/fr};
+* (https://www.adobe.com);
+* [https://www.adobe.com];
+* {https://www.adobe.com};

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 74%
+source-wordcount: '867'
+ht-degree: 70%
 ---
 # Cas d’utilisation : création d’un formulaire de référence{#use-case-creating-a-refer-a-friend-form}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un formulaire Web avec un bloc de parrainage, lier le parrain au parrain dans un script et envoyer un message au parrain afin que vous puissiez permettre aux destinataires de recommander un ami par adresse électronique.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -101,7 +107,7 @@ Les étapes de paramétrage et de réalisation du bloc de parrainage sont les su
 
    * Vous devez sélectionner la table des visiteurs comme mapping de ciblage.
 
-     ![Boîte de dialogue Sélectionner la cible avec les visiteurs (nms:visitor) sélectionnés comme mapping de ciblage de la diffusion](assets/s_ncs_admin_survey_viral_sample_7b.png)
+     ![Boîte de dialogue Select target avec les visiteurs (nms:visitor) sélectionnée comme mapping de ciblage de la diffusion](assets/s_ncs_admin_survey_viral_sample_7b.png)
 
    * Les coordonnées du filleul ou de la filleule, ainsi que les informations relatives au parrain ou à la marraine, proviennent de la table des visiteurs et visiteuses. Elles sont insérées à l’aide du bouton de personnalisation.
 

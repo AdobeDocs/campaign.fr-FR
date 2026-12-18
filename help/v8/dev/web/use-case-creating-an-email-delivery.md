@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '915'
-ht-degree: 79%
+source-wordcount: '954'
+ht-degree: 75%
 ---
 # Cas d’utilisation : création d’une diffusion email{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment concevoir une diffusion e-mail avec Digital Content Editor en sélectionnant le contenu, en concevant le message et en ajoutant un lien de page miroir afin que vos destinataires puissent visualiser le contenu de votre diffusion dans un navigateur Web.
+
+>[!ENDSHADEBOX]
 
 Dans ce cas d’utilisation, vous apprendrez les étapes de conception d’une diffusion e-mail à l’aide du Digital Content Editor (DCE) d’Adobe Campaign.
 
@@ -60,7 +64,7 @@ Notre objectif final est d&#39;obtenir une diffusion partant d&#39;un modèle pe
 
 ## Etape 1 - Créer une diffusion {#step-1---creating-a-delivery}
 
-Pour créer une diffusion, placez le curseur dans l’onglet **Campagnes** et cliquez sur **Diffusions**. Cliquez ensuite sur le bouton **Créer** au-dessus de la liste des diffusions existantes. Pour plus d’informations sur la création de diffusions, consultez [cette page](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}.
+Pour créer une diffusion, placez le curseur dans l’onglet **Campagnes** et cliquez sur **Diffusions**. Cliquez ensuite sur le bouton **Créer** au-dessus de la liste des diffusions existantes. Pour plus d’informations sur la création de diffusions, consultez [cette page](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}.
 
 ![Liste des diffusions dans l&#39;onglet Campagnes avec le bouton Créer utilisé pour démarrer une nouvelle diffusion.](assets/delivery_step_1.png)
 

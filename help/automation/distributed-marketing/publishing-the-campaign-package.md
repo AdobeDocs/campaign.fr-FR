@@ -18,12 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '586'
-ht-degree: 82%
+source-wordcount: '623'
+ht-degree: 77%
 ---
 # Publier le kit de campagne{#publishing-the-campaign-package}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment affecter un validant, ajouter d’autres validants, définir la chronologie de validation avec des rappels et approuver via la console cliente afin de pouvoir publier les campagnes que vous souhaitez proposer aux entités locales.
+
+>[!ENDSHADEBOX]
 
 Les opérateurs et opératrices de l’entité centrale publient dans la **[!UICONTROL liste des kits de campagne]**, les kits qu’ils souhaitent proposer aux entités locales.
 

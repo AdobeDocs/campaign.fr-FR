@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '322'
-ht-degree: 84%
+source-wordcount: '360'
+ht-degree: 75%
 ---
 # Déclenchement d&#39;une activité de signal {#triggering-a-signal-activity}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment effectuer une requête GET pour récupérer l’URL de déclenchement et une requête POST avec les attributs source et paramètres afin de pouvoir intégrer facilement vos automatisations Campaign à votre système externe.
+
+>[!ENDSHADEBOX]
 
 Un workflow Adobe Campaign Standard peut comporter une ou plusieurs activités **Signal externe**. Ces activités sont des « écouteurs » (listeners) qui attendent d’être déclenchés.
 
@@ -118,7 +124,7 @@ Pour déclencher une activité de signal, exécutez une requête POST sur l’UR
 -d    "audience":"audience",
 -d    "email":"anna.varney@mail.com",
 -d    "template":"05",
--d    "contentURL":"http://www.adobe.com/fr",
+-d    "contentURL":"http://www.adobe.com",
 -d    "test":"true",
 -d    "segmentCode":"my segment",
 -d    "attribute":"2019-04-03 08:17:19.100Z"}

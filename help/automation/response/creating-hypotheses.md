@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1439'
-ht-degree: 75%
+source-wordcount: '1475'
+ht-degree: 73%
 ---
 # Création d’hypothèses{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer une hypothèse sur une diffusion, en référencer une dans une diffusion de campagne afin qu&#39;elle soit lancée automatiquement une fois la diffusion envoyée et créer une hypothèse sur une offre.
+
+>[!ENDSHADEBOX]
 
 Il existe différentes possibilités pour créer/associer des hypothèses à une offre ou a une diffusion d&#39;une opération :
 

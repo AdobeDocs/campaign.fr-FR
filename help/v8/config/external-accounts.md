@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2413'
-ht-degree: 34%
+source-wordcount: '2443'
+ht-degree: 36%
 ---
 # Configuration de vos comptes externes {#config-external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer des comptes externes spécifiques à Campaign, des comptes pour des bases de données externes et des comptes qui transfèrent des données afin de pouvoir configurer des connexions avec des systèmes externes.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign s’accompagne d’un ensemble de comptes externes prédéfinis. Pour configurer des connexions avec des systèmes externes, vous pouvez créer de nouveaux comptes externes.
 
@@ -131,29 +137,29 @@ Les paramètres de configuration du compte externe dépendent du moteur de base 
 
 Pour l’interface utilisateur web de Campaign (v8), reportez-vous à :
 
-* [Créer un compte externe](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/create-external-account){target="_blank"}
-* [Comptes de la base externe](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database){target="_blank"}
+* [Créer un compte externe](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/create-external-account){target="_blank"}
+* [Comptes de la base externe](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database){target="_blank"}
 
 La page de l’interface utilisateur web de Campaign fournit une liste plus complète des **types de fournisseurs de base de données externe**, notamment :
 
-* **[Amazon Redshift](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#amazon-redshift){target="_blank"}** / **[Amazon Redshift (hérité)](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#amazon-redshift-legacy){target="_blank"}** - Connectez Campaign aux environnements d’entrepôt de données cloud AWS Redshift.
-* **[Azure Synapse Analytics](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#azure-synapse-analytics){target="_blank"}** - Connectez Campaign aux pools SQL dédiés Microsoft Azure Synapse.
-* **[Blocs de données](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#databricks){target="_blank"}** - Connectez Campaign aux charges de travail SQL et de l’entrepôt de données des briques de données.
-* **[BigQuery Google](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#google-bigquery){target="_blank"}** - Connectez Campaign aux jeux de données d’analyse BigQuery Google Cloud.
-* **[Microsoft SQL Server](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#microsoft-sql-server){target="_blank"}** - Connectez Campaign à des bases de données SQL Server on-premise ou hébergées.
-* **[MySQL](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#mysql){target="_blank"}** - Connectez Campaign aux bases de données MySQL pour les requêtes et les workflows fédérés.
-* **[Netezza](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#netezza){target="_blank"}** - Connectez Campaign aux systèmes IBM Netezza/Performance Server.
-* **[ODBC (Sybase ASE, Sybase IQ)](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#odbc-sybase-ase-sybase-iq){target="_blank"}** - Connectez Campaign via ODBC aux moteurs de base de données Sybase.
-* **[Relais HTTP vers la base de données distante](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#http-relay-to-remote-database){target="_blank"}** - Connexion via un point d&#39;entrée de relais HTTP vers une base de données distante.
-* **[Oracle](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#oracle){target="_blank"}** - Connectez Campaign aux bases de données Oracle pour les cas d’utilisation de federated access.
-* **[PostgreSQL](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#postgresql){target="_blank"}** - Connectez Campaign aux bases de données PostgreSQL à l’aide de comptes externes FDA.
-* **[SAP HANA](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#sap-hana){target="_blank"}** - Connectez Campaign aux environnements de base de données en mémoire de SAP HANA.
-* **[Snowflake](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#snowflake){target="_blank"}** - Connectez Campaign aux environnements de plateforme de données cloud Snowflake.
-* **[Teradata](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#teradata){target="_blank"}** - Connectez Campaign aux systèmes d’entrepôt de données d’entreprise Teradata.
-* **[Vertica Analytics](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#vertica-analytics){target="_blank"}** - Connectez Campaign aux bases de données d’analyse OpenText Vertica.
-* **[Microsoft Fabric](https://experienceleague.adobe.com/fr/docs/campaign-web/v8/conf/external-accounts/external-account-database#fabric){target="_blank"}** - Connectez Campaign aux services SQL et de stockage Microsoft Fabric.
+* **[Amazon Redshift](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#amazon-redshift){target="_blank"}** / **[Amazon Redshift (hérité)](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#amazon-redshift-legacy){target="_blank"}** - Connectez Campaign aux environnements d’entrepôt de données cloud AWS Redshift.
+* **[Azure Synapse Analytics](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#azure-synapse-analytics){target="_blank"}** - Connectez Campaign aux pools SQL dédiés Microsoft Azure Synapse.
+* **[Blocs de données](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#databricks){target="_blank"}** - Connectez Campaign aux charges de travail SQL et de l’entrepôt de données des briques de données.
+* **[BigQuery Google](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#google-bigquery){target="_blank"}** - Connectez Campaign aux jeux de données d’analyse BigQuery Google Cloud.
+* **[Microsoft SQL Server](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#microsoft-sql-server){target="_blank"}** - Connectez Campaign à des bases de données SQL Server on-premise ou hébergées.
+* **[MySQL](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#mysql){target="_blank"}** - Connectez Campaign aux bases de données MySQL pour les requêtes et les workflows fédérés.
+* **[Netezza](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#netezza){target="_blank"}** - Connectez Campaign aux systèmes IBM Netezza/Performance Server.
+* **[ODBC (Sybase ASE, Sybase IQ)](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#odbc-sybase-ase-sybase-iq){target="_blank"}** - Connectez Campaign via ODBC aux moteurs de base de données Sybase.
+* **[Relais HTTP vers la base de données distante](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#http-relay-to-remote-database){target="_blank"}** - Connexion via un point d&#39;entrée de relais HTTP vers une base de données distante.
+* **[Oracle](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#oracle){target="_blank"}** - Connectez Campaign aux bases de données Oracle pour les cas d’utilisation de federated access.
+* **[PostgreSQL](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#postgresql){target="_blank"}** - Connectez Campaign aux bases de données PostgreSQL à l’aide de comptes externes FDA.
+* **[SAP HANA](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#sap-hana){target="_blank"}** - Connectez Campaign aux environnements de base de données en mémoire de SAP HANA.
+* **[Snowflake](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#snowflake){target="_blank"}** - Connectez Campaign aux environnements de plateforme de données cloud Snowflake.
+* **[Teradata](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#teradata){target="_blank"}** - Connectez Campaign aux systèmes d’entrepôt de données d’entreprise Teradata.
+* **[Vertica Analytics](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#vertica-analytics){target="_blank"}** - Connectez Campaign aux bases de données d’analyse OpenText Vertica.
+* **[Microsoft Fabric](https://experienceleague.adobe.com/en/docs/campaign-web/v8/conf/external-accounts/external-account-database#fabric){target="_blank"}** - Connectez Campaign aux services SQL et de stockage Microsoft Fabric.
 
-Pour obtenir des détails sur la console cliente héritée et des références supplémentaires, consultez la [documentation de Adobe Campaign Classic v7](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/external-accounts){target="_blank"}.
+Pour obtenir des détails sur la console cliente héritée et des références supplémentaires, consultez la [documentation de Adobe Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/external-accounts){target="_blank"}.
 
 #### Compte externe des briques de données {#databricks-external-accounts}
 
@@ -255,7 +261,7 @@ Ces comptes externes peuvent être utilisés pour importer ou exporter des donn�
 
   >[!NOTE]
   >
-  >Le stockage Blob d’Azure filtre les fichiers par préfixe de nom, et non par motif. Un astérisque de fin (`*`) dans un masque de fichier est supprimé, de sorte que `TEST_EXPORT_AZURE_*` correspond à tous les fichiers commençant par `TEST_EXPORT_AZURE_`. Les caractères après l&#39;astérisque, comme dans `TEST_EXPORT_AZURE_*.csv`, ne sont pas pris en charge. [En savoir plus dans la documentation Microsoft](https://learn.microsoft.com/en-us/rest/api/storageservices/list-blobs){target="_blank"}.
+  >Le stockage Blob Azure filtre les fichiers par préfixe de nom, et non par modèle. Un astérisque de fin (`*`) dans un masque de fichier est supprimé, ainsi `TEST_EXPORT_AZURE_*` correspond à tous les fichiers commençant par `TEST_EXPORT_AZURE_`. Les caractères après l’astérisque, comme dans `TEST_EXPORT_AZURE_*.csv`, ne sont pas pris en charge. [En savoir plus dans la documentation Microsoft](https://learn.microsoft.com/fr-fr/rest/api/storageservices/list-blobs){target="_blank"}.
 
 * **Microsoft Fabric** - Le compte externe **Microsoft Fabric** vous permet d’importer et d’exporter des données entre Microsoft Fabric et Adobe Campaign à l’aide de l’activité de workflow **[!UICONTROL Transfert de fichier]**. Pour configurer cette intégration, fournissez les détails suivants :
 

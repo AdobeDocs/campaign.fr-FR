@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1356'
-ht-degree: 84%
+source-wordcount: '1396'
+ht-degree: 82%
 ---
 # Carte thermique des workflows {#workflow-heatmap}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment personnaliser et interpréter la Carte thermique des workflows en tant qu’administrateur de Campaign afin de pouvoir surveiller la charge de l’instance, planifier les workflows en conséquence et trouver les workflows les plus longs susceptibles de ralentir l’activité.
+
+>[!ENDSHADEBOX]
 
 La Carte thermique des workflows Campaign est une représentation graphique avec code-couleur de tous les workflows en cours d’exécution. Elle est disponible uniquement pour les **administrateurs de Campaign**.
 

@@ -17,15 +17,19 @@ feature_v2:
 subfeature_v2:
   - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
     internal-label: Triggers
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 100%
+source-wordcount: '416'
+ht-degree: 90%
 ---
 
 # Option de pipeline NmsPipeline_Config {#nmspipeline_config}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer l’option NmsPipeline_Config avec des noms de déclencheur ou un caractère générique et affecter un paramètre de client unique à chaque environnement afin de pouvoir diffuser une copie du message à chaque instance.
+
+>[!ENDSHADEBOX]
 
 Une fois l&#39;authentification effectuée, [!DNL pipelined] peut récupérer les événements et les traiter. Il traite uniquement les déclencheurs configurés dans Adobe Campaign, en ignorant les autres. Le déclencheur doit avoir été généré à partir d&#39;Analytics et envoyé au pipeline avant.
 L&#39;option peut également être configurée avec un caractère générique pour capturer tous les déclencheurs, quel que soit leur nom.

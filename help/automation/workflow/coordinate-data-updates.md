@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 83%
+source-wordcount: '398'
+ht-degree: 76%
 ---
 # Coordonner les mises à jour de données{#coordinating-data-updates}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer un workflow avec un planificateur, une activité Test et une variable d&#39;instance afin de pouvoir vérifier que le processus de mise à jour est terminé avant d&#39;exécuter une autre opération de mise à jour.
+
+>[!ENDSHADEBOX]
 
 Ce cas pratique présente la création d’un workflow permettant de gérer des mises à jour concomitantes lors de l’utilisation de plusieurs exécutions d’un workflow.
 

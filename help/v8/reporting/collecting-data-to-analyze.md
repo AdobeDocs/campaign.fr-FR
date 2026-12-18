@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '562'
-ht-degree: 93%
+source-wordcount: '593'
+ht-degree: 88%
 ---
 # Collecte des données à analyser{#collecting-data-to-analyze}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment collecter des données de rapport à partir d&#39;un schéma de base de données, d&#39;une liste importée ou d&#39;un cube, et filtrer vos requêtes pour éviter d&#39;exécuter des requêtes sur l&#39;ensemble de la base de données.
+
+>[!ENDSHADEBOX]
 
 Les données qui vont être utilisées pour construire le rapport peuvent être sélectionnées directement au niveau de la page du rapport (voir à ce propos la section [Utiliser le contexte](using-the-context.md)) ou collectées via une ou plusieurs requêtes.
 

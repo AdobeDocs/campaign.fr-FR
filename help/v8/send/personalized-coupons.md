@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1241'
-ht-degree: 74%
+source-wordcount: '1276'
+ht-degree: 72%
 ---
 # Coupons personnalisés{#personalized-coupons}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des coupons anonymes et individuels, insérer un coupon dans une diffusion e-mail et gérer les coupons insuffisants afin de pouvoir offrir à vos destinataires une valeur ajoutée accrue pour les produits et services.
+
+>[!ENDSHADEBOX]
 
 L’ajout de coupons à vos diffusions peut offrir une valeur ajoutée à vos personnes destinataires pour vos produits et services. Vous pouvez utiliser le module de coupons Campaign pour créer un ensemble de coupons que vous prévoyez d’ajouter aux offres marketing à venir. Lorsque vous souhaitez créer une diffusion, attribuez les coupons applicables. Comme les coupons sont valides pour une période sélectionnée, un coupon attribué est lié de manière unique à son message de diffusion. En outre, Campaign confirme qu’il y a suffisamment de coupons pour le nombre de messages avant l’envoi de la diffusion.
 
@@ -104,7 +110,7 @@ Dans l&#39;exemple ci-dessous, la diffusion est créée à partir de la Page d&#
 1. Cliquez sur **[!UICONTROL Pour]** pour ajouter des destinataires.
 1. Cliquez sur **[!UICONTROL Ajouter]** pour sélectionner des destinataires pour la diffusion. Une fois les destinataires sélectionnés, cliquez sur **[!UICONTROL Ok]** pour retourner à la diffusion.
 
-   ![Sélectionnez la boîte de dialogue cible dans l’onglet Cible principale avec le bouton Ajouter en surbrillance](assets/deliv_coup_05.png)
+   ![Boîte de dialogue de la cible Select sur l’onglet Cible principale avec le bouton Ajouter en surbrillance](assets/deliv_coup_05.png)
 
 1. Saisissez un objet et ajoutez du contenu au message.
 
@@ -180,7 +186,7 @@ L’analyse de la diffusion s’arrête s’il y a moins de coupons que de messa
 1. Cliquez sur **[!UICONTROL Pour]**.
 1. Dans **[!UICONTROL Choix de la cible]**, allez dans l&#39;onglet **[!UICONTROL Exclusions]**.
 
-   ![Sélectionnez la boîte de dialogue cible avec l’onglet Exclusions mis en surbrillance et le lien Modifier pour les paramètres d’exclusion](assets/deliv_coup_18.png)
+   ![Boîte de dialogue de la cible Select avec l’onglet Exclusions mis en surbrillance et le lien Modifier pour les paramètres d’exclusion](assets/deliv_coup_18.png)
 
 1. Dans la section paramètres d&#39;exclusion, cliquez sur **[!UICONTROL Editer]**.
 1. Saisissez le nombre de messages à envoyer dans **[!UICONTROL Limiter la diffusion à … messages]** et cliquez sur **[!UICONTROL OK]**. Vous pouvez envoyer la diffusion.

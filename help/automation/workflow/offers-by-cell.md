@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '182'
-ht-degree: 85%
+source-wordcount: '220'
+ht-degree: 70%
 ---
 # Offres par cellule{#offers-by-cell}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment sélectionner l&#39;emplacement, définir des sous-ensembles avec des règles de filtrage et de limitation et choisir l&#39;offre pour chaque sous-ensemble dans Interaction afin de spécifier une offre à présenter pour chaque segment.
+
+>[!ENDSHADEBOX]
 
 L&#39;activité **[!UICONTROL Offres par cellules]** vous permet de répartir la population entrante (par exemple issue d&#39;une requête) en plusieurs segments, et de définir une offre à proposer pour chacun de ces segments.
 

@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1664'
-ht-degree: 100%
+source-wordcount: '1697'
+ht-degree: 98%
 ---
 # Création de votre premier rapport d’analyse descriptive {#using-the-descriptive-analysis-wizard}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lancer l’assistant d’analyse descriptive, définir un filtre afin de pouvoir produire des statistiques sur une partie des données et configurer les modèles de distribution qualitative et quantitative.
+
+>[!ENDSHADEBOX]
 
 Pour créer un rapport d’analyse descriptive, utilisez l’assistant dédié. Son paramétrage dépend des données à analyser et du rendu souhaité.
 

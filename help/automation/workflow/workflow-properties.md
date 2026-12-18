@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
-ht-degree: 94%
+source-wordcount: '802'
+ht-degree: 89%
 ---
 # Propriétés d&#39;exécution{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment planifier les workflows de campagne par priorité ou par périodes de faible activité, consigner les requêtes SQL dans le journal et configurer la gestion des erreurs afin de pouvoir avertir les superviseurs par e-mail lorsqu&#39;un statut de workflow passe à Échec.
+
+>[!ENDSHADEBOX]
 
 ## Onglet Exécution {#execution-tab}
 

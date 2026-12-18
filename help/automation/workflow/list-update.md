@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '609'
-ht-degree: 88%
+source-wordcount: '650'
+ht-degree: 82%
 ---
 # Mise à jour de liste{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment stocker une population dans une liste de destinataires, créer la liste avec un nom calculé et la purger ou l&#39;ajouter afin de pouvoir contrôler le contenu de la liste à chaque mise à jour.
+
+>[!ENDSHADEBOX]
 
 Une activité de type **Mise à jour de liste** enregistre la population spécifiée par la transition dans une liste de destinataires.
 
@@ -90,6 +94,6 @@ Identifie la population à sauvegarder dans le groupe.
 
 Cette vidéo montre comment créer une liste de destinataires à partir de l’Explorateur.
 
->[!VIDEO](https://video.tv.adobe.com/v/30599?captions=fre_fr)
+>[!VIDEO](https://video.tv.adobe.com/v/25602/quality=12)
 
 D’autres vidéos pratiques sur Campaign sont disponibles [ici](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=fr){target="_blank"}.

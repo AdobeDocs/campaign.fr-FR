@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 83%
+source-wordcount: '1286'
+ht-degree: 81%
 ---
 # Diffusion{#delivery}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer l’activité de diffusion en choisissant la diffusion, les destinataires, le contenu et l’action à exécuter afin de pouvoir créer, préparer, démarrer ou envoyer un BAT de diffusion.
+
+>[!ENDSHADEBOX]
 
 Une activité de type **Diffusion** vous permet de créer une action de diffusion. Elle peut être créée à l’aide d’éléments d’entrée.
 
@@ -59,7 +65,7 @@ Pour la paramétrer, éditez l&#39;activité et renseignez les options de la dif
 
      La liste propose les diffusions non terminées présentes dans le dossier de **Diffusions** par défaut. Pour accéder aux autres diffusions, cliquez sur l&#39;icône **[!UICONTROL Choisir le lien]**.
 
-     ![Section de diffusion avec Explicite sélectionnée et icône Sélectionner le lien en regard du champ Diffusion](assets/diffusion_edit_1.png)
+     ![Section de diffusion avec Explicite sélectionnée et icône de lien Select en regard du champ Diffusion](assets/diffusion_edit_1.png)
 
      Sélectionnez le dossier visé dans la liste déroulante du champ **[!UICONTROL Dossier]** ou cliquez sur **[!UICONTROL Afficher les fils]** pour afficher toutes les diffusions contenues dans les sous-dossiers :
 

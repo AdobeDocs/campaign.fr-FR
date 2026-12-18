@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1190'
-ht-degree: 84%
+source-wordcount: '1225'
+ht-degree: 81%
 ---
 # Utiliser des modèles de diffusion {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment dupliquer un modèle intégré, convertir une diffusion, créer un modèle à partir de zéro et utiliser des modèles afin de réutiliser une configuration pour faciliter et normaliser votre implémentation.
+
+>[!ENDSHADEBOX]
 
 ## Prise en main des modèles de diffusion
 
@@ -96,7 +103,7 @@ Pour dupliquer un modèle de diffusion, procédez comme suit :
 
 Le modèle est alors ajouté dans la liste des modèles de diffusion. Vous pouvez désormais le sélectionner lors de la création d’une diffusion.
 
-![Le modèle de diffusion répertorie dans une liste déroulante les modèles intégrés et le nouveau modèle personnalisé de diffusion Annonce par e-mail &#x200B;](assets/select-the-new-template.png)
+![Le modèle de diffusion répertorie dans une liste déroulante les modèles intégrés et le nouveau modèle personnalisé de diffusion Annonce par e-mail ](assets/select-the-new-template.png)
 
 ### Conversion d’une diffusion existante en modèle {#convert-an-existing-delivery}
 
@@ -140,7 +147,7 @@ Pour configurer un modèle de diffusion à partir de zéro, procédez comme suit
 
 Pour créer une diffusion basée sur un modèle existant, vous devez sélectionner le modèle dans la liste des modèles de diffusion proposés.
 
-![Le modèle de diffusion répertorie dans une liste déroulante les modèles intégrés et le nouveau modèle personnalisé de diffusion Annonce par e-mail &#x200B;](assets/select-the-new-template.png)
+![Le modèle de diffusion répertorie dans une liste déroulante les modèles intégrés et le nouveau modèle personnalisé de diffusion Annonce par e-mail ](assets/select-the-new-template.png)
 
 Si le modèle ne s’affiche pas, cliquez sur le dossier **[!UICONTROL Choisir le lien]** situé à droite du champ permettant de parcourir les dossiers de Campaign.
 
@@ -172,18 +179,18 @@ Cette action génère une diffusion dans le dossier associé au modèle. Le nom 
 
 La vidéo suivante montre comment configurer un modèle pour une diffusion ad hoc.
 
->[!VIDEO](https://video.tv.adobe.com/v/3409245?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/342082?quality=12)
 
 ### Comment configurer les propriétés des modèles de diffusion
 
 La vidéo suivante montre comment définir les propriétés des modèles de diffusion et explique en détail chaque propriété.
 
->[!VIDEO](https://video.tv.adobe.com/v/3443403?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338969?quality=12)
 
 ### Comment déployer un modèle de diffusion ad hoc
 
 Cette vidéo montre comment déployer un modèle de diffusion email ad hoc. Elle explique aussi la différence entre une diffusion email et un workflow de diffusion.
 
->[!VIDEO](https://video.tv.adobe.com/v/3444959?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338965?quality=12)
 
 D’autres vidéos pratiques sur Campaign sont disponibles [ici](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=fr){target="_blank"}.

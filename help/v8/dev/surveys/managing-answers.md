@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1224'
-ht-degree: 74%
+source-wordcount: '1261'
+ht-degree: 72%
 ---
 # Gestion des réponses{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment stocker les réponses collectées dans des champs archivés, archiver les réponses brutes et attribuer des scores afin de pouvoir enregistrer une copie brute des réponses collectées et utiliser les scores dans des tests ou des scripts.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

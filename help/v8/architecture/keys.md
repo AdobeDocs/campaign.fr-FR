@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '701'
-ht-degree: 55%
+source-wordcount: '739'
+ht-degree: 52%
 ---
 # Gestion des clés et unicité {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser le workflow Alerte relative à l’unicité, lire le tableau Audit de l’unicité et appliquer la diffusion, mettre à jour les données et appliquer des mécanismes de sécurisation des requêtes pour réduire le risque d’insertion de clés en double dans un déploiement Grands comptes (FFDA).
+
+>[!ENDSHADEBOX]
 
 Dans le contexte d’un [Déploiement Enterprise (FFDA)](enterprise-deployment.md), la clé primaire est un identifiant universel unique (UUID), qui est une chaîne de caractères. Pour créer cet UUID, l’élément principal du schéma doit contenir les attributs **autouuid** et **autopk** définis sur **true**.
 

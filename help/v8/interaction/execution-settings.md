@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '178'
-ht-degree: 74%
+source-wordcount: '214'
+ht-degree: 62%
 ---
 # Paramètres d&#39;exécution{#execution-settings}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment planifier une simulation pour une période de faible activité en fonction de la priorité et consigner les requêtes SQL dans le journal afin d’optimiser les performances d’Adobe Campaign et de détecter d’éventuels dysfonctionnements.
+
+>[!ENDSHADEBOX]
 
 Lors de la création d’une simulation, vous pouvez, si nécessaire, spécifier les paramètres d’exécution. Ces paramètres vous permettent d’exécuter la simulation pendant une période de faible activité selon son niveau de priorité ou d’enregistrer les requêtes SQL dans le log. Cette étape est facultative.
 

@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '641'
-ht-degree: 79%
+source-wordcount: '683'
+ht-degree: 74%
 ---
 # Lecture de liste{#read-list}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser l&#39;activité Lecture de liste pour copier les données d&#39;une liste dans la table de travail du workflow, les filtrer et exclure les adresses e-mail d&#39;une cible de diffusion afin de pouvoir utiliser les données tout au long du workflow.
+
+>[!ENDSHADEBOX]
 
 Les données traitées dans un workflow peuvent provenir de listes dont les données ont été préparées et structurées au préalable (lors d&#39;une segmentation antérieure ou d&#39;un chargement de fichier).
 

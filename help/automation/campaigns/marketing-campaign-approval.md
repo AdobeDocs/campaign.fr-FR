@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2799'
-ht-degree: 86%
+source-wordcount: '2825'
+ht-degree: 85%
 ---
 # Configuration et gestion du processus de validation {#approval-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment activer les validations, sélectionner des réviseurs et passer en revue et valider les diffusions afin de pouvoir avertir les opérateurs lorsqu’une action est requise.
+
+>[!ENDSHADEBOX]
 
 Les méthodes et les personnes impliquées dans la création et la validation des campagnes marketing sont spécifiques à chaque organisation. Le processus de validation de la campagne implique la coordination de plusieurs parties prenantes à savoir des spécialistes marketing digital, des responsables de la diffusion, des gestionnaires de contenu et des propriétaires externes tels que des partenaires ou des fournisseurs.
 

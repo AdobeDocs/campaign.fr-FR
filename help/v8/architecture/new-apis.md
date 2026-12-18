@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '492'
-ht-degree: 63%
+source-wordcount: '535'
+ht-degree: 57%
 ---
 # API de campagne FFDA spécifiques{#gs-new-api}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les API xtk.session.ingest et xtk.session.ingestExt dans un appel de workflow ou de SOAP pour insérer, mettre à jour ou supprimer des données afin de pouvoir gérer les données entre la base de données locale de Campaign et la base de données cloud dans un déploiement Enterprise (FFDA).
+
+>[!ENDSHADEBOX]
 
 Dans le contexte d’un [déploiement Grands comptes (FFDA)](enterprise-deployment.md), Campaign v8 est fourni avec deux nouvelles API pour gérer les données entre la base de données locale Campaign et la base de données cloud. Les conditions préalables à leur utilisation sont l&#39;activation du mécanisme d&#39;évaluation sur le schéma. [En savoir plus](staging.md)
 

@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '908'
-ht-degree: 75%
+source-wordcount: '944'
+ht-degree: 72%
 ---
 # Gérer les ressources et les documents {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment associer des documents à une campagne et créer des compositions de diffusion pour le publipostage direct afin de pouvoir regrouper des éléments tels que des documents et des coupons promotionnels et les joindre à une diffusion.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez associer différents documents à une opération : rapports, photos, pages web, diagrammes, etc. Ces documents peuvent avoir n’importe quel format.
 

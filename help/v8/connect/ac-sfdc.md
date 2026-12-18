@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '432'
-ht-degree: 86%
+source-wordcount: '462'
+ht-degree: 81%
 ---
 # Utilisation de Campaign et SFDC{#crm-sfdc}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer le compte externe Salesforce, sélectionner les tables à synchroniser et synchroniser les énumérations afin de pouvoir importer et exporter des données Salesforce dans Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Découvrez comment configurer le connecteur CRM Campaign pour connecter Campaign v8 à **Salesforce.com**.
 
@@ -107,4 +113,4 @@ Pour synchroniser les données entre Adobe Campaign et SFDC, créez un workflow
 
 Pour en savoir plus sur la synchronisation des données, consultez [cette page](crm-data-sync.md).
 
-En savoir plus sur la gestion des énumérations dans la campagne [&#x200B; sur cette page](../config/enumerations.md).
+En savoir plus sur la gestion des énumérations dans la campagne [ sur cette page](../config/enumerations.md).

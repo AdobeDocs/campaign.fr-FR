@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2368'
-ht-degree: 82%
+source-wordcount: '2394'
+ht-degree: 81%
 ---
 # Surveiller l’exécution des workflows {#monitoring-workflow-execution}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment afficher la progression, lire les journaux, gérer les erreurs, empêcher les exécutions simultanées et supprimer les données obsolètes pour éviter une croissance exponentielle de la base de données.
+
+>[!ENDSHADEBOX]
 
 Cette section présente des informations sur la manière de surveiller l’exécution de vos workflows.
 

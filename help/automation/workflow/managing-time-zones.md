@@ -29,12 +29,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '299'
-ht-degree: 93%
+source-wordcount: '334'
+ht-degree: 84%
 ---
 # Gérer les fuseaux horaires{#managing-time-zones}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment choisir le fuseau horaire des activités planifiées et le remplacer pour une activité spécifique, telle que l’importation de données, afin de lier les dates au fuseau horaire approprié.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign vous permet de gérer les décalages horaires entre les différents pays concernés par la même instance. La configuration appliquée est paramétrée lors de la création de l’instance.
 

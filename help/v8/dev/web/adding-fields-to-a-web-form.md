@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3231'
-ht-degree: 74%
+source-wordcount: '3264'
+ht-degree: 73%
 ---
 # Ajouter des champs à un formulaire web{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment ajouter des champs de saisie, des listes déroulantes, des cases à cocher, des boutons radio, des grilles et des captchas à un formulaire web afin de permettre aux utilisateurs de saisir des informations et de sélectionner des options.
+
+>[!ENDSHADEBOX]
 
 Dans un formulaire web, les champs permettent aux utilisateurs et utilisatrices de saisir des informations et de sélectionner des options. Les formulaires web peuvent proposer des champs de saisie, des champs de sélection, ainsi que des contenus statiques et avancés (captcha, abonnements, etc.).
 

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 67%
+source-wordcount: '717'
+ht-degree: 63%
 ---
 # Cas d’utilisation : affichage d’un rapport sur les réponses à un questionnaire en ligne{#use-case-displaying-report-on-answers-to-an-online-survey}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un workflow qui collecte les réponses aux questionnaires dans une liste, crée un cube à partir de la liste et crée un rapport avec un tableau croisé dynamique afin que vous puissiez afficher la répartition des réponses.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

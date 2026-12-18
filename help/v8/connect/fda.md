@@ -5,6 +5,7 @@ feature: Federated Data Access
 role: Admin
 level: Beginner
 exl-id: 0259b3bd-9dc2-44f9-a426-c4af46b00a4e
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lM7a0NhOPSZsHW4X60S3-TTlnnuTMb1Ip30uRpBctEQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '768'
-ht-degree: 93%
+source-wordcount: '801'
+ht-degree: 89%
 ---
 # Federated Data Access (FDA){#gs-fda}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment connecter Campaign à des bases de données externes avec le connecteur FDA, appliquer les bonnes pratiques et les limites et utiliser des données externes dans les workflows sans affecter vos données de base de données cloud Campaign.
+
+>[!ENDSHADEBOX]
 
 Utilisez le connecteur FDA (Federated Data Access) pour connecter Campaign à une ou plusieurs **bases de données externes** et traiter les informations stockées dans celles-ci sans affecter vos données provenant des bases cloud de Campaign. Vous pouvez ensuite accéder à des données externes sans modifier la structure des données Adobe Campaign.
 

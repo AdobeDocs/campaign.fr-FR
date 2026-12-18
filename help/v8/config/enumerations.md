@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '877'
-ht-degree: 83%
+source-wordcount: '909'
+ht-degree: 80%
 ---
 # Utiliser les énumérations {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les types d&#39;énumérations et configurer le cleansing des alias afin de normaliser les valeurs de champ, de rendre la saisie des données plus cohérente et de simplifier les requêtes.
+
+>[!ENDSHADEBOX]
 
 Une énumération (également appelée liste détaillée) est une liste prédéfinie de valeurs que vous pouvez utiliser pour renseigner certains champs. Les énumérations permettent de normaliser les valeurs de champ, de rendre la saisie de données plus cohérente et de simplifier les requêtes.
 

@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 78%
+source-wordcount: '365'
+ht-degree: 69%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner un destinataire dans l&#39;onglet Aperçu et lisez la section Points / Règle / Description afin de pouvoir noter les e-mails et voir si un message risque d&#39;être considéré comme indésirable.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign peut être configuré pour fonctionner avec [SpamAssassin](https://spamassassin.apache.org){target="_blank"}, service tiers destiné à filtrer les e-mails indésirables. Cela permet d’attribuer un score aux e-mails afin de déterminer si un message risque d’être considéré comme indésirable par les outils anti-spams utilisés à sa réception.
 

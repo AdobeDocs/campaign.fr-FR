@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1920'
-ht-degree: 85%
+source-wordcount: '1953'
+ht-degree: 84%
 ---
 # Traduire un formulaire web{#translating-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment choisir les langues, collecter et traduire des chaînes dans l’éditeur, exporter et importer des chaînes afin de les traduire à l’aide d’un outil autre qu’Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Il est possible de localiser une seule application Web dans plusieurs langues.
 
@@ -188,7 +192,7 @@ si la langue est le premier ou le seul paramètre de l&#39;URL. Par exemple : *
 &lang=xx
 ```
 
-lorsque d&#39;autres paramètres précèdent celui de la langue dans l&#39;URL. Par exemple : **https://myserver/webApp/APP34?status=1&lang=en**
+lorsque d&#39;autres paramètres précèdent celui de la langue dans l&#39;URL. Par exemple : **https://myserver/webApp/APP34?status=1&amp;lang=en**
 
 Les langues de traduction et les dictionnaires disponibles par défaut sont répertoriés ci-dessous.
 
@@ -449,7 +453,7 @@ Vous pouvez ajouter les caractères **?lang=es** ou **?lang=de** pour l&#39;affi
 >[!NOTE]
 >
 >Si d&#39;autres paramètres sont déjà utilisés pour cette application web, ajoutez les caractères **&amp;lang=**.\
->Par exemple : **https://myserver/webApp/APP34?status=1&lang=en**
+>Par exemple : **https://myserver/webApp/APP34?status=1&amp;lang=en**
 
 ## Configuration avancée de traduction {#advanced-translation-configuration}
 

@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '582'
-ht-degree: 57%
+source-wordcount: '622'
+ht-degree: 53%
 ---
 # Su de votre délivrabilité{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les outils de surveillance de la délivrabilité, tels que l&#39;Inbox rendering, les statistiques de diffusion et les tests SpamAssassin, et comment appliquer les directives de surveillance afin de suivre les mesures de qualité des données et de réputation qui peuvent avoir un impact sur votre délivrabilité.
+
+>[!ENDSHADEBOX]
 
 Vous trouverez ci-dessous des détails sur les différents outils de surveillance fournis par Adobe Campaign, ainsi que des directives supplémentaires sur l’exploitation des fonctionnalités offertes par Adobe Campaign pour surveiller la délivrabilité de votre plateforme.
 
@@ -74,7 +80,7 @@ Utilisez [SpamAssassin](spamassassin.md) pour tester le contenu de votre e-mail 
 
 >[!NOTE]
 >
->Le Panneau de Contrôle est disponible pour les utilisateurs de Campaign v8 Managed Cloud Services. En savoir plus sur le [Panneau de contrôle](../config/self-service.md).
+>Le Panneau de Contrôle est disponible pour les utilisateurs et utilisatrices de Campaign v8 Managed Cloud Services. En savoir plus sur le [Panneau de contrôle](../config/self-service.md).
 
 Le [Panneau de Contrôle](https://experienceleague.adobe.com/fr/docs/control-panel/using/control-panel-home.html?lang=fr){target="_blank"} de Campaign fournit des fonctionnalités de surveillance de la délivrabilité, notamment la gestion des sous-domaines et des certificats, la surveillance des profils actifs, ainsi que les mesures de débit et de latence des diffusions.
 

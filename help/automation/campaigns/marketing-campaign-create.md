@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1550'
-ht-degree: 76%
+source-wordcount: '1579'
+ht-degree: 74%
 ---
 # Créer les programmes et les campagnes{#create-programs-and-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer la hiérarchie des plans et programmes, créer une campagne et utiliser le tableau de bord de la campagne afin de pouvoir gérer et orchestrer des actions marketing.
+
+>[!ENDSHADEBOX]
 
 Les composants d’orchestration de Campaign se trouvent dans l’onglet **[!UICONTROL Campagnes]** : vous y trouverez un aperçu des programmes et campagnes marketing, ainsi que des éléments connexes.
 
@@ -225,4 +231,4 @@ Vous pouvez également utiliser le lien contenu dans les messages de notificatio
 
 Cette vidéo explique comment créer un plan marketing, des programmes et des campagnes.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449897?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/333810?quality=12)

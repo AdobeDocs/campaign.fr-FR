@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1390'
-ht-degree: 83%
+source-wordcount: '1428'
+ht-degree: 81%
 ---
 # Déduplication{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment unifier les flux entrants avec une activité Union, configurer la méthode de déduplication pour exclure les doublons et fusionner les champs en un seul enregistrement, afin d&#39;éviter d&#39;envoyer une diffusion au même destinataire plusieurs fois.
+
+>[!ENDSHADEBOX]
 
 La déduplication supprime les doublons dans le ou les résultats des activités entrantes. La déduplication peut être effectuée en fonction de l’adresse e-mail, du numéro de téléphone ou d’un autre champ.
 
@@ -88,7 +92,7 @@ Pour paramétrer une déduplication, vous devez renseigner son libellé, la mét
 
 1. L&#39;option **[!UICONTROL Autre]** permet, à l&#39;étape suivante, de sélectionner le ou les critères à utiliser en cas de valeurs identiques :
 
-   ![Étape d&#39;identification des doublons avec la fenêtre Select an expression et le champ Date de naissance sélectionné](assets/s_user_segmentation_dedup_param3.png)
+   ![Étape d&#39;identification des doublons avec la fenêtre Sélectionner une expression et le champ Date de naissance sélectionnés](assets/s_user_segmentation_dedup_param3.png)
 
 1. Sélectionnez dans la liste déroulante la méthode de déduplication à utiliser et indiquez le nombre de doublons à conserver.
 

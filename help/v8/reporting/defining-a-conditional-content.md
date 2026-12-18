@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '294'
-ht-degree: 100%
+source-wordcount: '331'
+ht-degree: 88%
 ---
 # Définition d’un contenu conditionnel{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir des conditions de visibilité pour les éléments de rapport et utiliser une activité Test pour modifier la séquence de pages afin que vous puissiez contrôler les éléments et les pages affichés en fonction des conditions.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez conditionner l&#39;affichage de certains éléments d&#39;un rapport ou d&#39;une ou plusieurs pages du rapport.
 

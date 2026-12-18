@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1798'
-ht-degree: 80%
+source-wordcount: '1838'
+ht-degree: 78%
 ---
 # Utilisation de l’activité de validation en local{#using-the-local-approval-activity}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un modèle de répartition de données, créer le workflow de ciblage avec des activités Validation en local et Attente , et effectuer le suivi des tâches de validation afin de pouvoir configurer un processus de validation des destinataires avant l&#39;envoi de la diffusion.
+
+>[!ENDSHADEBOX]
 
 Intégrée à un workflow de ciblage, l&#39;activité **[!UICONTROL Validation en local]** permet de mettre en place un processus de validation des destinataires avant l&#39;envoi de la diffusion.
 

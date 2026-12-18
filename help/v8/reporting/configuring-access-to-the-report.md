@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 100%
+source-wordcount: '859'
+ht-degree: 95%
 ---
 # Configuration de l’accès au rapport{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir le contexte d&#39;affichage et l&#39;autorisation d&#39;accès, créer un lien vers un rapport, le prévisualiser et le publier afin de pouvoir le partager avec d&#39;autres opérateurs et l&#39;afficher dans la liste des rapports disponibles.
+
+>[!ENDSHADEBOX]
 
 ## Contexte d&#39;affichage des rapports {#report-display-context}
 

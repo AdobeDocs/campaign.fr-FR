@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
-ht-degree: 94%
+source-wordcount: '640'
+ht-degree: 88%
 ---
 # Collecteur de fichiers{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer l&#39;activité Collecteur de fichiers, gérer les erreurs et traiter les fichiers de manière séquentielle dans une boucle afin de surveiller l&#39;arrivée des fichiers dans un répertoire et d&#39;activer une transition pour chaque fichier reçu.
+
+>[!ENDSHADEBOX]
 
 Le **Collecteur de fichiers** surveille l’arrivée d’un ou plusieurs fichiers dans un répertoire et active sa transition pour chacun des fichiers reçus. Pour chaque événement, une variable **[!UICONTROL filename]** contient le nom complet du fichier reçu. Les fichiers collectés sont déplacés vers un autre répertoire à des fins d’archivage et pour s’assurer qu’ils ne sont comptabilisés qu’une seule fois.
 

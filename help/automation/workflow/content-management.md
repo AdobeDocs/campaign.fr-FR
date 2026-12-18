@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '612'
-ht-degree: 84%
+source-wordcount: '646'
+ht-degree: 80%
 ---
 # Gestion de contenu{#content-management}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner du contenu, mettre à jour son objet ou son contenu XML et l&#39;enregistrer ou le générer afin de pouvoir créer et manipuler du contenu et générer des fichiers en fonction de ce contenu.
+
+>[!ENDSHADEBOX]
 
 Une activité **Gestion de contenu** vous permet de créer et de manipuler un contenu ainsi que de générer les fichiers à partir de ce contenu. Ce contenu peut ensuite être diffusé à l’aide d’une activité « Diffusion ».
 

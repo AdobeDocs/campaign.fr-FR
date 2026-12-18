@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '632'
-ht-degree: 93%
+source-wordcount: '666'
+ht-degree: 94%
 ---
 # Import et export d&#39;audiences{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment importer des audiences d&#39;Audience Manager dans Adobe Campaign et exporter une audience Campaign avec un workflow afin de trouver et d&#39;utiliser votre nouvelle audience après la synchronisation.
+
+>[!ENDSHADEBOX]
 
 ## Importer une audience {#importing-an-audience}
 
@@ -48,7 +52,7 @@ Vous pouvez importer des audiences/segments à partir d’Audience Manager dans 
 
    ![](assets/aam_import_audience.png)
 
-1. Dans la fenêtre qui s’ouvre, cliquez sur **[!UICONTROL Sélectionner une audience partagée]** pour accéder à la liste des audiences partagées/segments disponibles à partir des autres [!DNL Adobe CX Enterprise] solutions.
+1. Dans la fenêtre qui s’ouvre, cliquez sur **[!UICONTROL Sélectionner une audience partagée]** pour accéder à la liste des audiences/segments partagés disponibles depuis les autres solutions [!DNL Adobe CX Enterprise].
 1. Sélectionnez une audience et confirmez. Les informations de l’audience sont automatiquement renseignées.
 
    Veuillez noter que pour pouvoir importer une audience partagée, le produit **[!UICONTROL Audience partagée]** devrait vous être assigné dans la console d&#39;administration et vous devriez être administrateur dans Audience Manager. Pour en savoir plus à ce sujet, consultez la [documentation de la console d&#39;administration](https://helpx.adobe.com/fr/enterprise/managing/user-guide.html).
@@ -99,7 +103,7 @@ Vous pouvez exporter une audience à partir d’Adobe Campaign vers Audience M
 
 L’audience est ensuite exportée. L’activité de sauvegarde d’audience comporte deux transitions sortantes. La transition principale contient les personnes destinataires qui ont été exportées avec succès. L’autre transition contient les personnes destinataires qui n’auraient pas pu être mappées avec un identifiant de visiteur ou de visiteuse, ou un identifiant déclaré.
 
-La synchronisation entre les solutions prend entre 24 et 36 heures. Passé ce délai, vous pourrez trouver votre nouvelle audience et la réutiliser dans d&#39;autres solutions [!DNL CX Enterprise]. Pour plus d’informations sur l’utilisation d’une audience partagée Adobe Campaign, consultez cette [documentation](https://experienceleague.adobe.com/fr/docs/core-services/interface/services/audiences/create){target="_blank"}.
+La synchronisation entre les solutions prend entre 24 et 36 heures. Au terme de cette période, vous pouvez accéder à votre nouvelle audience et la réutiliser dans d’autres solutions [!DNL CX Enterprise]. Pour plus d’informations sur l’utilisation d’une audience partagée Adobe Campaign, consultez cette [documentation](https://experienceleague.adobe.com/fr/docs/core-services/interface/services/audiences/create){target="_blank"}.
 
 >[!NOTE]
 >

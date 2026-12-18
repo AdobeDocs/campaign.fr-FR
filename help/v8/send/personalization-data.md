@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '654'
-ht-degree: 92%
+source-wordcount: '691'
+ht-degree: 87%
 ---
 # Sources de données de personnalisation{#personalization-data}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les données de personnalisation de la base de données Campaign, d&#39;un fichier externe et d&#39;une source FDA, et optimiser la personnalisation afin d&#39;améliorer les performances de l&#39;analyse de diffusion lors du traitement de gros volumes de données.
+
+>[!ENDSHADEBOX]
 
 Les données de personnalisation peuvent être récupérées à partir de différents types de sources : source de données de la base de données Campaign, de fichier externe ou de base de données externe.
 

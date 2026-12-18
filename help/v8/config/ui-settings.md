@@ -5,6 +5,7 @@ feature: Application Settings
 role: Admin, Developer
 level: Beginner
 exl-id: 9fa6fc42-45be-41db-9b4a-19b3b0c40dcd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/2hwiutGxqcitRmeG9ceUMCW1rBGNomWMK8aM2ZDAJ-0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1120'
-ht-degree: 72%
+source-wordcount: '1156'
+ht-degree: 70%
 ---
 # Paramètres de l’interface utilisateur de Campaign {#ui-settings}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment gérer et personnaliser des listes en chargeant plus d&#39;enregistrements, en ajoutant et en supprimant des colonnes, en enregistrant une configuration de liste et en triant les données afin d&#39;afficher plus d&#39;informations ou de masquer les colonnes inutilisées.
+
+>[!ENDSHADEBOX]
 
 ## Unités par défaut {#default-units}
 

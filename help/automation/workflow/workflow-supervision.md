@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '773'
-ht-degree: 82%
+source-wordcount: '814'
+ht-degree: 78%
 ---
 # Cas d’utilisation : supervision de vos workflows{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un workflow de surveillance avec une requête JavaScript, une activité Test et un modèle de diffusion afin de surveiller les workflows en pause, arrêtés ou en erreur et d&#39;envoyer un message à un superviseur.
+
+>[!ENDSHADEBOX]
 
 Ce cas pratique détaille la création d&#39;un workflow qui permet de surveiller le statut d&#39;un ensemble de workflows dont l&#39;état est &quot;en pause&quot;, &quot;stoppé&quot; ou &quot;en erreur&quot;.
 

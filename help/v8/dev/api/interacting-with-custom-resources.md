@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
-ht-degree: 93%
+source-wordcount: '180'
+ht-degree: 75%
 ---
 # Interagir avec des ressources personnalisées {#interacting-with-custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser le point d’entrée customResources pour exposer les ressources personnalisées de Campaign dans REST afin de pouvoir intégrer des entités personnalisées à des points d’entrée externes et comment effectuer des opérations de création, de mise à jour ou de suppression.
+
+>[!ENDSHADEBOX]
 
 Le point d’entrée **/customResources** vous permet d’exposer les ressources personnalisées Campaign dans REST. Grâce à cette API, l’intégration entre les entités personnalisées et les points d’entrée externes est possible.
 

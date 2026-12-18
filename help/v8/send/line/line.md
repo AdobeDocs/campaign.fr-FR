@@ -33,16 +33,22 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1746'
-ht-degree: 69%
+source-wordcount: '1781'
+ht-degree: 68%
 ---
 # Création de diffusions LINE
 
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer le canal LINE, créer une diffusion, définir le type de contenu et accéder aux rapports afin d&#39;envoyer des messages LINE et de mesurer l&#39;efficacité de votre diffusion.
+
+>[!ENDSHADEBOX]
+
 LINE est une application gratuite de messagerie instantanée, d’appels vocaux et vidéo, disponible sur tous les appareils mobiles et sur PC. Vous pouvez utiliser Adobe Campaign pour envoyer des messages LINE.
 
-[!DNL LINE] peut également être associé au module des messages transactionnels pour envoyer des messages en temps réel sur l&#39;application [!DNL LINE] installée sur les appareils mobiles des clients. Pour en savoir plus à ce sujet, consultez cette [page](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) dans la documentation de Campaign Classic v7.
+[!DNL LINE] peut également être associé au module des messages transactionnels pour envoyer des messages en temps réel sur l&#39;application [!DNL LINE] installée sur les appareils mobiles des clients. Pour en savoir plus à ce sujet, consultez cette [page](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) dans la documentation de Campaign Classic v7.
 
 ![Conversation de l&#39;application LINE affichant un message texte reçu d&#39;un compte de boutique](assets/line_message.png)
 
@@ -95,10 +101,10 @@ Après avoir créé votre service [!DNL LINE], vous devez configurer le compte e
 
    ![Onglet LINE du compte externe avec les champs identifiant du canal, clé secrète, jeton d&#39;accès et service d&#39;abonnement LINE](assets/line_config_2.png)
 
-   * **[!UICONTROL Alias du canal]**&#x200B;[!DNL LINE] : est fourni via votre compte dans l&#39;onglet **[!UICONTROL Channels]** > **[!UICONTROL Technical configuration]**.
-   * **[!UICONTROL Identifiant du canal]**&#x200B;[!DNL LINE] : est fourni via votre compte dans l&#39;onglet **[!UICONTROL Channels]**> **[!UICONTROL Basic Information panel]**.
-   * **[!UICONTROL Clé secrète du canal]**&#x200B;[!DNL LINE] : est fourni via votre compte dans l&#39;onglet **[!UICONTROL Channels]**> **[!UICONTROL Basic Information panel]**.
-   * **[!UICONTROL Jeton d&#39;accès]**&#x200B;[!DNL LINE] : est fourni via votre compte sur le portail destiné aux développeurs ou en cliquant sur le bouton **[!UICONTROL Récupérer le jeton d&#39;accès]**.
+   * **[!UICONTROL Alias du canal]**[!DNL LINE] : est fourni via votre compte dans l&#39;onglet **[!UICONTROL Channels]** > **[!UICONTROL Technical configuration]**.
+   * **[!UICONTROL Identifiant du canal]**[!DNL LINE] : est fourni via votre compte dans l&#39;onglet **[!UICONTROL Channels]**> **[!UICONTROL Basic Information panel]**.
+   * **[!UICONTROL Clé secrète du canal]**[!DNL LINE] : est fourni via votre compte dans l&#39;onglet **[!UICONTROL Channels]**> **[!UICONTROL Basic Information panel]**.
+   * **[!UICONTROL Jeton d&#39;accès]**[!DNL LINE] : est fourni via votre compte sur le portail destiné aux développeurs ou en cliquant sur le bouton **[!UICONTROL Récupérer le jeton d&#39;accès]**.
    * **[!UICONTROL Date d&#39;expiration du jeton d&#39;accès]** : permet de spécifier la date d&#39;expiration d&#39;Access token.
    * **[!UICONTROL Service d&#39;abonnement LINE]** : permet de spécifier le service auquel les utilisateurs seront abonnés.
 
@@ -136,7 +142,7 @@ Pour créer une diffusion [!DNL LINE] vous devez suivre les étapes suivantes :
 
 1. Cliquez sur **[!UICONTROL Ajouter]** pour sélectionner la **[!UICONTROL population cible de la diffusion]**.
 
-   ![Boîte de dialogue Sélectionner la cible, onglet Cible principale, avec le bouton Ajouter pour la population cible de la diffusion](assets/line_message_09.png)
+   ![Boîte de dialogue de la cible Select, onglet Cible principale, avec le bouton Ajouter pour la population cible de la diffusion](assets/line_message_09.png)
 
 1. Choisissez si vous souhaitez cibler directement les abonnés [!DNL LINE] ou si vous souhaitez cibler les utilisateurs en fonction de leur abonnement [!DNL LINE] et cliquez sur **[!UICONTROL Suivant]**. Dans cet exemple, nous avons sélectionné **[!UICONTROL Par abonnement LINE V2]**.
 
@@ -262,7 +268,7 @@ Dans cet exemple, nous allons créer et paramétrer un message texte et une imag
 
    Pour plus d&#39;informations, voir la section [Identification des populations ciblées](../../start/create-message.md#target-population).
 
-   ![Diffusion avec le lien À et la boîte de dialogue Sélectionner la cible affichant le bouton Ajouter pour définir la population cible](assets/line_usecase_02.png)
+   ![Diffusion avec le lien À et la boîte de dialogue Select Target affichant le bouton Ajouter pour définir la population cible](assets/line_usecase_02.png)
 
 1. Cliquez sur **[!UICONTROL Ajouter]** pour créer votre message et sélectionnez le **[!UICONTROL Type de contenu]**.
 

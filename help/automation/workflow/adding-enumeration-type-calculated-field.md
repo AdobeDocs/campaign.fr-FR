@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 78%
+source-wordcount: '685'
+ht-degree: 74%
 ---
 # Ajouter un champ calculé de type Énumération {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter un champ calculé de type Enumérations à une requête et gérer les valeurs d&#39;énumération manquantes avec un avertissement ou une erreur, afin de faciliter la lecture du résultat de la requête.
+
+>[!ENDSHADEBOX]
 
 Nous allons créer ici une requête avec un champ calculé de type **[!UICONTROL Énumérations]**. Ce champ génère une colonne supplémentaire dans la fenêtre de prévisualisation des données. Cette colonne spécifie les valeurs numériques renvoyées pour chaque destinataire (0, 1 et 2). Un genre sera attribué à chaque valeur de la nouvelle colonne : « Homme » pour « 1 », « Femme » pour « 2 » ou « Non indiqué » si la valeur est égale à « 0 ».
 

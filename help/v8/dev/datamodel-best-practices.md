@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2788'
-ht-degree: 94%
+source-wordcount: '2827'
+ht-degree: 93%
 ---
 # Bonnes pratiques relatives au modèle de données {#data-model-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** découvrez comment décider des données à envoyer à Adobe Campaign, gérer les identifiants et les liens, et appliquer les recommandations de performances et de tables volumineuses afin de pouvoir construire des bases solides lors de la conception de votre modèle de données Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Ce document présente les principales recommandations lors de la conception de votre modèle de données Adobe Campaign.
 

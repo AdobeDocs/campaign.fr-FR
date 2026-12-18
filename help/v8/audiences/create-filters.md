@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2493'
-ht-degree: 69%
+source-wordcount: '2532'
+ht-degree: 68%
 ---
 # Utilisation des filtres{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser des filtres prédéfinis, des filtres rapides et des filtres avancés afin de pouvoir accéder rapidement à un sous-ensemble défini, créer des filtres personnalisés sur des champs spécifiques, et enregistrer et partager des filtres avancés avec d&#39;autres utilisateurs de Campaign.
+
+>[!ENDSHADEBOX]
 
 Le filtrage des données consiste à réduire un jeu de données aux enregistrements qui correspondent à des critères spécifiques. Ce sous-ensemble peut ensuite être utilisé pour des actions ciblées (telles que des mises à jour ou la création d’audiences) ou pour des analyses.
 
@@ -335,7 +341,7 @@ Définissez les conditions de filtrage. Dans l&#39;exemple ci-dessous, vous alle
 
    ![Boîte de dialogue de filtre avancé avec l’expression Numéro de compte et la liste déroulante Opérateur ouverte](assets/select-operator.png)
 
-1. Sélectionnez une valeur attendue dans la colonne **[!UICONTROL Valeur]**. Vous pouvez combiner plusieurs filtres pour affiner votre requête. Pour ajouter une condition de filtre, cliquez sur **[!UICONTROL Ajouter]**.
+1. Select une valeur attendue de la colonne **[!UICONTROL Valeur]**. Vous pouvez combiner plusieurs filtres pour affiner votre requête. Pour ajouter une condition de filtre, cliquez sur **[!UICONTROL Ajouter]**.
 
    ![La boîte de dialogue de filtrage avancé avec le numéro de compte commence par NL et une nouvelle ligne Et est ajoutée](assets/add-an-exp.png)
 

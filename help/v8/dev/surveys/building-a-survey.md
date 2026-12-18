@@ -15,12 +15,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1034'
-ht-degree: 77%
+source-wordcount: '1071'
+ht-degree: 74%
 ---
 # Conception d’un questionnaire{#building-a-survey}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un questionnaire, ajouter des champs et configurer des contrôles à choix multiples et des conteneurs de questions afin de mettre le questionnaire à la disposition des utilisateurs et de collecter et archiver les réponses dans la base de données.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -42,7 +48,7 @@ Les pages du formulaire sont créées à l’aide d’un éditeur spécifique qu
 
 >[!NOTE]
 >
->La définition du contenu et de la mise en page des écrans d&#39;un formulaire web sont présentés dans [ce document &#x200B;](../web/about-web-forms.md).
+>La définition du contenu et de la mise en page des écrans d&#39;un formulaire web sont présentés dans [ce document ](../web/about-web-forms.md).
 
 ## Ajouter des champs {#adding-fields}
 
@@ -120,7 +126,7 @@ Le libellé de la question est saisi dans le champ de libellé. Dans ce cas, le 
 
 >[!NOTE]
 >
->L&#39;utilisation de l&#39;éditeur HTML est présentée dans [ce document &#x200B;](../web/about-web-forms.md).
+>L&#39;utilisation de l&#39;éditeur HTML est présentée dans [ce document ](../web/about-web-forms.md).
 
 Par exemple :
 

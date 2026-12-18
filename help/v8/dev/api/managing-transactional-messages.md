@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
-ht-degree: 80%
+source-wordcount: '784'
+ht-degree: 76%
 ---
 # Gestion des messages transactionnels {#managing-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment envoyer un événement transactionnel avec l’API des messages transactionnels REST, définir l’en-tête et le corps de la requête et vérifier le statut de l’événement afin de pouvoir intégrer le déclenchement de l’événement dans votre site web.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

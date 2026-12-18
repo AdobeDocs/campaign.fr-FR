@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '156'
-ht-degree: 79%
+source-wordcount: '194'
+ht-degree: 63%
 ---
 # Envoyer votre diffusion SMS à l’audience {#sms-send-audience}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment envoyer une diffusion SMS validée à son audience, choisir une action d’envoi et exécuter l’analyse afin de voir le volume réel de l’audience avant que la diffusion ne soit confirmée.
+
+>[!ENDSHADEBOX]
 
 Une fois votre SMS validé, vous pouvez désormais l’envoyer à son audience.
 

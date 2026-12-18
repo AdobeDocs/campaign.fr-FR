@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '730'
-ht-degree: 63%
+source-wordcount: '760'
+ht-degree: 61%
 ---
 # Règles de présentation{#presentation-rules}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer une règle de type Présentation des offres et l&#39;appliquer afin qu&#39;une offre rejetée par un destinataire ne soit pas proposée à nouveau à ce destinataire.
+
+>[!ENDSHADEBOX]
 
 ## Création d&#39;une règle de présentation {#creating-a-presentation-rule}
 
@@ -54,7 +58,7 @@ Vous allez donc paramétrer votre règle de façon à ne proposer de voyages au 
 
 1. Cliquez sur le lien **[!UICONTROL Critères d&#39;application de la règle]** et choisissez le noeud **[!UICONTROL Catégorie]** comme expression.
 
-   ![Fenêtre de requête avec la boîte de dialogue Sélectionner une expression ouverte pour choisir le champ Catégorie](assets/offer_typology_example_004.png)
+   ![Fenêtre de requête avec la boîte de dialogue Select an expression ouverte pour choisir le champ Catégorie](assets/offer_typology_example_004.png)
 
 1. Sélectionnez la catégorie correspondant à vos offres de voyage pour le Canada puis cliquez sur **[!UICONTROL OK]** pour fermer la fenêtre de requête.
 

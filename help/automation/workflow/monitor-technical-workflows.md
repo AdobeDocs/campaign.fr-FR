@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '538'
-ht-degree: 92%
+source-wordcount: '571'
+ht-degree: 87%
 ---
 # Surveiller les workflows techniques {#monitoring-technical-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser le tableau de bord de surveillance des instances, vérifier les workflows techniques, configurer la supervision des workflows et planifier et automatiser la surveillance afin d&#39;améliorer l&#39;efficacité et de réduire les frais généraux des ressources.
+
+>[!ENDSHADEBOX]
 
 Les workflows techniques ont besoin d&#39;être surveillés, et des mesures doivent être prises en cas d&#39;échec.
 

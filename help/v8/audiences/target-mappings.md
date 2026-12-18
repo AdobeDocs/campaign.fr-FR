@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User, Developer
 level: Beginner, Intermediate
 exl-id: 5256fc15-1878-4064-9c75-7876a3826b83
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ArJJi775HkzlpPOu-SoKg8UTcYTperTC1ySmXrHHpJg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 82%
+source-wordcount: '491'
+ht-degree: 76%
 ---
 # Utiliser les mappings de ciblage{#gs-target-mappings}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment passer en revue les mappings de ciblage intégrés et créer un mapping de ciblage personnalisé afin de pouvoir cibler des diffusions sur une table de destinataires personnalisée ou sur une autre dimension de filtrage.
+
+>[!ENDSHADEBOX]
 
 Par défaut, les modèles de diffusion par e-mail et SMS ciblent les **[!UICONTROL destinataires]**. Leur mapping de ciblage utilise donc les champs de la table **nms:recipient**.
 
@@ -79,7 +86,7 @@ L’assistant de création de mapping de ciblage Adobe Campaign vous permet de 
 
 1. Créez un nouveau mapping de ciblage et sélectionnez votre schéma personnalisé comme dimension de ciblage.
 
-   ![Sélectionnez l’étape Dimension de ciblage du nouvel assistant de mapping de ciblage, avec les libellés Clients et la dimension de ciblage Contrats.](assets/new-target-mapping.png)
+   ![Étape de la dimension de ciblage Select de l’assistant de nouveau mapping de ciblage, avec des libellés Clients et des contrats de la dimension de ciblage.](assets/new-target-mapping.png)
 
 
 1. Indiquez les champs où sont stockées les informations de profil : nom, prénom, e-mail, adresse, etc.

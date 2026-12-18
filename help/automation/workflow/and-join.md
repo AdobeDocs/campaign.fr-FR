@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '214'
-ht-degree: 87%
+source-wordcount: '252'
+ht-degree: 74%
 ---
 # Rendez-vous{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment une jointure AND déclenche sa transition sortante lorsque toutes les transitions entrantes sont activées et comment son ensemble principal est choisi, afin que vous puissiez confirmer que certaines activités sont terminées avant que le workflow ne se poursuive.
+
+>[!ENDSHADEBOX]
 
 Une jointure ne déclenche sa transition sortante qu’une fois toutes les transitions entrantes activées, lorsque toutes les activités précédentes sont donc terminées. Cela vous permet de vous assurer que certaines activités sont bien terminées avant de continuer l’exécution du workflow.
 

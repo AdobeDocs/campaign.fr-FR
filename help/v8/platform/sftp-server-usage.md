@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1079'
-ht-degree: 94%
+source-wordcount: '1117'
+ht-degree: 91%
 ---
 # Bonnes pratiques et résolution des problèmes liés au serveur SFTP {#sftp-server-usage}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment appliquer les recommandations relatives au serveur SFTP, suivre les bonnes pratiques de stockage pour éviter que les fichiers ne soient tronqués lors des téléchargements suivants, spécifier des chemins d’accès pour un serveur SFTP externe et résoudre les problèmes de connexion avec les serveurs SFTP hébergés Adobe.
+
+>[!ENDSHADEBOX]
 
 ## Recommandations globales relatives au serveur SFTP {#global-recommendations}
 

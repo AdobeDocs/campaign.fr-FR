@@ -38,13 +38,18 @@ role_v2:
 topic_v2:
   - id: ce44533e-8ec8-4e11-a9e9-78b0fe561832
     internal-label: Content structure
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '238'
-ht-degree: 100%
+source-wordcount: '277'
+ht-degree: 85%
 ---
 # Ressources et principes de la gestion de contenu{#content-manager-resources-and-principles}
 
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment les blocs de contenu structurés dans un document XML sont associés à des feuilles de style XSL ou Modèle JavaScript, ainsi que les ressources nécessaires pour générer la sortie du modèle de publication au format HTML et texte.
+
+>[!ENDSHADEBOX]
 
 Vous devez définir un modèle de publication contenant des modèles de transformation pour chaque contenu.
 

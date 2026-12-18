@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1288'
-ht-degree: 80%
+source-wordcount: '1329'
+ht-degree: 77%
 ---
 
 # Compresser et chiffrer des fichiers {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment compresser ou chiffrer des fichiers avant de les exporter et les décompresser ou les déchiffrer avant de les importer, de sorte que vous puissiez exporter des données vers un serveur SFTP dans un fichier chiffré et importer des données chiffrées dans un système externe.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign vous permet d’exporter des fichiers compressés ou chiffrés et d’importer des fichiers compressés ou chiffrés. Vous appliquez un post-traitement au fichier lorsque vous l’exportez, ou un pré-traitement avant de le charger.
 
@@ -126,7 +132,7 @@ Les étapes pour traiter ce cas pratique sont les suivantes :
 
 Cette vidéo montre comment chiffrer des données à l’aide d’une clé GPG.
 
->[!VIDEO](https://video.tv.adobe.com/v/41327?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
 
 ## Décompression ou déchiffrement d’un fichier avant importation {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +209,4 @@ Les étapes pour traiter ce cas pratique sont les suivantes :
 
 Cette vidéo montre comment utiliser une clé GPG pour déchiffrer des données.
 
->[!VIDEO](https://video.tv.adobe.com/v/41358?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)

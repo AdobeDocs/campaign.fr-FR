@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '972'
-ht-degree: 80%
+source-wordcount: '1014'
+ht-degree: 77%
 ---
 # Publier des messages sur X (Twitter) avec Adobe Campaign {#post-tw-messages}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer et publier une publication X, la vérifier avec un BAT, envoyer des messages directs aux abonnés et accéder aux données de suivi afin d&#39;obtenir un rendu exact sur une page de test X privée avant de la publier.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign est fourni avec un module **Social Marketing** qui permet d’interagir avec la clientèle et des prospects via X (anciennement Twitter).
 
@@ -56,7 +62,7 @@ Pour publier un message sur votre compte X, procédez comme suit :
 
    Vous devez sélectionner le ou les comptes auxquels vous souhaitez envoyer des publications.
 
-   ![Sélectionnez la boîte de dialogue cible dans l’onglet Cible principale avec la cible du compte Twitter et le bouton Ajouter en surbrillance](assets/tw-define-target.png)
+   ![Boîte de dialogue de la cible Select sur l’onglet Cible principale avec la cible du compte Twitter et le bouton Ajouter en surbrillance](assets/tw-define-target.png)
 
    1. Cliquez sur le lien **[!UICONTROL Pour]**.
    1. Cliquez sur le bouton **[!UICONTROL Ajouter]**.
@@ -118,7 +124,7 @@ Pour envoyer des messages directs à vos abonnés, procédez comme suit :
 
 1. Sélection de la cible principale
 
-   ![Sélectionnez la boîte de dialogue cible avec le mappage Abonnements des visiteurs et le bouton Ajouter en surbrillance pour un message direct](assets/tw-dm-define-target.png)
+   ![Boîte de dialogue Select Target avec mappage des abonnements des visiteurs et bouton Ajouter en surbrillance pour un message direct](assets/tw-dm-define-target.png)
 
    1. Sélectionnez le lien **[!UICONTROL À]** et le bouton **[!UICONTROL Ajouter]**.
 

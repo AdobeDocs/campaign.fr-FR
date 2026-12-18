@@ -17,12 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '125'
-ht-degree: 56%
+source-wordcount: '163'
+ht-degree: 42%
 ---
 # Contrainte horaire{#time-constraint}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir la période d&#39;une activité de contrainte de temps et choisissez de redémarrer la tâche en dehors de celle-ci afin de pouvoir différer l&#39;exécution d&#39;une tâche ou l&#39;abandonner.
+
+>[!ENDSHADEBOX]
 
 Une activité **Contrainte horaire** permet de reporter l’exécution d’une tâche ou de l’abandonner.
 

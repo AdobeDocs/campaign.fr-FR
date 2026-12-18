@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
-ht-degree: 53%
+source-wordcount: '1364'
+ht-degree: 52%
 ---
 # Surveiller vos diffusions dans l’interface utilisateur de Campaign {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder à la liste des diffusions, utiliser les onglets du tableau de bord des diffusions et résoudre les problèmes de diffusions lentes afin de pouvoir surveiller vos diffusions et les problèmes rencontrés lors de l&#39;envoi des messages.
+
+>[!ENDSHADEBOX]
 
 La surveillance de vos diffusions est essentielle pour vous assurer que vos campagnes sont efficaces et atteignent vos clients. Adobe Campaign met à votre disposition des outils pour accéder à vos diffusions et surveiller leurs performances via la liste des diffusions et le tableau de bord des diffusions.
 
@@ -163,7 +169,7 @@ Vous pouvez également effectuer un tracking de vos diffusions à l&#39;aide de 
 
 >[!NOTE]
 >
->En tant qu&#39;utilisateur de Campaign v8 Managed Cloud Services, l&#39;infrastructure est surveillée et gérée par Adobe. Si vous rencontrez des problèmes persistants avec les indicateurs de diffusion ou la synchronisation des tableaux de bord, contactez l’Assistance clientèle d’Adobe.
+>En tant qu’utilisateur ou utilisatrice de Campaign v8 Managed Cloud Services, l’infrastructure est surveillée et gérée par Adobe. Si vous rencontrez des problèmes persistants avec les indicateurs de diffusion ou la synchronisation des tableaux de bord, contactez l’Assistance clientèle d’Adobe.
 
 ## Résolution des problèmes de lenteur des diffusions {#troubleshooting-slow-deliveries}
 
@@ -189,4 +195,4 @@ Des problèmes système peuvent empêcher les serveurs de traiter efficacement l
 
 >[!NOTE]
 >
->En tant qu’utilisateur de Campaign v8 Managed Cloud Services, la surveillance de l’infrastructure serveur est gérée par Adobe. Si vous rencontrez des problèmes de performances persistants lors de l’envoi de la diffusion, contactez l’Assistance clientèle d’Adobe avec vos logs de diffusion.
+>En tant qu’utilisateur ou utilisatrice de Campaign v8 Managed Cloud Services, la surveillance de l’infrastructure du serveur est gérée par Adobe. Si vous rencontrez des problèmes de performances persistants lors de l’envoi de la diffusion, contactez l’Assistance clientèle d’Adobe avec vos logs de diffusion.

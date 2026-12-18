@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '537'
-ht-degree: 100%
+source-wordcount: '574'
+ht-degree: 93%
 ---
 # Utilisation du contexte dans vos rapports{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment filtrer les données directement dans les tableaux et les graphiques et utiliser les données du contexte du rapport afin de pouvoir sélectionner les données à afficher dans un rapport sans utiliser une autre requête au préalable.
+
+>[!ENDSHADEBOX]
 
 Lorsque vous souhaitez représenter les données sous forme de **[!UICONTROL tableau]** ou de **[!UICONTROL graphique]**, elles peuvent provenir de deux sources : dʼune nouvelle requête (consultez la section [Définition dʼun filtre direct sur les données](#defining-a-direct-filter-on-data)) ou du contexte du rapport (consultez la section [Utilisation des données du contexte](#using-context-data)).
 

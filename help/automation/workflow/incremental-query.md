@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '433'
-ht-degree: 87%
+source-wordcount: '467'
+ht-degree: 81%
 ---
 # Requête incrémentale{#incremental-query}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment planifier une requête incrémentale et définir son historique en jours afin de pouvoir sélectionner périodiquement une cible en fonction d&#39;un critère tout en excluant les personnes déjà ciblées.
+
+>[!ENDSHADEBOX]
 
 Une requête incrémentale permet de sélectionner périodiquement une cible selon un critère, mais d&#39;exclure les personnes qui ont déjà été ciblées sur ce critère les fois précédentes.
 

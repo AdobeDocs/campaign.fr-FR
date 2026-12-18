@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1774'
-ht-degree: 78%
+source-wordcount: '1807'
+ht-degree: 76%
 ---
 # Définir les propriétés des formulaires web{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir le stockage des données de formulaire, une page d’erreur, le rendu, le contrôle d’accès et les paramètres d’URL afin de configurer et de personnaliser entièrement les formulaires web pour répondre à vos besoins.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez configurer et personnaliser entièrement les formulaires web pour répondre à vos besoins. Les paramètres doivent être renseignés dans la fenêtre des propriétés.
 
@@ -159,7 +163,7 @@ Lors de l&#39;accès au formulaire, la page d&#39;authentification suivante sera
 
 ![Formulaire d&#39;authentification avec champs de nom d&#39;utilisateur et de mot de passe et un bouton de connexion, affiché lorsque le contrôle d&#39;accès est activé](assets/s_ncs_admin_survey_access_login.png)
 
-Les login et mot de passe sont ceux des opérateurs Adobe Campaign. Pour plus d’informations, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
+Les login et mot de passe sont ceux des opérateurs Adobe Campaign. Pour plus d’informations, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
 
 L’option **[!UICONTROL Utiliser un compte spécifique]** vous permet de circonscrire les autorisations en lecture ou écriture de l’opérateur ou de l’opératrice accédant au formulaire. Sélectionnez dans la liste déroulante un opérateur, une opératrice ou un groupe d’opérateurs et d’opératrices responsable de l’octroi de ces autorisations.
 

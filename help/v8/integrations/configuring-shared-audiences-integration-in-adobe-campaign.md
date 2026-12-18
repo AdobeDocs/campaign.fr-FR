@@ -39,13 +39,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '666'
-ht-degree: 100%
+source-wordcount: '702'
+ht-degree: 94%
 ---
 # Configuration de l&#39;intégration des audiences partagées dans Adobe Campaign{#configuring-shared-audiences-integration-in-adobe-campaign}
 
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les comptes externes, la source de données, le serveur de suivi Campaign et le service d’identification des visiteurs afin de pouvoir utiliser l’intégration pour importer et exporter des audiences ou des segments.
+
+>[!ENDSHADEBOX]
 
 Après l&#39;envoi de cette demande, Adobe effectue l&#39;approvisionnement de l&#39;intégration et vous contacte pour vous fournir des informations afin de terminer la configuration :
 

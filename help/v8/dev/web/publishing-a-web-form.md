@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1571'
-ht-degree: 82%
+source-wordcount: '1607'
+ht-degree: 80%
 ---
 # Publier un formulaire web{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment précharger les données de formulaire, gérer le cycle de vie d&#39;un formulaire, le publier, le diffuser par e-mail et consigner les réponses afin de surveiller l&#39;impact de votre formulaire Web.
+
+>[!ENDSHADEBOX]
 
 ## Précharger les données du formulaire {#pre-loading-the-form-data}
 

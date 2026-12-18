@@ -18,12 +18,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '444'
-ht-degree: 92%
+source-wordcount: '475'
+ht-degree: 86%
 ---
 # Filtrage {#filtering}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment récupérer les métadonnées des filtres, lire la structure des métadonnées des filtres et utiliser des filtres, y compris des filtres personnalisés, afin de pouvoir combiner plusieurs filtres dans une seule requête.
+
+>[!ENDSHADEBOX]
 
 ## Récupérer les métadonnées des filtres
 

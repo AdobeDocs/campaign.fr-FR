@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 95%
+source-wordcount: '423'
+ht-degree: 87%
 ---
 # Branchement{#fork}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer l’activité Branchement, associer ses transitions sortantes à l’aide d’une jointure AND et segmenter le résultat d’une requête afin de pouvoir exécuter plusieurs activités indépendamment au sein du même workflow.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez utiliser l’activité **[!UICONTROL Branchement]** pour créer plusieurs transitions sortantes et exécuter plusieurs activités indépendamment au sein d’un même workflow.
 

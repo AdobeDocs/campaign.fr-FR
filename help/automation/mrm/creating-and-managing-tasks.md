@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4732'
-ht-degree: 82%
+source-wordcount: '4770'
+ht-degree: 81%
 ---
 # Création et gestion de tâches{#creating-and-managing-tasks}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des tâches, affecter des participants et des validants, et utiliser les différents types de tâches afin de répartir la mise en œuvre des programmes et des campagnes en tâches affectées à des opérateurs ou des fournisseurs de services externes.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign vous permet de créer des tâches et de gérer leur cycle de vie complet directement dans l’application. La mise en œuvre des programmes et des campagnes peut être découpée en tâches qui sont assignées à des opérateurs et opératrices Adobe Campaign ou à des prestataires externes. Ce mode de fonctionnement permet de créer un environnement de collaboration ouvert incluant tous les participantes et participants au programme et les participantes et participants externes.
 

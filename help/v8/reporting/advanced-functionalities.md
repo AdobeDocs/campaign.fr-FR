@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '646'
-ht-degree: 100%
+source-wordcount: '679'
+ht-degree: 95%
 ---
 # Fonctionnalités avancées{#advanced-functionalities}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment référencer des scripts externes, ajouter une activité Script et ajouter un paramètre d’URL afin de pouvoir traiter des données, créer des requêtes complexes et rendre un rapport plus accessible.
+
+>[!ENDSHADEBOX]
 
 En tant qu&#39;utilisateur technique, en plus des [propriétés générales](properties-of-the-report.md), vous pouvez tirer parti de fonctionnalités avancées pour configurer vos rapports, telles que :
 

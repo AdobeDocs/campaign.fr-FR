@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 83%
+source-wordcount: '550'
+ht-degree: 78%
 ---
 # Panneau de contrôle Campaign {#ac-control-panel}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder au Panneau de Contrôle Campaign et l&#39;utiliser pour gérer le protocole SFTP, surveiller les sous-domaines et les certificats, et gérer les paramètres d&#39;instance afin de pouvoir modifier les paramètres sans contacter Adobe.
+
+>[!ENDSHADEBOX]
 
 Le Panneau de contrôle Campaign accroît votre efficacité en tant qu’administrateur de produit Adobe Campaign, en vous permettant de gérer les paramètres et de suivre l’utilisation de chacune de vos instances. Dans son interface intuitive, vous pouvez facilement surveiller l&#39;utilisation des principales ressources ou effectuer certaines tâches administratives telles que l&#39;ajout d&#39;adresses IP à la liste autorisée, la surveillance de l&#39;espace de stockage SFTP, la gestion des clés, etc.
 

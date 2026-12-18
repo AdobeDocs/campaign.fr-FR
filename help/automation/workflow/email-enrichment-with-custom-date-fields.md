@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '883'
-ht-degree: 69%
+source-wordcount: '924'
+ht-degree: 66%
 ---
 # Enrichissement des emails avec des champs de date personnalisés{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment cibler des destinataires avec une activité Partage , ajouter des champs de date personnalisés avec l’activité Enrichissement et concevoir une diffusion par e-mail afin de les utiliser comme dates de validité dans l’e-mail pour une offre spéciale.
+
+>[!ENDSHADEBOX]
 
 Dans cet exemple, nous souhaitons envoyer un e-mail avec des champs de données personnalisés aux personnes destinataires qui célèbrent leur anniversaire ce mois-ci. L’e-mail inclura un coupon valide une semaine avant et après leur anniversaire.
 
@@ -124,7 +128,7 @@ Vous pouvez maintenant commencer à concevoir votre diffusion par email avec les
            formatDate(targetData.alias of your expression,"%2D.%2M")  %>
    ```
 
-1. Cliquez sur le bouton de la barre d&#39;outils de Personalization ![&#x200B; avec une flèche déroulante.](assets/uc_enrichment_16.png). Sélectionnez **[!UICONTROL Extension de la cible]**, puis les dates de validité personnalisées créées précédemment avec l’activité **[!UICONTROL Enrichissement]** pour ajouter votre extension à l’expression formatDate.
+1. Cliquez sur le bouton de la barre d&#39;outils de Personalization ![ avec une flèche déroulante.](assets/uc_enrichment_16.png). Sélectionnez **[!UICONTROL Extension de la cible]**, puis les dates de validité personnalisées créées précédemment avec l’activité **[!UICONTROL Enrichissement]** pour ajouter votre extension à l’expression formatDate.
 
    ![Menu Personalization Sous-menu Extension de la cible répertoriant la date de début de validité et la date de fin de validité.](assets/uc_enrichment_19.png)
 

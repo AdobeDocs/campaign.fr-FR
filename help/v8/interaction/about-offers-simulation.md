@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 74%
+source-wordcount: '411'
+ht-degree: 68%
 ---
 # À propos de la simulation des offres{#about-offers-simulation}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer une simulation avec des paramètres d&#39;exécution, une portée et des axes de reporting afin de pouvoir tester et affiner les propositions d&#39;offres sans sur-solliciter ou sous-solliciter une cible.
+
+>[!ENDSHADEBOX]
 
 Le module **Simulation** vous permet de tester la répartition des offres d&#39;une catégorie ou d&#39;un environnement avant de lancer votre proposition auprès de vos destinataires.
 

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2806'
-ht-degree: 82%
+source-wordcount: '2843'
+ht-degree: 81%
 ---
 # Concevoir une diffusion de notification push Android enrichie {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir du contenu push riche Android avec des modèles tels que Carrousel, Zone de saisie et Minuteur, et définir les options Notification et les options supplémentaires HTTPv1 afin de personnaliser davantage votre notification push.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

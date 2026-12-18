@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: Developer
 level: Beginner
 exl-id: 911096e2-0307-46a8-873c-ee2248b8e3e8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/mEif2EAPpb8XtjHY-eWxEfnRS-zdx5ezYI1Td9JPbG0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -22,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '494'
-ht-degree: 68%
+source-wordcount: '531'
+ht-degree: 64%
 ---
 # Création d&#39;un catalogue d&#39;offres
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des catégories d&#39;offres avec des dates d&#39;éligibilité et ajouter une catégorie de secours afin que le destinataire reçoive au moins une offre de cette catégorie si aucune offre de poids supérieur n&#39;est disponible.
+
+>[!ENDSHADEBOX]
 
 En tant que **Chargé d&#39;offres**, vous êtes responsable de la création du catalogue d&#39;offres.
 

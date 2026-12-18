@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1041'
-ht-degree: 71%
+source-wordcount: '1078'
+ht-degree: 68%
 ---
 # Créer un cube{#create-a-cube}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner la table de travail, définir des dimensions et créer des indicateurs pour un cube afin d&#39;exporter directement des données dans un rapport ou d&#39;insérer un tableau croisé dynamique basé sur un cube.
+
+>[!ENDSHADEBOX]
 
 ## Espace de travail des cubes {#cube-workspace}
 

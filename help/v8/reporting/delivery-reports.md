@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1215'
-ht-degree: 78%
+source-wordcount: '1250'
+ht-degree: 76%
 ---
 # Rapports sur les diffusions {#delivery-reports}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux rapports de diffusion à partir de la présentation de la diffusion et lisez les rapports Indicateurs de tracking, Résumé de la diffusion, Position des clics et Statistiques de tracking afin de pouvoir suivre l&#39;exécution des diffusions.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez suivre l’exécution des diffusions à partir de différents rapports accessibles depuis la vue d’ensemble des diffusions.
 

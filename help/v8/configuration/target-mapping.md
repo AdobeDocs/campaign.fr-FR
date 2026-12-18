@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 94%
+source-wordcount: '553'
+ht-degree: 88%
 ---
 # Mapping de ciblage{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer les schémas liés à votre table personnalisée, exécuter l&#39;assistant de création de mapping de ciblage et utiliser le mapping comme cible d&#39;une diffusion afin de pouvoir utiliser votre table personnalisée.
+
+>[!ENDSHADEBOX]
 
 La création d&#39;un mapping de ciblage est nécessaire dans deux cas de figure :
 
@@ -50,7 +56,7 @@ Pour cela, les étapes sont les suivantes :
 
 1. Créez un nouveau schéma de données intégrant les champs de votre table personnalisée que vous voulez utiliser.
 
-   Pour plus d’informations, reportez-vous au chapitre [Référence des schémas (xtk:srcSchema)](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
+   Pour plus d’informations, reportez-vous au chapitre [Référence des schémas (xtk:srcSchema)](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}.
 
    Dans notre exemple, nous allons créer un schéma clientèle, une table très simple contenant les champs suivants : ID, prénom, nom, adresse e-mail, numéro de téléphone mobile. L’objectif est de pouvoir envoyer des alertes par e-mail ou SMS aux personnes stockées dans cette table.
 

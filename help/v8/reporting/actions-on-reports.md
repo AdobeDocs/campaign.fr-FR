@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '599'
-ht-degree: 95%
+source-wordcount: '633'
+ht-degree: 90%
 ---
 # Agir sur les rapports{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment exporter un rapport au format Excel, PDF ou OpenOffice, l&#39;imprimer et créer des archives de rapports afin de conserver une vue du rapport à différentes périodes.
+
+>[!ENDSHADEBOX]
 
 Lorsque vous visualisez un rapport, la barre d’outils vous permet d’effectuer un certain nombre d’actions. Elles sont présentées ci-après.
 
@@ -102,9 +106,9 @@ Dans certaines instances, la valeur par défaut **maxMB** (**SKMS** pour les ins
 
 Pour appliquer les changements apportés à la configuration, un redémarrage du service **nlserver** est nécessaire.
 
-Pour en savoir plus sur le fichier **serverConf.xml**, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
+Pour en savoir plus sur le fichier **serverConf.xml**, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
 
-Pour en savoir plus sur le fichier **nlserver**, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
+Pour en savoir plus sur le fichier **nlserver**, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
 
 ## Impression dʼun rapport {#printing-a-report}
 

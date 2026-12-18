@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 81%
+source-wordcount: '217'
+ht-degree: 64%
 ---
 # Moteur d&#39;offres{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir un appel au moteur d&#39;offres avec l&#39;emplacement, la date de contact et le nombre d&#39;offres à conserver afin d&#39;enrichir les données de la population entrante avec une offre calculée par le moteur avant une diffusion.
+
+>[!ENDSHADEBOX]
 
 L&#39;activité **[!UICONTROL Moteur d&#39;offres]** vous permet de définir un appel au moteur d&#39;offres en amont d&#39;une diffusion.
 

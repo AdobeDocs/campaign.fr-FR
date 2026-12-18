@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '360'
-ht-degree: 83%
+source-wordcount: '392'
+ht-degree: 76%
 ---
 # Créer une application web{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment utiliser le sous-onglet Aperçu pour vérifier les erreurs lors de la conception de l&#39;application web, insérer des graphiques et des tableaux, et reconnaître les applications web de type aperçu et modifier les formulaires.
+
+>[!ENDSHADEBOX]
 
 Les applications web sont créées et gérées suivant le même principe que les [formulaires web](about-web-forms.md).
 

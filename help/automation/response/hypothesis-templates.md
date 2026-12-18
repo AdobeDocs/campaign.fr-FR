@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1957'
-ht-degree: 78%
+source-wordcount: '1993'
+ht-degree: 76%
 ---
 # Modèles d&#39;hypothèse{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer un modèle d&#39;hypothèse et définir ses paramètres d&#39;exécution, ses transactions et sa portée afin de pouvoir définir le contexte de mesure des réactions, que ce soit pour une diffusion ou pour une offre.
+
+>[!ENDSHADEBOX]
 
 ## Créer un modèle d&#39;hypothèse {#creating-a-hypothesis-model}
 
@@ -134,7 +138,7 @@ L’onglet **[!UICONTROL Général]** du modèle permet également de définir l
 
 ### Transactions {#transactions}
 
-Cet onglet contient les différents champs et tables permettant de conserver l&#39;historique des réactions des destinataires en termes de transactions. Consultez cette [section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"} pour plus d’informations sur les tables dédiées à la gestion de la réaction.
+Cet onglet contient les différents champs et tables permettant de conserver l&#39;historique des réactions des destinataires en termes de transactions. Consultez cette [section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"} pour plus d’informations sur les tables dédiées à la gestion de la réaction.
 
 * **[!UICONTROL Schéma (stockage des logs de réaction)]** : indiquez la table des réactions des destinataires. La table livrée d&#39;usine dans Adobe Campaign est **NmsRemaMatchRcp**.
 * **[!UICONTROL Schéma des transactions]** : choisissez la table sur laquelle vous allez effectuer vos hypothèses, soit la table des transactions ou des achats.
@@ -243,7 +247,7 @@ Dans cet exemple, vous allez créer un modèle d&#39;hypothèse sur une diffusio
 
    Vous pouvez ainsi définir une période pour les hypothèses. Cette étape n’est pas obligatoire, mais elle est recommandée.
 
-   ![Sélectionnez une boîte de dialogue d&#39;expression pour la date de transaction avec le champ Date d&#39;achat sélectionné.](assets/response_hypothesis_model_example_010.png)
+   ![Select une boîte de dialogue d&#39;expression pour la date de transaction avec le champ Date d&#39;achat sélectionné.](assets/response_hypothesis_model_example_010.png)
 
 1. Paramétrez la période de calcul entre 5 et 25 jours.
 

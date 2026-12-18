@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '291'
-ht-degree: 84%
+source-wordcount: '331'
+ht-degree: 74%
 ---
 # Effectuer un calcul d&#39;agrégats {#performing-aggregate-computing}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir un comptage et un regroupement dans les données à extraire, filtrer les données sur une condition et prévisualiser les résultats afin de pouvoir compter les destinataires en fonction d&#39;un champ tel que le genre.
+
+>[!ENDSHADEBOX]
 
 Dans cet exemple, vous allez comptabiliser le nombre de destinataires domiciliés à Paris, en fonction de leur genre.
 

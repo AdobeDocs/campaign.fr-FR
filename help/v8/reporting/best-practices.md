@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
-ht-degree: 96%
+source-wordcount: '899'
+ht-degree: 93%
 ---
 # Bonnes pratiques en matière de reporting{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment analyser vos besoins en matière de rapports, puis optimiser le volume de données, les requêtes et les performances afin d’améliorer la création, l’utilisation et la durabilité d’un rapport.
+
+>[!ENDSHADEBOX]
 
 ## Analyse des besoins{#analyzing-needs}
 
@@ -126,7 +130,7 @@ Adobe Campaign vous recommande, en complément, les axes d&#39;optimisation sui
 
   Pour repérer rapidement un champ indexé, observez le nom de la colonne dans l&#39;interface d&#39;Adobe Campaign : la flèche de tri est soulignée en rouge lorsque le champ est indexé.
 
-  Pour plus d&#39;informations sur les index, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
+  Pour plus d&#39;informations sur les index, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}.
 
 * Assurez-vous que le rapport est évolutif : le volume de données peut augmenter considérablement au fil du temps.
 

@@ -19,12 +19,18 @@ subfeature_v2:
     internal-label: Workflows
   - id: ff84ab2f-a7c2-4ced-a3c8-5113f4348d99
     internal-label: Targeting Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 82%
+source-wordcount: '388'
+ht-degree: 73%
 ---
 # Union{#union}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment combiner les résultats de plusieurs requêtes avec une activité Union , choisir la méthode de réconciliation Clés uniquement et limiter la taille de la population finale afin de pouvoir regrouper les résultats dans une seule cible.
+
+>[!ENDSHADEBOX]
 
 Une **[!UICONTROL Union]** regroupe le résultat de plusieurs activités entrantes dans une seule cible. La cible est créée avec tous les résultats reçus : toutes les activités antérieures doivent donc être terminées pour que l’union soit exécutée.
 

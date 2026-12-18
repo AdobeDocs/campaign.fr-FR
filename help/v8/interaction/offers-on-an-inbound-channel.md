@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3055'
-ht-degree: 65%
+source-wordcount: '3098'
+ht-degree: 64%
 ---
 # Offres sur canal entrant{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment présenter une offre à un visiteur anonyme et passer à un environnement anonyme pour les contacts non identifiés afin de pouvoir afficher des offres génériques aux navigateurs anonymes et des offres personnalisées aux clients dès leur connexion.
+
+>[!ENDSHADEBOX]
 
 ## Présenter une offre à un visiteur anonyme {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -77,7 +81,7 @@ Vous obtenez une arborescence contenant votre nouvel environnement :
    * URL de l&#39;image ;
    * URL de destination
 
-   ![Sélectionnez une boîte de dialogue d&#39;expression avec le champ Titre choisi comme champ de contenu de l&#39;offre de l&#39;emplacement](assets/offer_inbound_anonymous_example_030.png)
+   ![Select une boîte de dialogue d&#39;expression avec le champ Titre choisi comme champ de contenu de l&#39;offre de l&#39;emplacement](assets/offer_inbound_anonymous_example_030.png)
 
 1. Éditez la fonction de rendu HTML, par exemple de la manière suivante :
 
@@ -149,7 +153,7 @@ Vous obtenez une arborescence contenant votre nouvel environnement :
 
 Pour que les offres que vous venez de configurer soient visibles sur le site web, insérez le code JavaScript dans la page HTML de votre site. Ce code appelle le moteur d’interaction. Pour en savoir plus à ce sujet, consultez la section [À propos des canaux entrants](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"} (documentation de Campaign v8).
 
-1. Accédez à votre page HTML et insérez un attribut @id dont la valeur correspond au nom interne de l&#39;emplacement anonyme créé précédemment (voir [Créer des emplacements anonymes &#x200B;](#creating-anonymous-offer-spaces)), précédé de **i_**.
+1. Accédez à votre page HTML et insérez un attribut @id dont la valeur correspond au nom interne de l&#39;emplacement anonyme créé précédemment (voir [Créer des emplacements anonymes ](#creating-anonymous-offer-spaces)), précédé de **i_**.
 
    ![source de la page HTML avec un div dont l’id est i_SPC3, le nom interne de l’emplacement précédé de i_](assets/offer_inbound_anonymous_example_019.png)
 

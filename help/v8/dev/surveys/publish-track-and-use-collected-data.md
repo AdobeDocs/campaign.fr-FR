@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1185'
-ht-degree: 70%
+source-wordcount: '1220'
+ht-degree: 69%
 ---
 # Publier, suivre et utiliser les données collectées{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser le tableau de bord de l&#39;enquête, suivre les réponses dans les logs et les rapports et exporter les réponses afin de pouvoir les traiter ultérieurement et récupérer les données collectées dans un workflow de ciblage.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

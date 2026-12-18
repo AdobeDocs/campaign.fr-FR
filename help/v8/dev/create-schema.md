@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '540'
-ht-degree: 75%
+source-wordcount: '582'
+ht-degree: 70%
 ---
 # Création d&#39;un schéma {#create-new-schema}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ouvrir le nœud Schémas de données, passer en revue un schéma dans les onglets Modifier, Aperçu et Documentation, et créer un schéma pour une nouvelle table afin de pouvoir générer la table correspondante en mettant à jour la structure de la base de données.
+
+>[!ENDSHADEBOX]
 
 Pour modifier, créer et paramétrer les schémas, cliquez sur le nœud **[!UICONTROL Administration > Configuration > Schémas de données]** de la console cliente Adobe Campaign.
 

@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '915'
-ht-degree: 92%
+source-wordcount: '952'
+ht-degree: 88%
 ---
 # Définition des validations {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment répondre aux validations par e-mail ou dans la console, affecter des groupes d’opérateurs et définir des expirations afin de permettre aux opérateurs de prendre des décisions relatives à un workflow ou de confirmer sa poursuite d’exécution.
+
+>[!ENDSHADEBOX]
 
 Les validations permettent à des opérateurs de prendre des décisions à certaines étapes d&#39;un workflow ou de confirmer la poursuite d&#39;un traitement.
 

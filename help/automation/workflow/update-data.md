@@ -22,14 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1073'
-ht-degree: 86%
+source-wordcount: '1105'
+ht-degree: 84%
 ---
 # Mise à jour de données{#update-data}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment choisir un type d&#39;opération, identifier des enregistrements dans la base de données et sélectionner les champs à mettre à jour afin de pouvoir effectuer une mise à jour en masse des champs de la base de données.
+
+>[!ENDSHADEBOX]
 
 Une activité de type **Mise à jour de données** permet de mettre à jour en masse les champs de la base de données.
 

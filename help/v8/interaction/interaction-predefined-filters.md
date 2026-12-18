@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 092262c7-768c-4e86-9b2b-c52516f6a030
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/XWkWbgrMASz-9FfrXC23tTwiw54oQH5U4iWM9fa2FDQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 60%
+source-wordcount: '289'
+ht-degree: 52%
 ---
 # Création de filtres prédéfinis{#creating-pre-defined-filters}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des filtres prédéfinis en choisissant un champ, un opérateur et une valeur, et en prévisualisant le résultat, afin de pouvoir définir des règles d&#39;éligibilité qui sont facilement réutilisées lors de la création de l&#39;offre.
+
+>[!ENDSHADEBOX]
 
 Créez des filtres prédéfinis afin de définir des règles d&#39;éligibilité pour la population cible qui pourront facilement être réutilisées lors de la création d&#39;offres. Ils sont spécifiques à chaque environnement et prennent en compte les paramètres de l’offre.
 
@@ -57,7 +64,7 @@ Pour créer un filtre prédéfini, procédez comme suit :
 
 1. Choisissez le champ sur lequel doit porter la condition de filtrage.
 
-   ![Sélectionnez une boîte de dialogue d’expression avec le champ E-mail sélectionné parmi les champs Destinataire](assets/offer_filter_create_003.png)
+   ![Select une boîte de dialogue d’expression avec le champ E-mail choisi parmi les champs Destinataire](assets/offer_filter_create_003.png)
 
 1. Choisissez un opérateur et si nécessaire une valeur, puis enregistrez la requête.
 

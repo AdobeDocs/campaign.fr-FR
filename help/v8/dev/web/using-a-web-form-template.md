@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '277'
-ht-degree: 83%
+source-wordcount: '308'
+ht-degree: 74%
 ---
 # Utiliser un modèle de formulaire web{#using-a-web-form-template}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment convertir un formulaire existant en modèle et créer un nouveau modèle de formulaire afin de pouvoir réutiliser sa configuration et créer de nouveaux formulaires.
+
+>[!ENDSHADEBOX]
 
 Les modèles de formulaire sont des configurations réutilisables qui vous permettent de créer des formulaires. Les modèles de formulaire sont stockés par défaut avec les modèles d’application web dans le nœud **[!UICONTROL Ressources > Modèles > Modèles d’application web]**.
 

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
-ht-degree: 80%
+source-wordcount: '918'
+ht-degree: 76%
 ---
 # Validation en local{#local-approval}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer l&#39;activité Validation en local pour les notifications de validation de la cible et les rapports de retour de diffusion, et approuver une diffusion de workflow, afin de pouvoir configurer un processus de validation du destinataire avant l&#39;envoi de la diffusion.
+
+>[!ENDSHADEBOX]
 
 Intégrée à un workflow de ciblage, l&#39;activité **[!UICONTROL Validation en local]** permet de mettre en place un processus de validation des destinataires avant l&#39;envoi d&#39;une diffusion.
 

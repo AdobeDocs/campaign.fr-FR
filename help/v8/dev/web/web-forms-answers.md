@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1101'
-ht-degree: 77%
+source-wordcount: '1139'
+ht-degree: 74%
 ---
 # Réponses aux formulaires web{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment stocker les réponses dans un champ de base de données ou une variable locale, réutiliser les informations collectées dans des champs et des libellés et enregistrer les réponses dans une boîte de stockage afin d’utiliser les données de formulaire sur plusieurs pages.
+
+>[!ENDSHADEBOX]
 
 ## Champs de stockage des réponses {#response-storage-fields}
 
@@ -85,7 +90,7 @@ Dans l&#39;exemple ci-dessus, le conteneur PARTICULIER (qui regroupe les donnée
 
 Ainsi, si l&#39;utilisateur sélectionne un véhicule particulier, le formulaire Web proposera les options suivantes :
 
-![Page de formulaire de réservation de voiture affichant la liste déroulante Type de voiture avec Sélectionner, Compact, Intermédiaire et Standard.](assets/s_ncs_admin_survey_no_storage_conda.png)
+![Page de formulaire de réservation de voiture affichant la liste déroulante Type de voiture avec Select, Compact, Intermédiaire et Standard.](assets/s_ncs_admin_survey_no_storage_conda.png)
 
 Le conteneur qui regroupe les données relatives aux utilitaires sera affiché si l&#39;option PROFESSIONNEL est sélectionnée, comme exprimé dans la condition de visibilité :
 
@@ -153,4 +158,4 @@ Vous pouvez sélectionner un dossier de recherche pour la réconciliation et le 
 >
 >Les opérations possibles sont : **[!UICONTROL Réconciliation seule]**,**[!UICONTROL Mise à jour ou insertion]**, **[!UICONTROL Insertion]**, **[!UICONTROL Mise à jour]**, **[!UICONTROL Suppression]**.\
 >Le dossier par défaut de l&#39;opérateur correspond au premier dossier dans lequel l&#39;opérateur a le droit d&#39;écrire.\
->Consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.
+>Consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}.

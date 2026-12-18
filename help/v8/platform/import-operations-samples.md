@@ -31,14 +31,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 100%
+source-wordcount: '1150'
+ht-degree: 96%
 ---
 # Exemples d&#39;import générique {#import-operations-samples}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment importer une liste de destinataires, importer de nouveaux enregistrements à partir d&#39;un fichier texte et mettre à jour, insérer ou enrichir des enregistrements afin de pouvoir donner la priorité aux valeurs dans la base de données ou dans le fichier texte.
+
+>[!ENDSHADEBOX]
 
 ## Import d&#39;une liste de destinataires {#example--import-from-a-list-of-recipients}
 

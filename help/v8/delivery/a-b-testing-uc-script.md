@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '340'
-ht-degree: 100%
+source-wordcount: '377'
+ht-degree: 90%
 ---
 # AB Testing : créer le script {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer et implémenter un script et adapter ses critères de sélection afin que la diffusion avec le taux d&#39;ouverture le plus élevé soit récupérée et que son contenu soit copié dans la diffusion finale.
+
+>[!ENDSHADEBOX]
 
 Le choix du contenu de la diffusion destinée à la population restante est calculé par un script. Ce script récupère l’information relative à la diffusion qui a obtenu le taux d’ouverture le plus élevé et copie le contenu dans la diffusion finale.
 

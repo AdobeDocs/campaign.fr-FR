@@ -41,14 +41,20 @@ topic_v2:
     internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '444'
-ht-degree: 76%
+source-wordcount: '478'
+ht-degree: 70%
 ---
 # Limitation de l&#39;affichage des PI{#restricting-pii-view}
 
-## Vue d&#39;ensemble {#overview}
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment appliquer l’attribut accessibleIf aux champs de schéma et protéger les tables de logs afin de masquer les informations personnelles des destinataires aux utilisateurs marketing et d’empêcher toute utilisation abusive des données.
+
+>[!ENDSHADEBOX]
+
+## Vue d’ensemble {#overview}
 
 Si vous avez besoin que les utilisateurs marketing puissent accéder aux enregistrements de données, mais ne souhaitez pas qu&#39;ils visualisent les informations personnelles (PI) des destinataires telles que le prénom, le nom ou l&#39;adresse e-mail, suivez les instructions ci-dessous afin de protéger la confidentialité et d&#39;empêcher toute utilisation abusive des données par des opérateurs standard de Campaign.
 

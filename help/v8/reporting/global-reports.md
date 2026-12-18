@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2115'
-ht-degree: 84%
+source-wordcount: '2151'
+ht-degree: 83%
 ---
 # Rapports globaux {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ouvrir les rapports globaux à partir de l&#39;onglet Rapports, lire des rapports tels que les activités Débit de diffusion et Utilisateur, et utiliser le suivi d&#39;abonnement afin de surveiller l&#39;activité de diffusion et les abonnements.
+
+>[!ENDSHADEBOX]
 
 Ces rapports portent sur l’activité de l’ensemble des données de la base. Pour accéder au tableau de bord des rapports, accédez à l’onglet **[!UICONTROL Rapports]**.
 

@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2570'
-ht-degree: 76%
+source-wordcount: '2603'
+ht-degree: 75%
 ---
 # Définition du contenu de l’e-mail {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir le contenu de l&#39;expéditeur, de l&#39;objet et du message, insérer des émoticônes et des images, ajouter un code-barres personnalisé, puis vérifier votre contenu dans l&#39;onglet Aperçu pour éviter les erreurs.
+
+>[!ENDSHADEBOX]
 
 ## Expéditeur {#sender}
 

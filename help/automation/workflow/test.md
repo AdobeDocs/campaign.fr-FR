@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '215'
-ht-degree: 85%
+source-wordcount: '248'
+ht-degree: 74%
 ---
 # Test{#test}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir des conditions en tant qu’expressions JavaScript dans une activité Test et calculer un résultat dans le script d’initialisation afin de pouvoir réutiliser le résultat dans différentes conditions.
+
+>[!ENDSHADEBOX]
 
 Une activité de type **Test** active la première transition qui satisfait la condition qui lui est associée. Si aucune condition n’est satisfaite et que l’option **[!UICONTROL Utiliser le branchement par défaut]** est activée, la transition par défaut sera activée.
 

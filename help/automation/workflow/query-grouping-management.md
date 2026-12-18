@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 78%
+source-wordcount: '425'
+ht-degree: 71%
 ---
 # Requête avec gestion des regroupements {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment ouvrir le requêteur générique, sélectionner les colonnes de sortie avec un nombre de clés primaires et appliquer Grouper par + Ayant afin de pouvoir regrouper les données et sélectionner ce qui a été groupé.
+
+>[!ENDSHADEBOX]
 
 Vous allez effectuer une requête pour retrouver les domaines d&#39;email ciblés plus de 30 fois au cours de diffusions précédentes.
 

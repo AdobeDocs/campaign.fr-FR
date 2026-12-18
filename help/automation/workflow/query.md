@@ -27,14 +27,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1975'
-ht-degree: 78%
+source-wordcount: '2014'
+ht-degree: 77%
 ---
 # Requête{#query}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer une requête qui sélectionne une cible, y ajoute des données et applique les bonnes pratiques pour les jointures et les index afin de limiter la charge de travail sur la base de données et d&#39;améliorer l&#39;expérience utilisateur.
+
+>[!ENDSHADEBOX]
 
 ## Création dʼune requête {#creating-a-query}
 

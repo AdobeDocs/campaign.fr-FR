@@ -42,12 +42,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '668'
-ht-degree: 100%
+source-wordcount: '702'
+ht-degree: 95%
 ---
 # Enrichir le contenu{#enriching-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser des agrégateurs pour ajouter des requêtes génériques, lier du contenu ou des tables externes et enrichir des liens avec un script JavaScript afin d&#39;enrichir le contenu avec des données externes.
+
+>[!ENDSHADEBOX]
 
 Les agrégateurs permettent d’enrichir le contenu avec des données externes. Ces données proviennent de requêtes génériques ou de tableaux liés.
 

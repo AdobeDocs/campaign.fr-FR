@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2262'
-ht-degree: 85%
+source-wordcount: '2300'
+ht-degree: 83%
 ---
 # Prestataires, stocks et budgets{#providers-stocks-and-budgets}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des fournisseurs de services et leurs structures de coûts, configurer la gestion des stocks et des commandes et calculer les budgets afin de pouvoir déterminer les coûts associés à une diffusion et gérer le stock concerné.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign vous permet de définir des prestataires qui seront impliqués dans les traitements réalisés dans les campagnes. Les informations relatives aux prestataires et les structures de coûts qui leur sont associées sont définies par l’administrateur ou l’administratrice Adobe Campaign, à partir de la vue principale. Le prestataire est référencé au niveau de la diffusion et ses structures de coûts permettent le calcul des coûts associés à cette diffusion ainsi que la gestion des stocks concernés.
 

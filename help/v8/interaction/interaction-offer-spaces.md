@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1067'
-ht-degree: 73%
+source-wordcount: '1102'
+ht-degree: 70%
 ---
 # Création d’emplacements d’offres{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des emplacements, configurer l&#39;état des propositions à la création et à l&#39;acceptation et prévisualiser les offres par emplacement afin que les rapports d&#39;offres affichent les informations que vous souhaitez afficher.
+
+>[!ENDSHADEBOX]
 
 Le contenu du catalogue d&#39;offres est paramétré dans des emplacements. Par défaut, le contenu peut contenir les champs suivants : **[!UICONTROL Titre]**, **[!UICONTROL URL de destination]**, **[!UICONTROL URL d&#39;image]**, **[!UICONTROL Contenu HTML]** et **[!UICONTROL Contenu texte]**. La séquence des champs est paramétrée dans l&#39;emplacement.
 
@@ -57,7 +64,7 @@ Pour créer un nouvel emplacement, procédez comme suit :
 
 1. Depuis le noeud **[!UICONTROL Contenu]** sélectionnez successivement les champs dans l&#39;ordre suivant : **[!UICONTROL Titre]**, puis **[!UICONTROL URL de l&#39;image]**, puis **[!UICONTROL Contenu HTML]**, puis **[!UICONTROL URL de destination]**.
 
-   ![Sélectionnez une boîte de dialogue d&#39;expression répertoriant les champs de contenu, tels que l&#39;URL de l&#39;image, le contenu texte et le titre](assets/offer_space_create_004.png)
+   ![Select une boîte de dialogue d&#39;expression répertoriant les champs de contenu, tels que l&#39;URL de l&#39;image, le contenu texte et le titre](assets/offer_space_create_004.png)
 
 1. Cochez l&#39;option **[!UICONTROL Obligatoire]** afin de rendre chaque champ obligatoire.
 

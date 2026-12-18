@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1143'
-ht-degree: 70%
+source-wordcount: '1177'
+ht-degree: 68%
 ---
 # Enrichir les données{#enriching-data}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment cibler des destinataires, ajouter leur score de concurrence le plus élevé à l’aide de l’activité Enrichissement et les diviser par score afin de pouvoir envoyer des diffusions personnalisées en fonction de leurs scores les plus élevés.
+
+>[!ENDSHADEBOX]
 
 ## À propos de l&#39;enrichissement des données {#about-enriching-data}
 

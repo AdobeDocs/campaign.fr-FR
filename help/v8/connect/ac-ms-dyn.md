@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1506'
-ht-degree: 89%
+source-wordcount: '1543'
+ht-degree: 87%
 ---
 # Utilisation de Campaign et Microsoft Dynamics 365{#crm-ms-dynamics}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer Microsoft Dynamics 365, créer le compte externe Campaign, sélectionner des tables à synchroniser et synchroniser les énumérations afin de pouvoir transmettre des contacts à Adobe Campaign et partager en retour les données de performances de la campagne.
+
+>[!ENDSHADEBOX]
 
 Activez vos données CRM lors d’une communication cross-canal : découvrez comment transférer des contacts de **Microsoft Dynamics 365** vers Adobe Campaign et partager les données de performances de la campagne (envois, ouvertures, clics et rebonds) d’Adobe Campaign vers Microsoft Dynamics 365.
 
@@ -226,7 +232,7 @@ Pour synchroniser les données entre Adobe Campaign et Microsoft CRM, créez un
 
 Pour en savoir plus sur la synchronisation des données, consultez [cette page](crm-data-sync.md).
 
-En savoir plus sur la gestion des énumérations dans la campagne [&#x200B; sur cette page](../config/enumerations.md).
+En savoir plus sur la gestion des énumérations dans la campagne [ sur cette page](../config/enumerations.md).
 
 ### Types de données de champ pris en charge {#ms-dyn-supported-types}
 

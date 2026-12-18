@@ -21,12 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '196'
-ht-degree: 91%
+source-wordcount: '231'
+ht-degree: 77%
 ---
 # Agir sur une diffusion{#delivery-control}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment démarrer, mettre en pause ou arrêter une diffusion et générer une transition sortante afin d&#39;éviter de répéter les étapes déjà effectuées par une activité de workflow précédente lorsque vous la démarrez.
+
+>[!ENDSHADEBOX]
 
 Une action de type **Agir sur une diffusion** permet de démarrer, mettre en pause ou arrêter une diffusion.
 

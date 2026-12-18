@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1779'
-ht-degree: 71%
+source-wordcount: '1822'
+ht-degree: 70%
 ---
 # Configuration révisée des notifications push {#push-notifications-config}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une surface d’application, configurer les paramètres de votre application dans Adobe Campaign et configurer une propriété mobile dans la collecte de données afin d’envoyer des notifications push avec le service Campaign v8.5 et d’espérer une échelle et une fiabilité accrues.
+
+>[!ENDSHADEBOX]
 
 Campaign v8.5 présente son dernier service de notifications push, optimisé par un framework robuste reposant sur une technologie de pointe. Ce service est conçu pour atteindre des niveaux d’évolutivité supérieurs, afin que vos notifications puissent atteindre une audience plus large avec une efficacité optimale. Grâce à notre infrastructure améliorée et à nos processus optimisés, vous bénéficierez d’une plus grande échelle et d’une meilleure fiabilité. Vous pourrez ainsi communiquer avec vos utilisateurs et utilisatrices d’applications mobiles comme jamais auparavant.
 
@@ -177,7 +183,7 @@ Pour créer une application pour les appareils iOS, procédez comme suit :
 
    ![Étape de l&#39;application de développement avec les champs Clé d&#39;intégration et Icône de l&#39;application pour iOS](assets/push-config-9.png)
 
-1. Sélectionnez l’icône dans le champ **[!UICONTROL Icône de l’application]** pour personnaliser l’application mobile dans votre service.
+1. Select l’icône dans le champ **[!UICONTROL Icône de l’application]** pour personnaliser l’application mobile dans votre service.
 
 1. Cliquez sur **[!UICONTROL Suivant]** pour passer à la configuration de l’application de production et procédez comme décrit ci-dessus. Veuillez noter que vous ne pouvez pas utiliser la même **[!UICONTROL clé d’intégration]** pour la version de développement (sandbox) et la version de production de l’application.
 

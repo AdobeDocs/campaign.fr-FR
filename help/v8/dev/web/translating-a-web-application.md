@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 78%
+source-wordcount: '472'
+ht-degree: 73%
 ---
 # Traduire une application web{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment marquer les blocs HTML dans le DCE, collecter les chaînes à traduire, les traduire et les approuver afin de pouvoir prévisualiser les traductions en sélectionnant la langue souhaitée.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez traduire les pages d’applications Web créées avec l’éditeur Digital Content Editor (DCE) d’Adobe Campaign.
 
@@ -62,7 +66,7 @@ Pour marquer les chaînes à traduire :
 
    * Lorsque vous souhaitez supprimer l’indicateur d’une chaîne contenue dans un bloc déjà marqué comme à traduire, vous ne pouvez pas modifier directement l’option de traduction de la chaîne. Vous pouvez toutefois accéder au bloc contenant la chaîne afin de la modifier.
 
-     ![Avertissement de la section de localisation indiquant que l&#39;élément se trouve déjà dans un bloc à traduire, avec un bouton Sélectionner un bloc](assets/dce_translation_2.png)
+     ![Avertissement de la section de localisation indiquant que l&#39;élément se trouve déjà dans un bloc à traduire, avec un bouton de bloc Select](assets/dce_translation_2.png)
 
 1. Une fois les chaînes marquées, revenez à l&#39;application Web et sélectionnez l&#39;onglet **[!UICONTROL Traductions]**.
 1. Sélectionnez **[!UICONTROL Collecter les chaînes à traduire]**. Les chaînes marquées dans le DCE viennent s’ajouter à celles de l’application web.

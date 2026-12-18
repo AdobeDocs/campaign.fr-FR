@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 89%
+source-wordcount: '314'
+ht-degree: 79%
 ---
 # Cycle de vie d&#39;un workflow {#workflow-life-cycle}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez ce que signifient les statuts En édition, Démarré et Terminé et comment lire l’affichage du workflow afin de pouvoir identifier les activités qui ont été exécutées et celles qui sont en cours.
+
+>[!ENDSHADEBOX]
 
 Le cycle de vie d&#39;un workflow comporte trois grandes étapes.
 

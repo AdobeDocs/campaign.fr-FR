@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1434'
-ht-degree: 100%
+source-wordcount: '1469'
+ht-degree: 97%
 ---
 # Cas dʼutilisation de rapports d’analyse {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser l’assistant d’analyse descriptive pour explorer une population, analyser les données qualitatives et quantitatives et analyser les logs de tracking des destinataires afin de générer des rapports sur d’autres tables de travail.
+
+>[!ENDSHADEBOX]
 
 ## Analyser une population {#analyzing-a-population}
 

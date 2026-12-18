@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3734'
+source-wordcount: '3767'
 ht-degree: 89%
 ---
 # Paramètres de compte externe SMPP {#smpp-external-account}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir la connexion, le canal, le débit, le mappage de codage et les paramètres SMSC d&#39;un compte externe SMPP afin de rendre le connecteur compatible avec la plupart des fournisseurs SMPP.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign utilise le protocole SMPP pour envoyer des SMS à un fournisseur de services.
 

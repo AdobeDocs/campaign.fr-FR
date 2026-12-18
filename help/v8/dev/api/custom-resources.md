@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 86%
+source-wordcount: '214'
+ht-degree: 71%
 ---
 # Ressources personnalisées {#custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder à des ressources personnalisées, telles que des tables d&#39;achats ou de produits liées à la table de profils, via le point d&#39;entrée profileAndServicesExt, afin de pouvoir utiliser les URL de ressources renvoyées pour effectuer des tâches d&#39;API.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign s’accompagne d’un modèle de données prédéfini, dans lequel les données sont définies au moyen de différentes ressources. Il est possible d’enrichir le modèle de données fourni en étendant les ressources pour ajouter vos propres champs personnalisés ou tables personnalisées, comme des tables d’achats ou de produits par exemple.
 

@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: df494786-5950-4646-aa9c-4dde45845057
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/yiuHvMtsmTULvX9X0ZjlMexNMsXpyGhkosOyMc-VoTs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 10%
+source-wordcount: '423'
+ht-degree: 9%
 ---
 # Accéder aux logs de tracking {#accessing-the-tracking-logs}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment afficher le tracking dans les profils des destinataires et dans les diffusions, et vérifiez le workflow technique de tracking afin de pouvoir analyser le comportement des destinataires et identifier les modèles d’engagement.
+
+>[!ENDSHADEBOX]
 
 Lorsque la diffusion a été envoyée et que le tracking a été activé, le workflow technique **[!UICONTROL Tracking]** est chargé de récupérer les données de tracking. Il est exécuté toutes les heures par défaut.
 

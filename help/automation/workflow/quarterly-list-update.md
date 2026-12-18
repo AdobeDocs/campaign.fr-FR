@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '302'
-ht-degree: 94%
+source-wordcount: '334'
+ht-degree: 85%
 ---
 # Mise à jour de la liste trimestrielle à l’aide d’une requête incrémentielle {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir un historique sur une requête incrémentale, planifier son exécution récurrente et mettre à jour une liste afin de pouvoir espacer la fréquence d&#39;éligibilité des destinataires.
+
+>[!ENDSHADEBOX]
 
 Dans l’exemple suivant, une [requête incrémentale](incremental-query.md) est utilisée pour mettre automatiquement à jour une liste de personnes destinataires. Ces personnes destinataires sont ciblées dans le cadre des campagnes marketing saisonnières.
 

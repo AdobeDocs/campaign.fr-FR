@@ -37,12 +37,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '843'
-ht-degree: 100%
+source-wordcount: '883'
+ht-degree: 95%
 ---
 # Automatiser avec des workflows{#automating-via-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment automatiser la création et la diffusion de contenu, créer du contenu pour une publication ultérieure et créer la diffusion et son contenu avec des workflows afin de pouvoir démarrer la diffusion une fois les requêtes de ciblage et les mises à jour de contenu terminées.
+
+>[!ENDSHADEBOX]
 
 La création, la modification et la publication d’un contenu de gestion de contenu peuvent être automatisées à l’aide d’un workflow.
 

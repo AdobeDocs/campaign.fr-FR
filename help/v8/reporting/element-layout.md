@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '475'
-ht-degree: 100%
+source-wordcount: '514'
+ht-degree: 92%
 ---
 # Disposer les éléments{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir les options de chaque page, ajouter un en-tête et un pied de page, et utiliser le sous-onglet Textes afin de centraliser les textes utilisés dans le rapport et de gérer leur traduction.
+
+>[!ENDSHADEBOX]
 
 En complément des variantes du graphique disponibles, [présentées ici](creating-a-chart.md#chart-types-and-variants), vous pouvez adapter lʼaffichage et ajouter des éléments dans la ou les pages du rapport.
 
