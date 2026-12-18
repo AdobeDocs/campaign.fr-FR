@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1953'
-ht-degree: 79%
+source-wordcount: '1985'
+ht-degree: 78%
 ---
 # Sélection de l’audience de vos campagnes {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment envoyer des messages à un groupe, créer l&#39;audience dans un workflow de campagne et ajouter une population témoin afin de surveiller le comportement des destinataires après leur diffusion.
+
+>[!ENDSHADEBOX]
 
 Dans une campagne marketing, pour chaque diffusion, vous pouvez définir :
 
@@ -270,6 +276,6 @@ Cette configuration équivaut à une activité **[!UICONTROL Partage]** dans le 
 
 Cette vidéo explique comment ajouter une population témoin à une campagne.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446920?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/335606?quality=12)
 
 D’autres vidéos pratiques sur Campaign sont disponibles [ici](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=fr){target="_blank"}.

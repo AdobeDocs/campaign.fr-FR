@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '625'
-ht-degree: 72%
+source-wordcount: '663'
+ht-degree: 67%
 ---
 # Changement de dimension{#change-dimension}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner une nouvelle dimension de ciblage, configurer la manière dont les doublons sont traités et ajouter des données dans l’onglet Résultat afin de pouvoir déplacer l’axe de la cible au fur et à mesure que vous créez une audience.
+
+>[!ENDSHADEBOX]
 
 Utilisez l’activité **[!UICONTROL Changement de dimension]** pour changer la dimension de ciblage au fur et à mesure que vous créez une audience. Cette activité déplace l’axe en fonction du modèle de données et de la dimension d’entrée. Par exemple, vous passez de la dimension « contrats » à la dimension « clients ».
 

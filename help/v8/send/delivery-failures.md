@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3532'
-ht-degree: 73%
+source-wordcount: '3566'
+ht-degree: 72%
 ---
 # Présentation des diffusions en échec {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment distinguer les hard bounces des soft bounces, lire les erreurs synchrones et asynchrones, gérer les reprises et résoudre les problèmes de diffusions en échec afin de diagnostiquer et de résoudre les problèmes de diffusion courants.
+
+>[!ENDSHADEBOX]
 
 Les rebonds sont le résultat d’une tentative de diffusion ayant échoué pour laquelle le FAI renvoie des avis d’échec. Le traitement de la gestion des rebonds est un aspect essentiel de l’hygiène des listes. Une fois qu’un e-mail donné a été rejeté plusieurs fois de suite, ce processus le signale pour qu’il soit supprimé.
 
@@ -159,7 +165,7 @@ Une fois qu’un message figure dans la file d’attente du MTA depuis 3,5 jour
 
 Un message peut expirer avant la fin de sa période de validité lorsque la prochaine reprise échouerait après l’heure d’expiration. Le log de diffusion affiche alors l&#39;échec de la dernière tentative de diffusion.
 
-<!--For more on the validity period, see the [Adobe Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html?lang=fr#defining-validity-period){target="_blank"}.-->
+<!--For more on the validity period, see the [Adobe Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html#defining-validity-period){target="_blank"}.-->
 
 
 ## Types d&#39;erreur e-mail {#email-error-types}

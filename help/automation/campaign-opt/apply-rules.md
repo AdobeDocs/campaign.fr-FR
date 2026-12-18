@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: e3de776affbaac06f235dce8e03e6bdabbcfcd8a
 workflow-type: tm+mt
-source-wordcount: '1123'
-ht-degree: 90%
+source-wordcount: '1156'
+ht-degree: 87%
 ---
 # Application de règles de typologie{#applying-rules}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment appliquer une typologie à une diffusion, restreindre le champ d&#39;application d&#39;une règle et ajuster la fréquence des calculs pour éviter les nouveaux calculs quotidiens inutiles qui surchargent la base de données.
+
+>[!ENDSHADEBOX]
 
 ## Application dʼune typologie à une diffusion {#apply-a-typology-to-a-delivery}
 

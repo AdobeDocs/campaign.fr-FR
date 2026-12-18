@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1859'
-ht-degree: 76%
+source-wordcount: '1898'
+ht-degree: 75%
 ---
 # Enrichissement{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment ajouter des données, créer un lien, configurer la réconciliation des données et insérer des propositions d&#39;offre avec l&#39;activité Enrichissement afin de pouvoir ajouter des informations à une liste de profils et de la lier à une table existante.
+
+>[!ENDSHADEBOX]
 
 L’activité **[!UICONTROL Enrichissement]** permet d’ajouter des informations à une liste de profils et des liens vers une table existante (créer une nouvelle jointure). Des critères de réconciliation avec les profils de la base de données peuvent également être définis.
 
@@ -238,7 +242,7 @@ Cependant, il est possible de stocker ces informations de la manière suivante 
 
 1. Ajoutez les colonnes **[!UICONTROL @rank]** pour le rang et **[!UICONTROL @weight]** pour le poids des offres.
 
-   ![Sélectionnez une fenêtre de colonnes supplémentaires avec des colonnes Poids et Classement ajoutées à la proposition à l&#39;aide de l&#39;option Ajouter un sous-élément.](assets/ita_enrichment_rankweight_2.png)
+   ![Fenêtre de colonnes supplémentaires Select avec des colonnes Poids et Classement ajoutées à la proposition à l&#39;aide de l&#39;option Ajouter un sous-élément.](assets/ita_enrichment_rankweight_2.png)
 
 1. Validez votre ajout et enregistrez votre workflow.
 

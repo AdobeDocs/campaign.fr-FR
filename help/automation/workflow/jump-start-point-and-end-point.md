@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 77%
+source-wordcount: '188'
+ht-degree: 63%
 ---
 # Saut (départ et arrivée){#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment appairer les sauts de point de départ et de point d&#39;arrivée et les identifier par numéro afin d&#39;améliorer la lisibilité d&#39;un diagramme complexe, en particulier d&#39;un diagramme avec des transitions croisées.
+
+>[!ENDSHADEBOX]
 
 Les objets graphiques de type **[!UICONTROL Saut]** sont utilisés pour améliorer la lisibilité d&#39;un diagramme complexe, notamment dans le cas où des transitions se croisent.
 

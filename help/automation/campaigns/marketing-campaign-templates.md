@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1362'
-ht-degree: 68%
+source-wordcount: '1395'
+ht-degree: 66%
 ---
 # Création et configuration de modèles d’opération {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un modèle de campagne, sélectionner des modules et saisir les propriétés du modèle afin de pouvoir activer les fonctionnalités souhaitées dans les campagnes créées à partir de ce modèle.
+
+>[!ENDSHADEBOX]
 
 Toutes les campagnes marketing sont basées sur un modèle qui stocke les principales caractéristiques et fonctionnalités. Campaign est fourni avec un modèle intégré qui permet de créer des campagnes. Toutes les fonctionnalités de ce modèle sont activées : documents, adresses de contrôle, validations, compositions de diffusion, etc.
 
