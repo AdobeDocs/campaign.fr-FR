@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 94%
+source-wordcount: '578'
+ht-degree: 89%
 ---
 # Bonnes pratiques en matière d&#39;import et d&#39;export {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment utiliser les modèles de workflow, les formats de fichiers plats, le mode compression et delta, et maintenir la cohérence, afin de conserver la cohérence des données dans la base de données et d’éviter les erreurs courantes.
+
+>[!ENDSHADEBOX]
 
 Pour garantir la cohérence des données au sein de la base de données et éviter les erreurs fréquentes lors de la mise à jour de la base de données ou de l&#39;export de données, faites preuve de précaution et suivez les quelques règles simples détaillées ci-dessous.
 

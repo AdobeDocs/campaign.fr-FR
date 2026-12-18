@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3532'
-ht-degree: 73%
+source-wordcount: '3566'
+ht-degree: 72%
 ---
 # Présentation des diffusions en échec {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment distinguer les hard bounces des soft bounces, lire les erreurs synchrones et asynchrones, gérer les reprises et résoudre les problèmes de diffusions en échec afin de diagnostiquer et de résoudre les problèmes de diffusion courants.
+
+>[!ENDSHADEBOX]
 
 Les rebonds sont le résultat d’une tentative de diffusion ayant échoué pour laquelle le FAI renvoie des avis d’échec. Le traitement de la gestion des rebonds est un aspect essentiel de l’hygiène des listes. Une fois qu’un e-mail donné a été rejeté plusieurs fois de suite, ce processus le signale pour qu’il soit supprimé.
 

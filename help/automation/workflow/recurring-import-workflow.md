@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1304'
-ht-degree: 87%
+source-wordcount: '1336'
+ht-degree: 85%
 ---
 # Configuration d’un workflow d’import récurrent {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer un modèle de workflow avec les activités Chargement, Enrichissement, Partage, Déduplication et Mise à jour des données afin de pouvoir importer régulièrement des fichiers avec la même structure.
+
+>[!ENDSHADEBOX]
 
 L&#39;utilisation d&#39;un modèle de workflow est une bonne pratique si vous devez importer régulièrement des fichiers de structure identique.
 

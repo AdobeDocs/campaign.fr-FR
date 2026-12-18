@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '851'
-ht-degree: 55%
+source-wordcount: '890'
+ht-degree: 52%
 ---
 # Offres sur canal sortant{#offers-on-an-outbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment insérer des propositions d&#39;offre dans une diffusion par e-mail, les prévisualiser en tant que destinataire sélectionné les recevra et exécuter une simulation d&#39;offres afin de voir une répartition détaillée des propositions par offre.
+
+>[!ENDSHADEBOX]
 
 ## Diffusion d&#39;une offre par email {#email-offer-delivery}
 
