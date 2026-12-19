@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '274'
-ht-degree: 87%
+source-wordcount: '304'
+ht-degree: 79%
 ---
 # Périmètre de la simulation{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir les paramètres obligatoires dans l&#39;onglet Portée et ajouter des axes de rapports dans l&#39;onglet Calculs afin d&#39;améliorer l&#39;analyse de la simulation.
+
+>[!ENDSHADEBOX]
 
 ## Définition du périmètre {#definition-of-the-scope}
 
@@ -66,4 +70,4 @@ Vous pouvez enrichir l&#39;analyse de la simulation en ajoutant des axes de repo
 
 Pour ce faire, cliquez sur le bouton **[!UICONTROL Ajouter]** et sélectionnez les champs appropriés. Les axes seront utilisés pour le calcul de la simulation et apparaîtront dans le rapport d’analyse. Pour plus d&#39;informations, consultez la section [Suivi des simulations](simulation-tracking.md).
 
-![Onglet Calculs avec la boîte de dialogue Sélectionner une expression sélectionnant Date de fin pour ajouter un axe de reporting des offres](assets/offer_simulation_011.png)
+![Onglet Calculs avec la boîte de dialogue Select an expression sélectionnant Date de fin pour ajouter un axe de reporting des offres](assets/offer_simulation_011.png)

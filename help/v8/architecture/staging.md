@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '345'
-ht-degree: 70%
+source-wordcount: '383'
+ht-degree: 63%
 ---
 # Mécanisme d&#39;évaluation de l&#39;API Campaign
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un schéma personnalisé, activer le mécanisme d’évaluation et mettre à jour la structure de la base de données afin d’améliorer les performances en redirigeant les API d’ingestion vers la base de données locale dans un déploiement Enterprise (FFDA).
+
+>[!ENDSHADEBOX]
 
 Dans le contexte d’un [Déploiement Enterprise (FFDA)](enterprise-deployment.md), il n’est pas recommandé de dynamiser les appels unitaires en ce qui concerne les performances (latence et simultanéité). Sauf si vous envoyez un volume extrêmement faible, les opérations par lots **doivent être utilisées**. Afin d’améliorer les performances, les API d&#39;ingestion sont redirigées vers la base de données locale.
 

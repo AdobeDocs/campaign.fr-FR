@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '266'
-ht-degree: 93%
+source-wordcount: '304'
+ht-degree: 81%
 ---
 # Composition de diffusion{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner une composition de diffusion et une date de contact prévue, ajouter des règles de typologie et appeler le moteur d&#39;offres afin de présenter les offres référencées dans une composition de diffusion de la campagne en cours.
+
+>[!ENDSHADEBOX]
 
 L’activité de **composition de diffusion** vous permet d’utiliser une composition dans un workflow de campagne. La composition doit avoir été créée au préalable dans la campagne.
 

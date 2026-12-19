@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1061'
-ht-degree: 67%
+source-wordcount: '1097'
+ht-degree: 65%
 ---
 # Utiliser Campaign et Adobe Experience Manager {#ac-aem}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment connecter Adobe Experience Manager as a Cloud Service, importer du contenu d&#39;e-mail et importer des ressources afin de pouvoir gérer le contenu de vos diffusions e-mail directement dans Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
 
 L&#39;intégration entre Adobe Campaign et Adobe Experience Manager vous permet de gérer le contenu de vos diffusions email, ainsi que vos formulaires directement dans Adobe Experience Manager.
 
@@ -163,10 +169,10 @@ Votre ressource est maintenant chargée dans votre **bibliothèque Adobe Experi
 
 1. Dans l’icône **Image**, accédez au menu **[!UICONTROL Sélectionner une ressource partagée]**.
 
-   ![Menu d’image de l’éditeur d’e-mail de Campaign avec Sélectionner une ressource partagée en surbrillance](assets/aem_assets_4.png)
+   ![Menu d’image de l’éditeur d’e-mail de Campaign avec la ressource partagée Select mise en surbrillance](assets/aem_assets_4.png)
 
 1. Dans la fenêtre de sélection, sélectionnez une image dans votre **bibliothèque Adobe Experience Manager Assets**, puis choisissez **Sélectionner**.
 
-   ![Sélectionnez une fenêtre de ressource partagée répertoriant les fichiers de bibliothèque AEM Assets avec jogging-newsletter.jpg sélectionné](assets/aem_assets_5.png)
+   ![Select une fenêtre de ressource partagée répertoriant les fichiers de bibliothèque AEM Assets avec jogging-newsletter.jpg sélectionné](assets/aem_assets_5.png)
 
 Votre ressource est maintenant chargée dans votre diffusion par e-mail. Vous pouvez maintenant spécifier l’audience cible, confirmer la diffusion et poursuivre l’envoi.

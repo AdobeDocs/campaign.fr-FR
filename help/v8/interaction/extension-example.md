@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 85%
+source-wordcount: '228'
+ht-degree: 72%
 ---
 # Exemple d&#39;extension{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment étendre le schéma nms:interaction avec de nouveaux attributs, les utiliser dans des critères d’éligibilité et les référencer dans des appels SOAP afin de pouvoir enrichir les critères d’éligibilité de vos offres.
+
+>[!ENDSHADEBOX]
 
 Dans le cas d&#39;un contact entrant (centre d&#39;appel ou site web), les offres les plus pertinentes sont proposées à un contact donné grâce à un ensemble de règles d&#39;éligibilité. Pour enrichir les critères d’éligibilité de vos offres, étendez le schéma **nms:interaction**.
 

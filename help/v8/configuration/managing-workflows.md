@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '137'
-ht-degree: 100%
+source-wordcount: '177'
+ht-degree: 77%
 ---
 # Gestion des workflows{#managing-workflows}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer un modèle de workflow basé sur votre table de destinataires personnalisée afin que toutes les activités utilisées dans vos nouveaux workflows basés sur le modèle utilisent votre table personnalisée sans avoir besoin d’une configuration manuelle supplémentaire.
+
+>[!ENDSHADEBOX]
 
 Par défaut, vos nouveaux workflows reposent sur un modèle de workflow préconfiguré et basé sur une table de personnes destinataires (nms:recipient). Pour qu’ils soient automatiquement basés sur la table personnalisée des destinataires référencée dans l’option **Nms_DefaultRcpSchema** (voir la section [Configuration de l’interface](configuring-the-interface.md)), vous devez créer un modèle de workflow.
 

@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: aac46a68179f8261bd6a985beee8eb9853e5ebca
 workflow-type: tm+mt
-source-wordcount: '687'
-ht-degree: 78%
+source-wordcount: '721'
+ht-degree: 74%
 ---
 # Règles de filtrage{#filtering-rules}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une règle de filtrage pour exclure des messages en fonction de critères définis dans une requête, la conditionner sur la diffusion ou la composition de diffusion liée et utiliser une typologie de filtrage.
+
+>[!ENDSHADEBOX]
 
 Utilisez les règles de filtrage pour sélectionner les messages à exclure en fonction des critères définis dans une requête. Ces règles sont liées à une dimension de ciblage.
 

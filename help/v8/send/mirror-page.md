@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 82%
+source-wordcount: '558'
+ht-degree: 76%
 ---
 # Lien vers la page miroir {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter un lien à la page miroir, gérer sa génération et vérifier qu’elle correspond à un destinataire, afin de permettre aux utilisateurs d’afficher votre e-mail en ligne s’ils rencontrent des problèmes de rendu ou des images endommagées dans leur boîte de réception.
+
+>[!ENDSHADEBOX]
 
 ## À propos de la page miroir {#about-mirror-page}
 

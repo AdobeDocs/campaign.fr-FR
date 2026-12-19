@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '717'
-ht-degree: 73%
+source-wordcount: '753'
+ht-degree: 69%
 ---
 # Concevoir et envoyer des e-mails
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une diffusion e-mail avec des données personnalisées, un lien suivi et une page miroir, puis tester et valider la diffusion afin de pouvoir envoyer des e-mails personnalisés à la population cible.
+
+>[!ENDSHADEBOX]
 
 Avec Adobe Campaign, créez des diffusions e-mail pour envoyer des e-mails personnalisés à la population cible. [En savoir plus](../send/send.md)
 

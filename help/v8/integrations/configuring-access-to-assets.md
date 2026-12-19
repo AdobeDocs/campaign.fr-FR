@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '546'
-ht-degree: 97%
+source-wordcount: '588'
+ht-degree: 90%
 ---
 # Configuration de l’accès à Assets {#configuring-access-to-assets}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment installer le package Intégration avec Adobe Experience Cloud et configurer un compte externe Adobe Experience Cloud afin de pouvoir insérer des images de votre bibliothèque Adobe Experience Cloud, et comment configurer AEM Assets.
+
+>[!ENDSHADEBOX]
 
 Cette section décrit les étapes de configuration nécessaires dans Adobe Campaign permettant d’utiliser les fonctionnalités d’intégration à la bibliothèque Assets ou Adobe Experience Manager Assets (AEM Assets).
 

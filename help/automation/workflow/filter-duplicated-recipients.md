@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '215'
-ht-degree: 72%
+source-wordcount: '254'
+ht-degree: 61%
 ---
 # Filtrer les destinataires en double {#filtering-duplicated-recipients}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment interroger le log de diffusion d&#39;un destinataire avec l&#39;opérateur exists tel que et combiner une condition par diffusion avec AND afin de récupérer les destinataires qui apparaissent deux fois ou plus dans une diffusion.
+
+>[!ENDSHADEBOX]
 
 Dans cet exemple, nous allons filtrer les destinataires qui apparaissent deux fois ou davantage dans une diffusion afin de récupérer les profils dupliqués.
 

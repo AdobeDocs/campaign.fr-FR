@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '433'
-ht-degree: 78%
+source-wordcount: '476'
+ht-degree: 71%
 ---
 # Extraction (fichier){#extraction-file}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment nommer le fichier de sortie, sélectionner les données et ajouter des colonnes avec des fonctions d’agrégat, et ajouter un post-traitement pour compresser ou chiffrer les fichiers afin de pouvoir extraire les données d’une table de workflow dans un fichier externe.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez extraire les données d&#39;une table de workflow dans un fichier externe en utilisant l&#39;activité **[!UICONTROL Extraction (fichier)]**.
 

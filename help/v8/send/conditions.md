@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '442'
-ht-degree: 95%
+source-wordcount: '470'
+ht-degree: 89%
 ---
 # Créer du contenu conditionnel{#conditional-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer du contenu conditionnel avec des expressions if, else et else if et comment créer un e-mail multilingue afin de pouvoir créer une personnalisation avancée.
+
+>[!ENDSHADEBOX]
 
 En configurant des champs de contenu conditionnel, vous pouvez créer une personnalisation avancée. Des blocs de texte complets et/ou des images sont remplacés lorsqu’une condition particulière est remplie.
 

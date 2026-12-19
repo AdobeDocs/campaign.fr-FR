@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 858c9216-c5a0-4bf9-b4b0-91e403293f73
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uHf2o7h-iEwuPhNgjT-sAOES0A-uzpye9UGgZkgxdOA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1550'
-ht-degree: 76%
+source-wordcount: '1586'
+ht-degree: 74%
 ---
 # Créer et publier votre modèle pour les messages transactionnels{#template-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un modèle et son contenu, le tester avec des adresses de contrôle, un aperçu et des BAT, puis le publier afin de pouvoir envoyer des messages liés à des événements temps réel et par lots.
+
+>[!ENDSHADEBOX]
 
 Chaque événement peut déclencher un message personnalisé. Pour ce faire, vous devez créer un modèle de message correspondant à chaque type d&#39;événement. Les modèles contiennent les informations nécessaires à la personnalisation du message transactionnel. Vous pouvez également utiliser des modèles pour tester la prévisualisation des messages et envoyer des BAT à l&#39;aide d&#39;adresses de contrôle avant de les diffuser à la cible finale.
 
@@ -113,7 +120,7 @@ Une adresse de contrôle vous permet d&#39;afficher une prévisualisation de vot
 
    ![Boîte de dialogue Adresse de contrôle avec champs Libellé, E-mail et Identifiant externe renseignés](assets/messagecenter_create_seed_2.png)
 
-1. Insérez les données de test. [En savoir plus sur les données de personnalisation dans la documentation de Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
+1. Insérez les données de test. [En savoir plus sur les données de personnalisation dans la documentation de Campaign Classic v7](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![Boîte de dialogue d’adresse de contrôle avec des données de test dans la section Contenu, écrite au format XML pour le contexte d’événement](assets/messagecenter_create_custo_3.png)
 

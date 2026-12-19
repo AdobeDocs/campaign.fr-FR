@@ -7,12 +7,18 @@ product_v2:
     internal-label: Campaign
   - id: d0e9f0b2-1f2b-4134-9844-49cd4e950f27
     internal-label: Campaign v8
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1592'
+source-wordcount: '1628'
 ht-degree: 82%
 ---
-# Migrer les opérateurs et opératrices de Campaign vers le système de gestion des identités (IMS) Adobe {#migrate-users-to-ims}
+# Migrer les opérateurs et opératrices de Campaign vers le système de gestion des identités (IMS) Adobe. {#migrate-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment déterminer si vous êtes concerné, suivre les étapes clés de migration et ajouter des e-mails aux opérateurs natifs afin que vos environnements soient sécurisés et normalisés sur le système Adobe Identity Management.
+
+>[!ENDSHADEBOX]
 
 Campaign v8.6 et les versions ultérieures apportent des améliorations au processus d’authentification de Campaign v8. Tous les opérateurs utiliseront [Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"} **uniquement** pour se connecter à Campaign. La connexion avec l’utilisateur/mot de passe (ou authentification native) ne sera plus autorisée. Adobe recommande d’effectuer cette migration dans Campaign v8.5.2 afin de pouvoir migrer en douceur vers Campaign v8.6.
 
@@ -32,7 +38,7 @@ Cette modification s’applique à partir de Campaign v8.5.2 et est **obligatoi
 
 Si les opérateurs et opératrices de votre entreprise se connectent à la console cliente Campaign à l’aide de leur nom d’utilisateur ou d’utilisatrice/mot de passe (c’est-à-dire via une authentification native), cette étape vous concerne et vous devez migrer ces opérateurs et opératrices vers Adobe IMS comme décrit ci-dessous.
 
-La migration vers [Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"} est un impératif de sécurité pour rendre vos environnements sécurisés et normalisés, car la plupart des autres solutions et applications [!DNL Adobe CX Enterprise] sont déjà sur IMS.
+La migration vers le [système de gestion des identités (IMS) Adobe](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"} est un impératif de sécurité pour rendre vos environnements sécurisés et normalisés. En effet, la plupart des autres solutions et applications [!DNL Adobe CX Enterprise] sont déjà sur IMS.
 
 >[!IMPORTANT]
 >

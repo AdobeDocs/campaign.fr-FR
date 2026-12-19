@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '491'
-ht-degree: 72%
+source-wordcount: '528'
+ht-degree: 67%
 ---
 # Pourquoi utiliser les API de Campaign Standard ? {#why-using-campaign-standard-apis}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment les API Campaign Standard permettent aux systèmes existants de s’intégrer à la plateforme Campaign afin que vous puissiez résoudre des problèmes concrets en temps réel. Apprenez également comment importer des requêtes d’API préconçues dans Postman.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard fournit des API qui permettent aux systèmes existants de s’intégrer à la plateforme Campaign pour résoudre des problèmes concrets en temps réel.
 

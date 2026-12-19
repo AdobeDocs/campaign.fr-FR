@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '248'
-ht-degree: 81%
+source-wordcount: '286'
+ht-degree: 70%
 ---
 # Chargement (SGBD){#data-loading-rdbms}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment sélectionner une source de données et une table, choisir les données à collecter et définir un filtre afin de pouvoir accéder directement à la base de données externe et collecter uniquement les données requises pour le ciblage.
+
+>[!ENDSHADEBOX]
 
 L&#39;activité **[!UICONTROL Chargement (SGBD)]** permet d&#39;accéder directement une base externe et de n&#39;en collecter que les données nécessaires au ciblage.
 

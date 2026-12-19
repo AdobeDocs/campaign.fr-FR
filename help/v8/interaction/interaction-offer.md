@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
-ht-degree: 70%
+source-wordcount: '1183'
+ht-degree: 68%
 ---
 # Création d’une offre
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une offre, définir sa période d&#39;éligibilité et ses filtres, attribuer des poids pour permettre au moteur de décider entre plusieurs offres, définir son contenu et la prévisualiser.
+
+>[!ENDSHADEBOX]
 
 Pour créer une offre, procédez comme suit :
 
@@ -70,7 +77,7 @@ Dans l&#39;onglet **[!UICONTROL Éligibilité]** de l&#39;offre, appliquez des f
 
 Pour cela, cliquez sur le lien **[!UICONTROL Édition de la requête]** et sélectionnez le filtre que vous souhaitez appliquer.
 
-![Sélectionnez l&#39;assistant de sélection des conditions de filtrage du ciblage, ouvert à partir du lien Modifier la requête dans l&#39;onglet Éligibilité.](assets/offer_eligibility_create_003.png)
+![Assistant Conditions de filtrage du ciblage Select, ouvert à partir du lien Modifier la requête dans l&#39;onglet Éligibilité.](assets/offer_eligibility_create_003.png)
 
 Si des filtres prédéfinis ont déjà été créés, vous pouvez les sélectionner dans la liste des filtres utilisateur. [En savoir plus](interaction-predefined-filters.md)
 

@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3332'
-ht-degree: 57%
+source-wordcount: '3364'
+ht-degree: 56%
 ---
 # Bonnes pratiques de sécurité de Campaign {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser la liste de contrôle de sécurité, gérer la confidentialité et le suivi, et appliquer les directives de gestion des accès et de codage afin d&#39;aligner votre configuration avec les valeurs par défaut sécurisées recommandées.
+
+>[!ENDSHADEBOX]
 
 Chez Adobe, nous prenons la sécurité de votre expérience digitale très au sérieux. Les bonnes pratiques de sécurité sont profondément ancrées dans nos processus internes de développement et d&#39;exploitation de logiciels ainsi que dans nos outils. Nos équipes transverses suivent scrupuleusement ces différentes règles afin d&#39;éviter les incidents, mais aussi de pouvoir les détecter et y répondre rapidement.
 
@@ -54,7 +60,7 @@ De plus, notre travail en collaboration avec des partenaires, des chercheurs de 
 
 >[!NOTE]
 >
->**Campaign v8 Managed Cloud Services :** l’infrastructure (réseau, serveur, TLS, application de correctifs) est gérée par Adobe. Cette page porte sur la configuration au niveau du client et de l’application que vous contrôlez : la gestion des accès, l’authentification, les paramètres d’instance, la protection des données, le codage et les pratiques opérationnelles.
+>**Campaign v8 Managed Cloud Services :** l’infrastructure (réseau, serveur, TLS, correctifs) est gérée par Adobe. Cette page porte sur la configuration au niveau du client et de l’application que vous contrôlez : la gestion des accès, l’authentification, les paramètres d’instance, la protection des données, le codage et les pratiques opérationnelles.
 
 
 ## Liste de contrôle de sécurité {#security-checklist}

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '448'
-ht-degree: 89%
+source-wordcount: '494'
+ht-degree: 80%
 ---
 # Configuration de l&#39;accès aux API {#setting-up-api-access}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment vérifier que vous disposez d’un certificat numérique, créer une intégration et des informations d’identification de serveur à serveur OAuth, et rassembler les valeurs ORGANIZATION, ACCESS_TOKEN et API_KEY afin d’établir une session d’API Adobe I/O service à service sécurisée.
+
+>[!ENDSHADEBOX]
 
 Pour configurer l’accès aux API d’Adobe Campaign Standard, procédez comme suit. Chacune de ces étapes est détaillée dans la [documentation Adobe Developer](https://developer.adobe.com/developer-console/docs/guides/#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/ServiceAccountIntegration.md).
 

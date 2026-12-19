@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '708'
-ht-degree: 72%
+source-wordcount: '742'
+ht-degree: 68%
 ---
 # Définir la disposition des formulaires web{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer des conteneurs, positionner des champs dans des colonnes et des cellules et définir la position des libellés afin de combiner les champs d’une page et de configurer leur disposition.
+
+>[!ENDSHADEBOX]
 
 ## Créer des conteneurs {#creating-containers}
 

@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
-ht-degree: 94%
+source-wordcount: '911'
+ht-degree: 90%
 ---
 # Réplication des données {#wf-data-replication}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez le fonctionnement des modes de réplication, des politiques et des workflows techniques pour que la base de données locale de Campaign et la base de données cloud soient synchronisées dans un déploiement Enterprise (FFDA). Découvrez également comment forcer la réplication des données dans vos workflows et comment les files d’attente de réplication atténuent les problèmes de performances.
+
+>[!ENDSHADEBOX]
 
 ## Principe
 

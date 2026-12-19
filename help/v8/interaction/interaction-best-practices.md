@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1273'
-ht-degree: 82%
+source-wordcount: '1306'
+ht-degree: 80%
 ---
 # Bonnes pratiques relatives aux interactions {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment suivre les bonnes pratiques relatives aux règles d&#39;éligibilité et à la table des propositions, et comment configurer des emplacements dans un e-mail, afin d&#39;éviter tout problème et d&#39;améliorer les performances.
+
+>[!ENDSHADEBOX]
 
 ## Recommandations générales {#general-recommendations}
 

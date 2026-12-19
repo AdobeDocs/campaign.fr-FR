@@ -38,14 +38,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1210'
-ht-degree: 99%
+source-wordcount: '1247'
+ht-degree: 96%
 ---
 # Configuration des événements pour une implémentation personnalisée {#events}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** découvrez comment traiter les événements dans JavaScript, les stocker dans une table d’événements de pipeline et les réconcilier avec les destinataires afin de permettre aux campagnes marketing de cibler les clients et d’enrichir les e-mails à l’aide de déclencheurs.
+
+>[!ENDSHADEBOX]
 
 Une partie de cette configuration est un travail de développement personnalisé qui requiert les connaissances suivantes :
 

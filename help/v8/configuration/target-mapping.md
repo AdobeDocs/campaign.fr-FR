@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 94%
+source-wordcount: '553'
+ht-degree: 88%
 ---
 # Mapping de ciblage{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer les schémas liés à votre table personnalisée, exécuter l&#39;assistant de création de mapping de ciblage et utiliser le mapping comme cible d&#39;une diffusion afin de pouvoir utiliser votre table personnalisée.
+
+>[!ENDSHADEBOX]
 
 La création d&#39;un mapping de ciblage est nécessaire dans deux cas de figure :
 

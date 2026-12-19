@@ -32,14 +32,18 @@ subfeature_v2:
     internal-label: Access management
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '192'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 82%
 ---
 # Surveillance de l’exécution des traitements {#monitoring-job-execution}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment lire les messages du journal et les enregistrements rejetés d&#39;un traitement et vérifier son statut afin de pouvoir suivre l&#39;exécution de vos traitements d&#39;import et d&#39;export directement à partir de la liste des traitements d&#39;import/export.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez suivre l&#39;exécution de vos traitements d&#39;import et d&#39;export directement depuis la liste des traitements d&#39;import/export.
 

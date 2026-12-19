@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '856'
-ht-degree: 91%
+source-wordcount: '892'
+ht-degree: 88%
 ---
 # Configuration de la gestion de la réaction (Response Manager) de Campaign{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer des schémas et gérer des indicateurs pour la Gestion de la réaction de Campaign afin d&#39;adapter le modèle de données standard à la nature spécifique d&#39;une table des transactions externe à Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Cette section est destinée aux personnes responsables de la configuration de la gestion des réponses. Elle suppose une certaine connaissance de l’extension des schémas, de la définition des workflows et de la programmation SQL.
 

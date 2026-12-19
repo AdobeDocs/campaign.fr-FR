@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 82%
+source-wordcount: '781'
+ht-degree: 78%
 ---
 # Désinscription (opt-out) du tracking des applications web{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer la bannière d’exclusion et définir le cookie d’exclusion à l’aide de l’API afin d’arrêter le suivi des comportements web des utilisateurs finaux qui se désinscrivent du suivi comportemental via des cookies ou des balises web.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign vous permet d’arrêter le suivi des comportements web des utilisateurs finaux qui se désinscrivent du suivi comportemental via des cookies ou des balises web. Il est ainsi possible d’afficher une bannière afin de proposer cette option à l’utilisateur ou à l’utilisatrice. Ces bannières peuvent être ajoutées à des applications web ou des pages de destination.
 

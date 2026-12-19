@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '207'
-ht-degree: 93%
+source-wordcount: '242'
+ht-degree: 79%
 ---
 # Attente{#wait}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir un délai d&#39;activité Attente de quelques secondes à plusieurs mois, et saisissez la durée dans l&#39;unité de votre choix, sans bloquer l&#39;exécution d&#39;autres tâches.
+
+>[!ENDSHADEBOX]
 
 Une activité **Attente** active sa transition après un délai pouvant aller de quelques secondes à plusieurs mois. Une tâche d’attente n’est pas bloquante, le workflow peut exécuter d’autres tâches en parallèle pendant que celle-ci est en attente.
 

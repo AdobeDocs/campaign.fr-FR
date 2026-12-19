@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '344'
-ht-degree: 95%
+source-wordcount: '384'
+ht-degree: 85%
 ---
 # Gestion des autorisations relatives aux workflows{#managing-rights}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment utiliser les groupes d&#39;opérateurs de workflow et le droit nommé WORKFLOW pour créer, démarrer et arrêter des workflows, et définir un compte d&#39;exécution afin que vous puissiez mapper les autorisations indépendamment de l&#39;opérateur qui démarre l&#39;exécution.
+
+>[!ENDSHADEBOX]
 
 Pour créer, exécuter ou modifier les workflows, les opérateurs Adobe Campaign, lorsqu&#39;ils ne sont pas Administrateurs, doivent avoir les droits correspondants.
 

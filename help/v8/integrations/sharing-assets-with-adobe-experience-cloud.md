@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 100%
+source-wordcount: '193'
+ht-degree: 81%
 ---
 # Partage de ressources avec Adobe Experience Cloud{#sharing-assets-with-adobe-experience-cloud}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment placer des ressources de vos bibliothèques Adobe Experience Cloud lors de l’édition d’une diffusion par e-mail ou d’une landing page afin d’utiliser un référentiel centralisé de ressources prêtes pour le marketing.
+
+>[!ENDSHADEBOX]
 
 [Ressources Experience Cloud](https://experienceleague.adobe.com/fr/docs/core-services/interface/services/audiences/overview){target="_blank"} fournit un référentiel unique et centralisé de ressources prêtes pour le marketing que vous pouvez partager dans toutes les solutions. Une ressource est un document numérique, une image, une vidéo ou un fichier audio.
 

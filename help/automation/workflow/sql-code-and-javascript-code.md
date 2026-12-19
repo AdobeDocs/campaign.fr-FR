@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '474'
-ht-degree: 61%
+source-wordcount: '515'
+ht-degree: 56%
 ---
 # Code SQL et code JavaScript{#sql-code-and-javascript-code}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment exécuter un script SQL, suivre les bonnes pratiques en cas d&#39;erreur pour assurer le bon fonctionnement de vos workflows lors de l&#39;exécution du code SQL personnalisé et exécuter le code JavaScript avec un délai d&#39;exécution que vous pouvez modifier.
+
+>[!ENDSHADEBOX]
 
 ## Code SQL {#sql-code}
 

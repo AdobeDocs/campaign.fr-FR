@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1920'
-ht-degree: 85%
+source-wordcount: '1953'
+ht-degree: 84%
 ---
 # Traduire un formulaire web{#translating-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment choisir les langues, collecter et traduire des chaînes dans l’éditeur, exporter et importer des chaînes afin de les traduire à l’aide d’un outil autre qu’Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Il est possible de localiser une seule application Web dans plusieurs langues.
 

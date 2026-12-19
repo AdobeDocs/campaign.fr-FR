@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '401'
-ht-degree: 82%
+source-wordcount: '442'
+ht-degree: 75%
 ---
 # Charger le contenu de la diffusion{#loading-delivery-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir un compte externe, télécharger un fichier HTML à partir d&#39;un serveur S3, FTP ou SFTP et le charger avec un script d&#39;activité Diffusion afin de charger facilement ce contenu dans les diffusions Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Si le contenu de votre diffusion figure dans un fichier HTML qui se trouve sur un serveur Amazon S3, FTP ou SFTP, vous pouvez facilement charger ce contenu dans les diffusions Adobe Campaign.
 

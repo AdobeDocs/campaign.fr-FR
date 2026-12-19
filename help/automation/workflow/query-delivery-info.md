@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2074'
-ht-degree: 75%
+source-wordcount: '2114'
+ht-degree: 73%
 ---
 # Informations sur la diffusion de requêtes {#querying-delivery-information}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment compter les clics pour une diffusion spécifique, trouver les destinataires qui ont ouvert ou non une diffusion et fractionner les destinataires par comportement afin de pouvoir assurer le suivi d&#39;une première diffusion en fonction du comportement des destinataires.
+
+>[!ENDSHADEBOX]
 
 ## Nombre de clics pour une diffusion spécifique {#number-of-clicks-for-a-specific-delivery}
 

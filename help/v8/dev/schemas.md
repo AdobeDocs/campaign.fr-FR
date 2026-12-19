@@ -5,6 +5,7 @@ feature: Schema Extension, Configuration, Data Model
 role: Developer
 level: Intermediate, Experienced
 exl-id: 87af72fe-6c84-4d9a-afed-015900890cce
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/6mA-RBg1EohscNSZkxXng-e3ya4ePoAG66meI1zRVwE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1383'
-ht-degree: 85%
+source-wordcount: '1417'
+ht-degree: 83%
 ---
 # Utilisation des schémas{#gs-ac-schemas}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment identifier un schéma, définir des énumérations, des clés, des attributs et des liens, et mettre à jour la structure de la base de données afin de pouvoir définir la manière dont les objets de données sont liés à des tables de base de données sous-jacentes.
+
+>[!ENDSHADEBOX]
 
 La structure physique et logique des données transportées dans l’application est décrite en XML. Il obéit à une grammaire spécifique à Adobe Campaign, appelée **schéma**.
 

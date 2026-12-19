@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: 16ad36b7-c13e-4b77-86ca-41c9ef174172
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/sCrSBuIMzs-KanEWOMDXuWTHjSnwNtkJe-PxOcumIBE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '727'
+source-wordcount: '765'
 ht-degree: 6%
 ---
 # Test du tracking des messages {#testing-tracking}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer et envoyer une diffusion test, vérifier le workflow de tracking et les logs, et vérifier l’onglet Tracking des destinataires afin d’identifier et de résoudre les problèmes de tracking avant la mise en ligne de votre campagne.
+
+>[!ENDSHADEBOX]
 
 Avant d’envoyer votre diffusion à l’ensemble de votre audience, il est essentiel de tester la fonctionnalité de tracking pour vous assurer que tous les liens fonctionnent correctement et que les données de tracking sont capturées correctement. Ce processus de vérification vous permet d’identifier et de résoudre les problèmes de tracking avant la mise en ligne de votre campagne, en évitant les problèmes potentiels liés aux redirections de liens, au chargement des pixels de tracking ou à la collecte de données.
 
@@ -85,11 +92,11 @@ Vous pouvez tester le suivi sur les pages miroir, les journaux d’e-mail et les
 1. Ouvrez le workflow **[!UICONTROL Tracking]**.
 1. Démarrez le workflow ou cliquez avec le bouton droit sur l&#39;activité **[!UICONTROL Planificateur]** et sélectionnez **[!UICONTROL Exécuter la tâche en attente maintenant]**.
 1. Patientez environ 30 secondes pour que le workflow traite les logs de tracking.
-1. Sélectionnez l’onglet **[!UICONTROL Audit]** du workflow. Assurez-vous qu’au moins un enregistrement de log de tracking est trouvé. Cliquez sur **[!UICONTROL Rafraîchir]** si vous ne voyez aucun nouveau log.
+1. Select de l’onglet **[!UICONTROL Audit]** du workflow. Assurez-vous qu’au moins un enregistrement de log de tracking est trouvé. Cliquez sur **[!UICONTROL Rafraîchir]** si vous ne voyez aucun nouveau log.
 
 1. Vérifiez les logs de tracking dans la diffusion :
    * Retourner à votre diffusion
-   * Sélectionnez l’onglet **[!UICONTROL Tracking]**
+   * Select de l’onglet **[!UICONTROL Tracking]**
    * Vérifiez que la liste des logs de tracking s’affiche avec les URL sur lesquelles l’utilisateur a cliqué et les autres événements de tracking
 
    ![Onglet Tracking des diffusions avec une liste des logs de tracking indiquant les libellés, les types de clics et d’ouvertures, et les destinataires](assets/s_ncs_user_delivery_tracking_tab.png)
@@ -99,7 +106,7 @@ Vous pouvez tester le suivi sur les pages miroir, les journaux d’e-mail et les
 1. Accédez à la page du profil du destinataire que vous avez utilisé pour le test. [En savoir plus sur l&#39;affichage des profils](../audiences/view-profiles.md)
    * La page du profil du destinataire figure par défaut dans le dossier **[!UICONTROL Profils et Cibles > Destinataires]**.
 
-1. Sélectionnez l’onglet **[!UICONTROL Tracking]**. [En savoir plus sur les logs de tracking](tracking-logs.md)
+1. Select de l’onglet **[!UICONTROL Tracking]**. [En savoir plus sur les logs de tracking](tracking-logs.md)
 
    ![Onglet Tracking du profil du destinataire répertoriant les logs de tracking avec la date, le libellé, le type et la diffusion](assets/s_ncs_user_select_tracking_tab_from_recipient.png)
 

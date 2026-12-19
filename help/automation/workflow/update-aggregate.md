@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '147'
-ht-degree: 70%
+source-wordcount: '182'
+ht-degree: 56%
 ---
 # Mettre à jour l’agrégat{#update-aggregate}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner le cube et l’agrégat à mettre à jour, configurer une mise à jour complète ou partielle et ajouter une activité Planificateur afin de pouvoir définir la fréquence de mise à jour des calculs.
+
+>[!ENDSHADEBOX]
 
 Les agrégats définis dans les [cubes](../../v8/reporting/gs-cubes.md) à des fins de création de rapports, peuvent être mis à jour avec une activité spécifique. Un onglet **[!UICONTROL Workflow]** est disponible lors de la configuration de l’agrégat.
 

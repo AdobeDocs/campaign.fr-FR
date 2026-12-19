@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '568'
-ht-degree: 79%
+source-wordcount: '604'
+ht-degree: 75%
 ---
 # Personnaliser la liste des émoticônes {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter une nouvelle émoticône à l’énumération Liste des émoticônes et choisir son ordre d’affichage afin de rendre d’autres émoticônes disponibles dans la fenêtre Insérer une émoticône de vos diffusions.
+
+>[!ENDSHADEBOX]
 
 La liste des émoticônes affichée dans la fenêtre contextuelle est régie par une énumération. Vous pouvez ainsi afficher les valeurs contenues dans une liste pour limiter les choix de l’utilisateur ou de l’utilisatrice pour un champ donné.
 Il est possible de personnaliser l’ordre des émoticônes dans la liste et d’en ajouter d’autres.

@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '107'
-ht-degree: 100%
+source-wordcount: '146'
+ht-degree: 73%
 ---
 # AB Testing : analyser le résultat {#step-8--analyzing-the-result}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment vérifier quels destinataires chaque diffusion test a été ciblée, voir si elle a été ouverte et la comparer à l&#39;autre diffusion afin de déterminer quel contenu est utilisé pour la diffusion finale.
+
+>[!ENDSHADEBOX]
 
 Lorsque les diffusions test ont été envoyées, vous avez la possibilité de vérifier à quel(s) destinataire(s) elles ont été envoyées et si elles ont été ouvertes.
 

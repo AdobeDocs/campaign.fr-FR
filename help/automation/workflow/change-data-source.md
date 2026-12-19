@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '403'
-ht-degree: 85%
+source-wordcount: '439'
+ht-degree: 78%
 ---
 # Modifier la source de données {#change-data-source}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment déplacer la table de travail vers la base de données locale par défaut de Campaign et revenir à la base de données cloud afin de pouvoir gérer les données de différentes sources de données avec plus de flexibilité.
+
+>[!ENDSHADEBOX]
 
 L&#39;activité **[!UICONTROL Modifier la source de données]** permet de modifier la source de données d&#39;une [table de travail d&#39;un workflow](use-workflow-data.md#work-table). Cette activité offre davantage de flexibilité permettant de gérer les données entre les différentes sources de données, telles que Federated Data Access (FDA), la base de données cloud de Campaign (FFDA) et la base de données locale de Campaign.
 

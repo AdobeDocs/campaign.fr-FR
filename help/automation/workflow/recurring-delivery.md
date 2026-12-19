@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 93%
+source-wordcount: '342'
+ht-degree: 81%
 ---
 # Diffusion récurrente{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer l&#39;activité de Diffusion récurrente à partir d&#39;un modèle de diffusion, comprendre qu&#39;elle crée une instance de diffusion chaque fois qu&#39;elle s&#39;exécute et annuler la campagne ou arrêter le workflow pour éviter la création d&#39;autres instances.
+
+>[!ENDSHADEBOX]
 
 Une activité de **[!UICONTROL Diffusion récurrente]** permet de paramétrer une instance d&#39;un modèle de diffusion spécifique à une opération.
 

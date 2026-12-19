@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 89%
+source-wordcount: '837'
+ht-degree: 85%
 ---
 # Module complémentaire Campaign de sécurité améliorée {#enhanced-security}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer l&#39;intégration de la clé gérée par le client sécurisée et la création de tunnels pour le réseau privé virtuel sécurisé afin de rendre votre connexion réseau plus sécurisée et d&#39;améliorer la sécurité de vos ressources.
+
+>[!ENDSHADEBOX]
 
 Cette page fait partie des [conseils de configuration sécurisée recommandés](security.md#public-guidance) d’Adobe, accessibles au public, pour Campaign v8.
 

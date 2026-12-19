@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '450'
-ht-degree: 94%
+source-wordcount: '488'
+ht-degree: 86%
 ---
 # Services d&#39;abonnements{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer l&#39;activité de services d&#39;abonnements, sélectionner l&#39;action d&#39;abonnement ou de désabonnement et envoyer un message de confirmation afin de pouvoir informer les destinataires qu&#39;ils sont abonnés ou désabonnés à un service.
+
+>[!ENDSHADEBOX]
 
 Une activité de type **Service d&#39;inscriptions** permet d&#39;abonner ou désabonner la population spécifiée par la transition à un service d&#39;information.
 

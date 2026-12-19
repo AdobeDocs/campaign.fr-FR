@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1506'
-ht-degree: 79%
+source-wordcount: '1541'
+ht-degree: 77%
 ---
 # Concevoir une diffusion de notification push iOS enrichie {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir du contenu push riche iOS avec les modèles Par défaut, De base, Carrousel et Minuteur, et comment définir le son, le badge et les options avancées afin de personnaliser davantage vos notifications push.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

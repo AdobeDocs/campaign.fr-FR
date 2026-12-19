@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '896'
-ht-degree: 100%
+source-wordcount: '922'
+ht-degree: 97%
 ---
 # Gestion et configuration de votre rapport d’analyse {#processing-a-report}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment enregistrer un rapport d&#39;analyse, configurer sa disposition et ses options de graphique, et archiver les analyses pour stocker des données et comparer les résultats du rapport.
+
+>[!ENDSHADEBOX]
 
 ## Sauvegarder un rapport d&#39;analyse {#saving-an-analysis-report}
 

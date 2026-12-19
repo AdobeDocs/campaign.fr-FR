@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1095'
-ht-degree: 55%
+source-wordcount: '1131'
+ht-degree: 53%
 ---
 # Paramètres de l’e-mail {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner des formats de message, définir le codage des caractères et activer le désabonnement Liste en un clic afin d&#39;afficher correctement les caractères spéciaux et de réduire les taux de plaintes tout en contribuant à protéger votre réputation.
+
+>[!ENDSHADEBOX]
 
 Cette section présente les options et paramètres disponibles dans les propriétés de diffusion spécifiques à la diffusion e-mail.
 

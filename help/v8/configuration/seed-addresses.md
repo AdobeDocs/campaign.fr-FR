@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '327'
-ht-degree: 97%
+source-wordcount: '357'
+ht-degree: 89%
 ---
 # Adresses de contrôle{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment étendre le schéma nms:seedMember et modifier le formulaire seedMember afin de pouvoir référencer les champs de votre table de destinataires personnalisée dans les adresses de contrôle.
+
+>[!ENDSHADEBOX]
 
 Si la table des personnes destinataires est une table personnalisée, vous devez effectuer des paramétrages complémentaires. Le schéma **[!UICONTROL nms:seedMember]** doit être étendu. Un onglet supplémentaire est alors ajouté au niveau des adresses de contrôle afin de définir les champs adéquats, comme dans l&#39;exemple ci-dessous :
 

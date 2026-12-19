@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1088'
-ht-degree: 79%
+source-wordcount: '1126'
+ht-degree: 76%
 ---
 # Envoi d’un e-mail d’anniversaire{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment identifier les destinataires dont l’anniversaire est la date actuelle, inclure ceux nés le 29 février et créer une diffusion récurrente afin de pouvoir envoyer un e-mail à vos destinataires le jour de leur anniversaire.
+
+>[!ENDSHADEBOX]
 
 Ce cas pratique présente comment planifier l&#39;envoi d&#39;un email récurrent à une liste de destinataires le jour de leur anniversaire.
 

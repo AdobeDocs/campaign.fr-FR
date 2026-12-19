@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '553'
-ht-degree: 86%
+source-wordcount: '588'
+ht-degree: 81%
 ---
 # Suivi des hypothèses{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment lire les indicateurs d&#39;une hypothèse, afficher les réactions des destinataires et ouvrir le rapport d&#39;hypothèse afin de pouvoir visualiser les résultats des hypothèses effectuées sur les campagnes et les diffusions.
+
+>[!ENDSHADEBOX]
 
 Le résultat des calculs des hypothèses est disponible à divers niveaux de la plateforme Adobe Campaign : les indicateurs calculés par les hypothèses et les réactions de la population cible peuvent être consultés depuis l&#39;hypothèse de mesure elle-même, ainsi que dans des rapports d&#39;hypothèses accessibles depuis les opérations et les diffusions.
 

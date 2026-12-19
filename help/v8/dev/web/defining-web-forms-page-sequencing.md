@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '975'
-ht-degree: 76%
+source-wordcount: '1014'
+ht-degree: 73%
 ---
 # Définir lʼenchaînement des pages des formulaires web{#defining-web-forms-page-sequencing}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment insérer un saut vers une autre page ou un autre formulaire, utiliser la zone Test et ajouter des scripts afin de pouvoir séquencer un formulaire et afficher différentes pages en fonction des réponses fournies par les utilisateurs.
+
+>[!ENDSHADEBOX]
 
 Le formulaire peut contenir une ou plusieurs pages. Il est créé à l’aide d’un diagramme qui vous permet de séquencer les pages, les tests, l’exécution de scripts, le saut de page et l’enregistrement des étapes. Le mode de conception de diagramme global est identique à celui d’un workflow Campaign.
 

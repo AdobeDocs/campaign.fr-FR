@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '802'
-ht-degree: 83%
+source-wordcount: '843'
+ht-degree: 79%
 ---
 # Rendu de la boîte de réception{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser l&#39;Inbox rendering, comprendre les jetons Litmus et lire le rapport Inbox rendering afin de vérifier que votre message s&#39;affiche de manière optimale sur divers clients web, messageries web et appareils.
+
+>[!ENDSHADEBOX]
 
 ## À propos de l&#39;inbox rendering {#about-inbox-rendering}
 

@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '338'
-ht-degree: 100%
+source-wordcount: '373'
+ht-degree: 90%
 ---
 # ajouter des champs de personnalisation,{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment écrire la syntaxe de la balise de personnalisation, insérer un champ de personnalisation et personnaliser l’objet et le corps d’un e-mail afin de pouvoir diffuser du contenu personnalisé individuellement.
+
+>[!ENDSHADEBOX]
 
 Utilisez des champs de personnalisation pour diffuser du contenu personnalisé adapté à chaque destinataire, selon les règles que vous avez définies pour cette personne.
 

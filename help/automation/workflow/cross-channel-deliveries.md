@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '346'
-ht-degree: 76%
+source-wordcount: '387'
+ht-degree: 67%
 ---
 # Diffusions cross-canal{#cross-channel-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un workflow de campagne qui cible les destinataires avec une activité Requête , les divise avec une activité Partage et sélectionne des diffusions, avec une activité Attente afin que les destinataires ne reçoivent pas trop de diffusions à la fois.
+
+>[!ENDSHADEBOX]
 
 Les diffusions cross-canal sont disponibles dans l&#39;onglet **[!UICONTROL Diffusions]** des activités d&#39;un [workflow de campagne](campaign-workflows.md).
 

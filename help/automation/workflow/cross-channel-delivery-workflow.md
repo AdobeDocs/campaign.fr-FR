@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 75%
+source-wordcount: '921'
+ht-degree: 72%
 ---
 # Workflow de diffusion cross-canal{#cross-channel-delivery-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une audience, créer un e-mail avec une offre et segmenter les destinataires par comportement afin de pouvoir envoyer un e-mail à un groupe et un SMS à un autre groupe.
+
+>[!ENDSHADEBOX]
 
 Ce cas d’utilisation présente un exemple impliquant un workflow de diffusion cross-canal. Le concept général des diffusions cross-canal est présenté dans [cette section](cross-channel-deliveries.md).
 

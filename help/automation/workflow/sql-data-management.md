@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '468'
-ht-degree: 84%
+source-wordcount: '503'
+ht-degree: 78%
 ---
 # Gestion des données SQL{#sql-data-management}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment vérifier les conditions préalables, configurer l&#39;activité Gestion des données SQL et utiliser les exemples de script afin de pouvoir écrire vos propres scripts SQL pour créer et remplir des tables de travail.
+
+>[!ENDSHADEBOX]
 
 L&#39;activité **Gestion des données SQL** permet d&#39;écrire vos requêtes SQL pour créer et remplir les tables de travail.
 

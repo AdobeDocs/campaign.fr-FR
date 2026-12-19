@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1606'
-ht-degree: 79%
+source-wordcount: '1637'
+ht-degree: 78%
 ---
 # Modifier le contenu{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir des conditions de visibilité, lier des champs de formulaire à des champs de base de données et ajouter des actions et des liens afin d&#39;afficher les éléments de page en fonction d&#39;une condition.
+
+>[!ENDSHADEBOX]
 
 ## Définir une condition de visibilité {#defining-a-visibility-condition}
 

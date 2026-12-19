@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1260'
-ht-degree: 97%
+source-wordcount: '1294'
+ht-degree: 94%
 ---
 # Démarrer, mettre en pause et arrêter un workflow {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment démarrer, mettre en pause, arrêter et redémarrer un workflow à partir de la barre d’outils Actions, suivre les bonnes pratiques d’exécution du workflow pour améliorer la stabilité de votre instance et utiliser le menu contextuel.
+
+>[!ENDSHADEBOX]
 
 Un workflow est toujours démarré manuellement. Au démarrage, il peut toutefois rester inactif en fonction des informations spécifiées par le biais d&#39;un planificateur (voir [Planificateur](scheduler.md)) ou d&#39;une planification d&#39;activité.
 

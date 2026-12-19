@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 18%
+source-wordcount: '216'
+ht-degree: 14%
 ---
 # Schémas 64 bits {#sixty-four-bit-tables}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez les limites qui s&#39;appliquent aux schémas 64 bits et les schémas et attributs qui ont été modifiés de 32 à 64 bits afin de pouvoir identifier les tables qui ont été modifiées lors de la transition de Campaign Standard vers Campaign v8.
+
+>[!ENDSHADEBOX]
 
 Afin de faciliter la transition de Campaign Standard vers Campaign v8, plusieurs tables ont été modifiées de 32 à 64 bits. En effet, Campaign Standard prend en charge la pharmacocinétique 64 bits dans plusieurs schémas prêts à l’emploi, tandis que Campaign v8 prend en charge la pharmacocinétique 32 bits dans la plupart des schémas.
 

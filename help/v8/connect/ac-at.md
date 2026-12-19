@@ -5,6 +5,7 @@ feature: Target Integration
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: 891a9a87-f3a4-405a-87ed-a7703be90a67
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/d5k2eJVXkyK0buudvJfqokZ5q9dPJhcDyiNcKImz-KE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1299'
-ht-degree: 75%
+source-wordcount: '1340'
+ht-degree: 73%
 ---
 # Utilisation de Campaign et Adobe Target
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment insérer une image dynamique depuis Adobe Target, créer des offres de redirection et des audiences, et créer une activité de ciblage d&#39;expérience afin de pouvoir afficher une version dynamique du contenu lorsqu&#39;un destinataire ouvre un e-mail.
+
+>[!ENDSHADEBOX]
 
 Connectez Campaign et Target pour inclure une offre provenant d&#39;Adobe Target dans une diffusion e-mail Adobe Campaign.
 
@@ -163,7 +170,7 @@ Ajoutez ensuite le contenu pour chaque audience :
 
 1. Sélectionnez le nom de l’emplacement choisi lors de l’insertion de l’offre dynamique dans Adobe Campaign.
 
-   ![Activité de ciblage d’expérience avec l’emplacement v_rawbox sélectionné dans la liste Sélectionner l’emplacement](assets/target_15.png)
+   ![Activité de ciblage d’expérience avec l’emplacement v_rawbox sélectionné dans la liste Emplacement Select](assets/target_15.png)
 
 1. Cliquez sur le bouton de liste déroulante et sélectionnez **[!UICONTROL Modifier l&#39;offre de redirection]**.
 
@@ -171,7 +178,7 @@ Ajoutez ensuite le contenu pour chaque audience :
 
 1. Sélectionnez l&#39;offre de redirection précédemment créée.
 
-   ![Boîte de dialogue Sélectionner une offre de redirection avec l’offre d’audience française sélectionnée et le bouton Enregistrer](assets/target_content_2.png)
+   ![Boîte de dialogue d’offre de redirection Select avec l’offre d’audience en français sélectionnée et le bouton Enregistrer](assets/target_content_2.png)
 
 1. Suivez la même procédure pour la deuxième expérience.
 

@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2046'
-ht-degree: 83%
+source-wordcount: '2083'
+ht-degree: 82%
 ---
 # Configurer le canal de notification push {#push-notification-configuration}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer des autorisations et une propriété de balise mobile, configurer vos services mobiles dans Campaign et configurer l’extension Adobe Campaign afin de pouvoir envoyer des notifications push avec Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Pour envoyer des notifications push avec Adobe Campaign, vous devez d’abord configurer votre environnement et votre application, comme décrit sur cette page. Dans Adobe Campaign, le canal d’envoi des notifications push est le canal des applications mobiles.
 
@@ -236,7 +242,7 @@ Pour créer une application pour les appareils iOS, procédez comme suit :
    >
    > Vous ne pouvez pas utiliser le même certificat pour la version de développement (sandbox) et la version de production de l’application.
 
-1. Sélectionnez l’icône dans le champ **[!UICONTROL Icône de l’application]** pour personnaliser l’application mobile dans votre service.
+1. Select l’icône dans le champ **[!UICONTROL Icône de l’application]** pour personnaliser l’application mobile dans votre service.
 
 1. Sélectionnez le **[!UICONTROL mode d’authentification]**. Deux modes sont disponibles :
 
@@ -274,7 +280,7 @@ Pour créer une application pour les appareils Android, procédez comme suit :
    >
 
 1. Sélectionnez l’icône dans le champ **[!UICONTROL Icône de l’application]** pour personnaliser l’application mobile dans votre service.
-1. Sélectionnez **HTTP v1** dans la liste déroulante **[!UICONTROL Version de l’API]**.
+1. Select **HTTP v1** dans la liste déroulante **[!UICONTROL Version de l’API]**.
 1. Cliquez sur le lien **[!UICONTROL Charger le fichier JSON du projet pour extraire les détails du projet…]** pour charger votre fichier de clé JSON. Pour plus d’informations sur l’extraction de votre fichier JSON, consultez la [documentation sur Google Firebase](https://firebase.google.com/docs/admin/setup#initialize-sdk){target="_blank"}.
 
    Vous pouvez également saisir manuellement les informations suivantes :

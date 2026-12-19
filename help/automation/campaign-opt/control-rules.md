@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '486'
-ht-degree: 80%
+source-wordcount: '528'
+ht-degree: 73%
 ---
 # Règles de contrôle{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment effectuer les vérifications habituelles avec les règles d&#39;usine, créer une règle de contrôle et saisir la formule de contrôle dans SQL afin de garantir la validité et la qualité des messages avant leur diffusion.
+
+>[!ENDSHADEBOX]
 
 Les règles de contrôle permettent de s&#39;assurer de la validité et la qualité des messages avant leur diffusion : bon affichage des caractères, taille des SMS, format des adresses, etc.
 

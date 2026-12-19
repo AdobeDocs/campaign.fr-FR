@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 82ae202007873dab2324bfa4b13a6014efd19887
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1315'
-ht-degree: 70%
+source-wordcount: '1350'
+ht-degree: 68%
 ---
 # Utilisation des cubes pour explorer les données{#use-cubes-to-create-reports}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des rapports basés sur un cube, créer une population cible à partir de cellules de rapport et insérer un tableau croisé dynamique afin de pouvoir identifier et sélectionner des données de la base de données.
+
+>[!ENDSHADEBOX]
 
 Utilisez des cubes pour créer des rapports, ainsi que pour identifier et sélectionner des données dans la base de données. Vous pouvez ainsi :
 

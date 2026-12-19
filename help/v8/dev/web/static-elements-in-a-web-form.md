@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1407'
-ht-degree: 76%
+source-wordcount: '1446'
+ht-degree: 74%
 ---
 # Eléments statiques dans un formulaire web{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment insérer du contenu, des liens et des images HTML, personnaliser du contenu HTML et utiliser des variables de texte afin de ne définir le texte des formulaires Web qu&#39;une seule fois et de gérer les traductions à l&#39;aide de l&#39;outil de traduction intégré.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez inclure des éléments avec lesquels l’utilisateur n’a aucune interaction dans les pages du formulaire ; il s’agit d’éléments statiques tels que des images, du contenu HTML, une barre horizontale ou un lien hypertexte. Ces éléments sont créés par le premier bouton de la barre d&#39;outils, en sélectionnant **[!UICONTROL Éléments statiques]**.
 
@@ -152,7 +156,7 @@ Dans notre exemple, le nom et le prénom de la personne destinataire sont stock�
 
 Le résultat sera le suivant :
 
-![Formulaire page 2 sur 2 saluant le destinataire par nom et marque, avec Sélectionner votre modèle et Année de vos listes de voitures](assets/s_ncs_admin_survey_tag_ctx_2.png)
+![Formulaire page 2 sur 2 saluant le destinataire par nom et marque, avec Select votre modèle et l&#39;année de vos listes de voitures](assets/s_ncs_admin_survey_tag_ctx_2.png)
 
 ### Utiliser des variables de texte {#using-text-variables}
 

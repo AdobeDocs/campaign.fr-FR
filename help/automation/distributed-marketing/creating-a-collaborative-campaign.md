@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1226'
-ht-degree: 79%
+source-wordcount: '1264'
+ht-degree: 77%
 ---
 # Création d’une opération collaborative{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer une campagne collaborative par formulaire, par campagne, par validation de la cible ou sous la forme d&#39;une campagne simple, puis comment créer un kit de campagne afin de mettre une campagne à la disposition des entités locales.
+
+>[!ENDSHADEBOX]
 
 Lʼentité centrale crée les campagnes collaboratives à partir des modèles de campagne **Marketing distribué**. Voir [Prise en main du marketing distribué](about-distributed-marketing.md).
 

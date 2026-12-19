@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '605'
-ht-degree: 72%
+source-wordcount: '634'
+ht-degree: 69%
 ---
 # Suivi d’une campagne{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment filtrer les packages, modifier les packages, annuler un package et réinitialiser un package afin de pouvoir suivre les commandes de campagne par entité locale et statut.
+
+>[!ENDSHADEBOX]
 
 Les opérateurs de l’entité centrale peuvent effectuer un tracking des commandes des opérations proposées dans la liste des kits de campagne.
 

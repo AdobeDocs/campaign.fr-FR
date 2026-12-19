@@ -23,14 +23,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '765'
-ht-degree: 78%
+source-wordcount: '805'
+ht-degree: 74%
 ---
 # Utiliser la fonctionnalité de fusion de l’activité de déduplication {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment activer la fonctionnalité de fusion, configurer les règles pour les champs à fusionner et passer en revue l’enregistrement fusionné afin de pouvoir définir un groupe de champs à fusionner en un seul enregistrement de données obtenu.
+
+>[!ENDSHADEBOX]
 
 ## À propos de ce cas d&#39;utilisation {#about-this-use-case}
 
@@ -82,7 +86,7 @@ Pour configurer ces règles, procédez comme suit :
 
 1. Indiquez l&#39;identifiant et le libellé du groupe de champs à fusionner.
 
-   ![Étape d&#39;identifiant et de libellé de l&#39;assistant Select des données à fusionner, avec le nom d&#39;identifiant et le nom de libellé saisis.](assets/uc_merge_identifier.png)
+   ![Étape Identifiant et libellé de l&#39;assistant de sélection des données à fusionner, avec le nom de l&#39;identifiant et le nom du libellé saisis.](assets/uc_merge_identifier.png)
 
 1. Indiquez les conditions de sélection des enregistrements à prendre en compte.
 

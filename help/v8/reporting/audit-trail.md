@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '716'
-ht-degree: 85%
+source-wordcount: '748'
+ht-degree: 81%
 ---
 # Journal d’audit{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder au journal d’audit, vérifier les dernières modifications apportées à vos entités et l’activer ou le désactiver pour une activité spécifique afin d’économiser de l’espace sur la base de données.
+
+>[!ENDSHADEBOX]
 
 La fonctionnalité **[!UICONTROL Journal d’audit]** d’Adobe Campaign offre un enregistrement granulaire de toutes les modifications apportées à des entités importantes de votre instance, généralement celles qui ont un impact significatif sur le bon fonctionnement de l’instance. Fonctionnant en tant que log en temps réel, elle capture une liste détaillée des actions et événements au fur et à mesure qu’ils se produisent.
 

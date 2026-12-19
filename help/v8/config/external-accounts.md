@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2413'
-ht-degree: 34%
+source-wordcount: '2443'
+ht-degree: 36%
 ---
 # Configuration de vos comptes externes {#config-external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer des comptes externes spécifiques à Campaign, des comptes pour des bases de données externes et des comptes qui transfèrent des données afin de pouvoir configurer des connexions avec des systèmes externes.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign s’accompagne d’un ensemble de comptes externes prédéfinis. Pour configurer des connexions avec des systèmes externes, vous pouvez créer de nouveaux comptes externes.
 
@@ -255,7 +261,7 @@ Ces comptes externes peuvent être utilisés pour importer ou exporter des donn�
 
   >[!NOTE]
   >
-  >Le stockage Blob d’Azure filtre les fichiers par préfixe de nom, et non par motif. Un astérisque de fin (`*`) dans un masque de fichier est supprimé, de sorte que `TEST_EXPORT_AZURE_*` correspond à tous les fichiers commençant par `TEST_EXPORT_AZURE_`. Les caractères après l&#39;astérisque, comme dans `TEST_EXPORT_AZURE_*.csv`, ne sont pas pris en charge. [En savoir plus dans la documentation Microsoft](https://learn.microsoft.com/en-us/rest/api/storageservices/list-blobs){target="_blank"}.
+  >Le stockage Blob Azure filtre les fichiers par préfixe de nom, et non par modèle. Un astérisque de fin (`*`) dans un masque de fichier est supprimé, ainsi `TEST_EXPORT_AZURE_*` correspond à tous les fichiers commençant par `TEST_EXPORT_AZURE_`. Les caractères après l’astérisque, comme dans `TEST_EXPORT_AZURE_*.csv`, ne sont pas pris en charge. [En savoir plus dans la documentation Microsoft](https://learn.microsoft.com/fr-fr/rest/api/storageservices/list-blobs){target="_blank"}.
 
 * **Microsoft Fabric** - Le compte externe **Microsoft Fabric** vous permet d’importer et d’exporter des données entre Microsoft Fabric et Adobe Campaign à l’aide de l’activité de workflow **[!UICONTROL Transfert de fichier]**. Pour configurer cette intégration, fournissez les détails suivants :
 

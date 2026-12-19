@@ -5,6 +5,7 @@ description: Découvrez comment ajouter une offre dans une page web
 feature: Interaction, Offers
 role: User, Admin
 exl-id: 1eb0775a-5da9-4a27-aa7b-339372748f9c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KBMGNRM-vmeYoar4Bdr2uILvjiIBHA3KlkELyirtuvk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1591'
-ht-degree: 87%
+source-wordcount: '1630'
+ht-degree: 85%
 ---
 # Ajouter une offre sur une page web{#add-an-offer-in-web}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment appeler le moteur d&#39;offres en mode HTML ou XML et via SOAP afin de pouvoir renvoyer le contenu de l&#39;offre dans un élément ciblé et présenter ou mettre à jour des offres pour un contact donné.
+
+>[!ENDSHADEBOX]
 
 Pour appeler le moteur d&#39;offres dans une page web, insérez un appel à un code JavaScript directement dans la page. Cet appel renvoie le contenu de l&#39;offre dans un élément ciblé.
 

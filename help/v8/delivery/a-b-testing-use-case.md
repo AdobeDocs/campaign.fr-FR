@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '258'
-ht-degree: 100%
+source-wordcount: '300'
+ht-degree: 86%
 ---
 # AB Testing : procéder aux tests AB de ce cas d’utilisation {#ab-testing-use-case}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment comparer deux contenus de diffusion par e-mail avec un workflow de ciblage et une attente de 5 jours afin de pouvoir envoyer le contenu présentant le score le plus élevé à la population qui n&#39;a pas été utilisée comme groupe de test.
+
+>[!ENDSHADEBOX]
 
 Dans ce cas d’utilisation, nous allons comparer deux contenus de diffusion par e-mail via un workflow de ciblage. Le message et le texte sont identiques dans les deux diffusions : seule la mise en page change.
 

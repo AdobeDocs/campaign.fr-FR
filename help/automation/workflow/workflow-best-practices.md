@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1425'
-ht-degree: 97%
+source-wordcount: '1454'
+ht-degree: 95%
 ---
 # Bonnes pratiques relatives aux workflows{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** découvrez comment organiser, nommer et surveiller les workflows, configurer des activités, mettre à jour des workflows et planifier l&#39;exécution, afin d&#39;optimiser les performances des workflows Campaign et d&#39;améliorer votre conception de workflows.
+
+>[!ENDSHADEBOX]
 
 Vous trouverez ci-dessous des instructions générales pour optimiser les performances des workflows de Campaign, améliorer la conception de vos workflows et sélectionner les paramètres appropriés.
 

@@ -35,12 +35,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '580'
-ht-degree: 48%
+source-wordcount: '610'
+ht-degree: 46%
 ---
 # Statuts de diffusion {#delivery-statuses}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire les statuts de diffusion et pourquoi une diffusion reste dans le statut En attente afin de pouvoir vérifier si l&#39;envoi a réussi.
+
+>[!ENDSHADEBOX]
 
 Une fois qu’une diffusion a été envoyée, le tableau de bord de diffusion affiche un statut qui vous permet de surveiller si l’envoi a réussi. Les statuts possibles sont détaillés dans la section ci-dessous.
 
@@ -122,7 +128,7 @@ Si votre diffusion n&#39;est pas envoyée et reste dans un état **[!UICONTROL E
 
   La limite des campagnes simultanées est définie dans l’option **[!UICONTROL NmsOperation_LimitConcurrency]**. La valeur par défaut est 10.
 
-  En tant qu&#39;utilisateur Managed Cloud Services, vous pouvez travailler avec Adobe pour ajuster cette limite si nécessaire. En savoir plus sur les options dans la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=fr){target="_blank"}.
+  En tant qu’utilisateur ou utilisatrice de Managed Cloud Services, vous pouvez collaborer avec Adobe pour ajuster cette limite si nécessaire. En savoir plus sur les options dans la [documentation de Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=fr){target="_blank"}.
 
 * **Problèmes de disponibilité des ressources**
 
@@ -130,7 +136,7 @@ Si votre diffusion n&#39;est pas envoyée et reste dans un état **[!UICONTROL E
 
 >[!NOTE]
 >
->En tant qu&#39;utilisateur de Campaign v8 Managed Cloud Services, l&#39;infrastructure MTA est surveillée et gérée par Adobe. Si vous rencontrez des problèmes persistants avec des diffusions en attente, contactez l’Assistance clientèle d’Adobe.
+>En tant qu’utilisateur ou utilisatrice de Campaign v8 Managed Cloud Services, l’infrastructure MTA est surveillée et gérée par Adobe. Si vous rencontrez des problèmes persistants avec des diffusions en attente, contactez l’Assistance clientèle d’Adobe.
 
 **Rubriques connexes :**
 

@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 72%
+source-wordcount: '113'
+ht-degree: 51%
 ---
 # Contrôle d&#39;un workflow {#controlling-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment démarrer, mettre en pause, reprendre et arrêter un workflow avec une requête POST contenant l’identifiant du workflow afin de pouvoir contrôler un workflow directement à partir de l’API REST.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez contrôler un workflow directement à partir de l’API REST, par le biais d’une requête POST contenant l’identifiant du workflow et la commande d’exécution requise :
 

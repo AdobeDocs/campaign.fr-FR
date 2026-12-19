@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '567'
-ht-degree: 94%
+source-wordcount: '606'
+ht-degree: 88%
 ---
 # Paramètres avancés{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment utiliser l&#39;onglet Avancé pour contrôler l&#39;exécution, définir un avertissement lorsque la tâche prend trop de temps sans affecter le fonctionnement du workflow et définir l&#39;action à effectuer lorsque l&#39;activité comporte des erreurs.
+
+>[!ENDSHADEBOX]
 
 L’écran des propriétés d’une activité comporte un onglet **[!UICONTROL Avancé]** qui vous permet de définir le comportement en cas d’erreur, la durée d’exécution de l’activité ou encore de saisir un script d’initialisation. Il existe deux versions de cet onglet :
 

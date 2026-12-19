@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 5b9fa90c-c23e-47a7-b2ca-de75da4da2ab
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uVVmB-6U7nTrC0ypEHAINNtp5tcE0gr8ambKwDK56ls'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -23,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '878'
-ht-degree: 80%
+source-wordcount: '911'
+ht-degree: 77%
 ---
 # Prévisualiser et tester votre e-mail {#preview-test}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment prévisualiser le contenu de votre e-mail, définir les destinataires du BAT, envoyer des BAT et définir les propriétés du BAT afin de détecter d&#39;éventuelles erreurs dans le contenu du message ou les paramètres de personnalisation.
+
+>[!ENDSHADEBOX]
 
 Une fois le contenu du message défini, prévisualisez-le et testez-le à l’aide de profils de test. Si vous avez inséré du [contenu personnalisé](personalize.md), vous pouvez vérifier son contenu dans le message à l’aide des données de profil de test. De plus, pour détecter d’éventuelles erreurs dans le contenu du message ou les paramètres de personnalisation, envoyez des BAT aux profils de test. Un BAT doit être envoyé à chaque modification afin de valider le contenu le plus récent.
 
@@ -59,7 +66,7 @@ Le BAT est un message spécifique qui permet de tester un message avant son envo
 
 La cible du BAT peut être définie dans le modèle de diffusion ou être spécifique à une diffusion. Dans les deux cas, accédez à l’écran de définition de la cible à partir du lien **[!UICONTROL À]** et cliquez sur l’onglet **[!UICONTROL Cible des BAT]**.
 
-![Boîte de dialogue Sélectionner la cible, Cible de l’onglet BAT, avec la liste déroulante Mode de ciblage et le bouton Ajouter](assets/target-of-proofs.png)
+Boîte de dialogue Select Target, onglet Cible des BAT, avec la liste déroulante Mode de ciblage et le bouton Ajouter![&#128279;](assets/target-of-proofs.png)
 
 Sélectionnez le type de cible du BAT dans la liste déroulante **[!UICONTROL Mode de ciblage]**.
 
@@ -72,7 +79,7 @@ Sélectionnez le type de cible du BAT dans la liste déroulante **[!UICONTROL Mo
 
   Choisissez l’option **[!UICONTROL Sélectionner un profil (doit être inclus dans la cible)]** et sélectionnez un ou une destinataire.
 
-  ![Boîte de dialogue de destinataire de BAT autonome avec l&#39;option Sélectionner un profil et un destinataire choisi dans la liste](assets/target-of-proofs-substitution.png){width="800"}
+  ![Boîte de dialogue de destinataire de BAT autonome avec l&#39;option de profil Select a et un destinataire choisi dans la liste](assets/target-of-proofs-substitution.png){width="800"}
 
 
 * Utilisez l’option **[!UICONTROL Adresses de contrôle]** pour utiliser des adresses de contrôle en tant que cible du BAT. Ces adresses peuvent être importées à partir d’un fichier ou saisies manuellement.

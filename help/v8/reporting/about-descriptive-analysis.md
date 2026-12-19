@@ -28,12 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '200'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 85%
 ---
 # Présentation de l’analyse descriptive {#about-descriptive-analysis}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des rapports d&#39;analyse descriptive quantitatifs ou qualitatifs avec l&#39;assistant, puis les partager ou les exporter, afin de produire des statistiques sur les données de la base de données.
+
+>[!ENDSHADEBOX]
 
 Afin de produire des statistiques sur les données de la base de données, créez des rapports d’analyse descriptive à l’aide de l’assistant dédié et adaptez leur contenu et leur présentation en fonction de vos besoins.
 

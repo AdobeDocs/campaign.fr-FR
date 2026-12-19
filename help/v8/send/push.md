@@ -33,12 +33,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1237'
-ht-degree: 76%
+source-wordcount: '1271'
+ht-degree: 74%
 ---
 # Créer et envoyer des notifications push{#push-notifications-create}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des notifications push iOS et Android à partir de modèles de diffusion et saisir les valeurs de variable d&#39;application afin de définir le comportement des notifications, puis tester, envoyer et surveiller vos diffusions.
+
+>[!ENDSHADEBOX]
 
 Les diffusions d’applications mobiles vous permettent d’envoyer des notifications aux appareils iOS et Android.
 
@@ -76,7 +82,7 @@ Pour envoyer des notifications sur les appareils iOS, procédez comme suit :
 
 1. Pour définir la cible de la notification, cliquez sur le lien **[!UICONTROL Pour]**, puis sur **[!UICONTROL Ajouter]**.
 
-   ![Boîte de dialogue Sélectionner la cible avec le mapping Applications abonnées et le bouton Ajouter dans la population cible de la diffusion](assets/push_ios_2.png)
+   Boîte de dialogue de ciblage de ![Select avec mappage des applications abonnées et le bouton Ajouter dans la population cible de la diffusion](assets/push_ios_2.png)
 
 1. Sélectionnez **[!UICONTROL Abonnés d&#39;une application mobile iOS (iPhone, iPad)]**, choisissez le service correspondant à votre application mobile, puis sélectionnez la version iOS de l&#39;application.
 
@@ -169,7 +175,7 @@ Pour envoyer des notifications sur les appareils Android, procédez comme suit 
 
 1. Pour définir la cible de la notification, cliquez sur le lien **[!UICONTROL Pour]**, puis sur **[!UICONTROL Ajouter]**.
 
-   ![Sélectionnez la boîte de dialogue cible avec le mappage Applications abonnées et le bouton Ajouter pour la diffusion Android](assets/push-android-select-target.png)
+   Boîte de dialogue Select Target avec le mappage Applications abonnées et le bouton Ajouter pour la diffusion Android![&#128279;](assets/push-android-select-target.png)
 
 1. Sélectionnez **[!UICONTROL Abonnés d&#39;une application mobile Android]**, choisissez le service correspondant à votre application mobile (Neotrips, dans notre exemple), puis sélectionnez la version Android de l&#39;application.
 

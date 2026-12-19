@@ -32,14 +32,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '514'
-ht-degree: 76%
+source-wordcount: '551'
+ht-degree: 71%
 ---
 # Tracker les visites sur une application web{#tracking-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment effectuer le suivi des visites à l’aide de balises de suivi, identifier la source du trafic et insérer des balises dans les pages conçues avec le Digital Content Editor afin de pouvoir définir plusieurs chemins de navigation et évaluer leur succès.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign permet de suivre et de mesurer les visites sur les pages des applications Web en insérant des balises de tracking. Cette fonctionnalité peut être utilisée pour tous les types d&#39;applications web (formulaires, pages web, etc.).
 

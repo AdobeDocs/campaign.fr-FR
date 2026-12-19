@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 88%
+source-wordcount: '858'
+ht-degree: 84%
 ---
 # Optimisation de l’heure d’envoi et score prédictif de l’engagement{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez ce que les modèles d’optimisation de l’heure d’envoi prédictive et de score prédictif de l’engagement offrent aux clients Managed Cloud Services afin que vous puissiez prédire des heures d’envoi optimales et la probabilité qu’un destinataire interagisse avec un message ou s’y oppose.
+
+>[!ENDSHADEBOX]
 
 Perfectionnés par l’IA et le machine learning, l’optimisation de l’heure d’envoi et le score prédictif de l’engagement d’Adobe Campaign peuvent analyser et estimer les taux d’ouverture, les temps d’envoi optimaux et l’attrition probable en fonction des mesures d’engagement historiques.
 

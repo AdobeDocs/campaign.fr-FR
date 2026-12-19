@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 85%
+source-wordcount: '969'
+ht-degree: 82%
 ---
 # Campagnes récurrentes et périodiques {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un modèle pour les campagnes récurrentes, créer la campagne récurrente et créer une campagne périodique afin de pouvoir créer automatiquement des workflows et des instances de campagne en fonction d&#39;un planning.
+
+>[!ENDSHADEBOX]
 
 Une **campagne récurrente** est une campagne basée sur un modèle spécifique dont les workflows sont configurés pour être exécutés selon un planning associé. Le ciblage est dupliqué à chaque exécution et les différents processus et populations cibles sont suivis.  Une fois paramétrées, les campagnes récurrentes créent automatiquement un workflow (en dupliquant le modèle de workflow) et l&#39;exécutent. Par exemple, si vous devez envoyer un rappel mensuel à des segments d’audience, configurez une campagne récurrente afin qu’au début de chaque année, elle crée 12 workflows, soit un pour chaque mois. [En savoir plus](#create-a-recurring-campaign)
 

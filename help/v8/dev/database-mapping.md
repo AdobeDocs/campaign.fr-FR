@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 80%
+source-wordcount: '411'
+ht-degree: 72%
 ---
 # Mapping de la base de données{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment les noms SQL et les contraintes de champ d&#39;un schéma sont générés et comment stocker les champs dans XML afin de pouvoir ajouter des champs sans avoir à modifier la structure physique de la base de données.
+
+>[!ENDSHADEBOX]
 
 Le mapping SQL de notre schéma d&#39;exemple donne le document XML suivant :
 

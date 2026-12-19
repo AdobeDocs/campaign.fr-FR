@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 76%
+source-wordcount: '863'
+ht-degree: 73%
 ---
 # Gérer les dossiers et les vues {#folders-and-views}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment appliquer les bonnes pratiques aux dossiers, créer un dossier et transformer un dossier en vue afin d&#39;afficher les données physiquement stockées dans d&#39;autres dossiers du même type.
+
+>[!ENDSHADEBOX]
 
 Les dossiers Campaign sont des nœuds dans l&#39;arborescence de l&#39;explorateur. Selon leur type, ils contiennent certains types de données.
 

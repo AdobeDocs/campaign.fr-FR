@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2366'
-ht-degree: 70%
+source-wordcount: '2406'
+ht-degree: 69%
 ---
 # Créer une campagne locale{#creating-a-local-campaign}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer un modèle d&#39;opération locale, créer le kit d&#39;opération et commander une opération afin de répondre à un besoin local de communication à l&#39;aide d&#39;un modèle d&#39;opération configuré par l&#39;entité centrale.
+
+>[!ENDSHADEBOX]
 
 Une campagne locale est une instance créée à partir d’un modèle référencé dans la liste des **[!UICONTROL kits de campagne]** avec un **planning d’exécution spécifique**. L’objectif est de répondre à un besoin local de communication en utilisant un modèle de campagne mis en place et configuré par l’entité centrale. Les principales étapes d’implémentation d’une campagne locale sont les suivantes :
 

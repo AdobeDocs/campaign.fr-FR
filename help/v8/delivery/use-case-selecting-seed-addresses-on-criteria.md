@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '941'
-ht-degree: 100%
+source-wordcount: '976'
+ht-degree: 96%
 ---
 # Cas d’utilisation : sélectionner des adresses de contrôle selon des critères{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment étendre le schéma de données des adresses de contrôle, mettre à jour le formulaire de saisie et définir une condition dynamique pour choisir les adresses de contrôle selon des critères et gagner du temps lors de la configuration et de la mise à jour des adresses.
+
+>[!ENDSHADEBOX]
 
 Le lien **[!UICONTROL Editer la condition dynamique...]** permet, dans le cadre d&#39;une diffusion ou d&#39;une opération, de choisir des adresses de contrôle en fonction de critères de sélection spécifiques.
 

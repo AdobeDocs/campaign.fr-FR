@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 69%
+source-wordcount: '175'
+ht-degree: 54%
 ---
 # Les workflows des opérations {#campaign-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des workflows à partir de l&#39;onglet Ciblage et workflows d&#39;une campagne et les trouver dans le nœud Workflows de campagne afin de créer et configurer des diffusions pour tous les canaux disponibles.
+
+>[!ENDSHADEBOX]
 
 Pour chaque campagne, vous pouvez créer des workflows à exécuter depuis l’onglet **[!UICONTROL Ciblage et workflows]**. Ces workflows sont spécifiques à la campagne.
 

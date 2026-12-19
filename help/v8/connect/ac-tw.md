@@ -5,6 +5,7 @@ role: User, Admin
 feature: Social Marketing
 level: Beginner, Intermediate
 exl-id: 5523217a-b95f-4639-b941-52eb7d5a0203
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/7Vd-T9MF-QnXjdkZJe0m0Z0r5n2HL3uWC3Md2C0lZAU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1228'
-ht-degree: 80%
+source-wordcount: '1266'
+ht-degree: 77%
 ---
 # Utiliser Campaign et X (Twitter) {#tw-ac-ovv}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer un compte de développeur et une application X, créer un service Twitter dans Campaign et synchroniser votre compte X afin de pouvoir publier des messages et envoyer des messages directs à vos abonnés.
+
+>[!ENDSHADEBOX]
 
 Le module **Gestion des réseaux sociaux (Social Marketing)** vous permet d’interagir avec vos clientes et clients via X (anciennement Twitter). Utilisez cette fonctionnalité pour effectuer les actions suivantes :
 

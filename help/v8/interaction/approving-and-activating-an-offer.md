@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '887'
-ht-degree: 73%
+source-wordcount: '917'
+ht-degree: 71%
 ---
 # Valider et activer une offre{#approving-and-activating-an-offer}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** découvrez comment approuver le contenu et l&#39;éligibilité d&#39;une offre, effectuer le suivi des validations et publier une offre afin de pouvoir la dupliquer dans l&#39;environnement en ligne et la diffuser.
+
+>[!ENDSHADEBOX]
 
 Une fois le contenu de l’offre terminé, vous devez procéder à son approbation afin qu’elle soit dupliquée dans l’environnement en ligne pour être diffusée par la suite. La validation porte sur le contenu de l’offre et sur son éligibilité.
 

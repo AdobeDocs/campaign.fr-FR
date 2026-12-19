@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '368'
-ht-degree: 67%
+source-wordcount: '401'
+ht-degree: 61%
 ---
 # Extension dʼun schéma{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un schéma d’extension, mettre à jour la structure de la base de données et adapter le formulaire de saisie afin de pouvoir personnaliser le modèle de données Campaign pour répondre aux besoins de votre implémentation.
+
+>[!ENDSHADEBOX]
 
 En tant qu&#39;utilisateur technique, vous pouvez personnaliser le modèle de données Campaign pour répondre aux besoins de votre implémentation. Vous pouvez notamment ajouter des éléments à un schéma existant, modifier un élément dans un schéma ou supprimer des éléments.
 

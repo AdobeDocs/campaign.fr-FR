@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1398'
-ht-degree: 88%
+source-wordcount: '1436'
+ht-degree: 86%
 ---
 # Scripts et modèles JavaScript{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment utiliser les objets globaux, les variables d&#39;instance, de tâche et d&#39;événement, ainsi que le script d&#39;initialisation dans Workflow JavaScript afin de pouvoir calculer des valeurs et échanger des données entre différentes tâches du processus.
+
+>[!ENDSHADEBOX]
 
 Les scripts vont permettre de calculer des valeurs, d&#39;échanger des données entre les différentes tâches du processus et d&#39;exécuter des opérations spécifiques à l&#39;aide d&#39;appels SOAP.
 

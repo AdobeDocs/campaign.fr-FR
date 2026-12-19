@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 71%
+source-wordcount: '210'
+ht-degree: 59%
 ---
 # Cellules{#cells}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser l&#39;activité Cellules pour afficher les sous-ensembles sous forme de colonnes de données et personnaliser son formulaire de saisie avec un onglet supplémentaire, afin de faciliter la manipulation des sous-ensembles et d&#39;utiliser les fonctionnalités de personnalisation.
+
+>[!ENDSHADEBOX]
 
 L&#39;activité **[!UICONTROL Cellules]** fournit une vue des différents sous-ensembles sous forme de colonnes de données. Elle facilite la manipulation des sous-ensembles et est également conçue pour utiliser les fonctionnalités de personnalisation.
 

@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '834'
-ht-degree: 71%
+source-wordcount: '873'
+ht-degree: 68%
 ---
 # SMS dans une infrastructure de midsourcing {#sms-mid}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer l&#39;opérateur SMS, le compte externe SMS et le compte externe SMPP, puis configurez un modèle de diffusion qui référence le compte externe pour rationaliser le processus d&#39;envoi dans une infrastructure de mid-sourcing.
+
+>[!ENDSHADEBOX]
 
 L’envoi de diffusions SMS avec une infrastructure de midsourcing requiert les éléments suivants :
 

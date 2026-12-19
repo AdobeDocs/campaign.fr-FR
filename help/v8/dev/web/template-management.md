@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '148'
-ht-degree: 68%
+source-wordcount: '181'
+ht-degree: 55%
 ---
 # Gestion des modèles{#template-management}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment choisir un modèle standard pour une application Web de type Landing Page et comment enregistrer une diffusion en tant que modèle afin de la réutiliser pour les prochaines diffusions.
+
+>[!ENDSHADEBOX]
 
 Le Digital Content Editor propose **des modèles standards** pour les applications Web et les diffusions.
 

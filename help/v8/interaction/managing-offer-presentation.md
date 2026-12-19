@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1289'
-ht-degree: 84%
+source-wordcount: '1326'
+ht-degree: 82%
 ---
 # Gérer la présentation des offres{#managing-offer-presentation}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer et référencer une règle de présentation d&#39;offres, et définir ses critères d&#39;application, sa période et ses propositions à compter, afin de pouvoir exclure des offres en fonction de l&#39;historique des propositions déjà faites.
+
+>[!ENDSHADEBOX]
 
 ## Aperçu des règles de présentation {#presentation-rules-overview}
 

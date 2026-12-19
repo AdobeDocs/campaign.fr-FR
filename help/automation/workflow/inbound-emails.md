@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '412'
-ht-degree: 90%
+source-wordcount: '449'
+ht-degree: 82%
 ---
 # Réception d&#39;emails{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment saisir les paramètres du serveur POP3, écrire le script du traitement de chaque message et définir un planning et une expiration afin de télécharger et de traiter les e-mails à partir d&#39;un serveur de messagerie POP3.
+
+>[!ENDSHADEBOX]
 
 L&#39;activité **Réception d&#39;emails** permet de récupérer et de traiter des emails depuis une messagerie accessible via le protocole POP3.
 

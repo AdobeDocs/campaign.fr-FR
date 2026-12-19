@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2765'
-ht-degree: 84%
+source-wordcount: '2800'
+ht-degree: 83%
 ---
 # Créer un workflow de ciblage{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir les dimensions de ciblage et de filtrage, créer des requêtes avec des données supplémentaires, segmenter les données avec l’union, l’intersection, l’exclusion et le partage, et gérer les données afin de pouvoir créer plusieurs cibles de diffusion.
+
+>[!ENDSHADEBOX]
 
 Le workflow peut être utilisé pour interroger la base de données et segmenter vos données. Le module de workflow de campagne est un outil puissant permettant d&#39;exécuter des activités de gestion des données, d&#39;extraire, d&#39;enrichir et de transformer des données, de gérer des audiences et d&#39;affiner les populations.
 
@@ -106,7 +112,7 @@ Pour ajouter des données aux colonnes de sortie définies précédemment, séle
 
 Cliquez sur le bouton **Sélection avancée**.
 
-![Sélectionnez une fenêtre d&#39;expression répertoriant les champs des destinataires, avec le bouton Sélection avancée en bas.](assets/query_add_an_output_column_formula.png)
+![Select une fenêtre d&#39;expression répertoriant les champs des destinataires, avec le bouton Sélection avancée en bas.](assets/query_add_an_output_column_formula.png)
 
 Indiquez le mode de calcul du champ à ajouter, par exemple un agrégat.
 
@@ -138,7 +144,7 @@ Pendant les phases de réconciliation des données (dans les activités **[!UICO
 
 Sélectionnez une expression et confirmez.
 
-![Sélectionnez une fenêtre d’expression pour une intersection, répertoriant les champs sous la dimension de ciblage avec le numéro de compte sélectionné.](assets/select-column-and-join-2.png)
+![Select une fenêtre d’expression pour une intersection, répertoriant les champs sous la dimension de ciblage avec le numéro de compte sélectionné.](assets/select-column-and-join-2.png)
 
 
 ### Création de sous-ensembles {#create-subsets}

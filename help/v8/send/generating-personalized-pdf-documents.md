@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 92%
+source-wordcount: '590'
+ht-degree: 87%
 ---
 # Génération de documents PDF personnalisés{#generating-personalized-pdf-documents}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** découvrez comment générer des documents PDF variables pour les pièces jointes d&#39;e-mail, créer des tableaux dynamiques et insérer des images externes afin de personnaliser les documents avec les mêmes fonctionnalités JavaScript que pour la personnalisation d&#39;e-mail.
+
+>[!ENDSHADEBOX]
 
 ## À propos des documents PDF variables {#about-variable-pdf-documents}
 

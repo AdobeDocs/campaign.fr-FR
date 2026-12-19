@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1530'
-ht-degree: 90%
+source-wordcount: '1564'
+ht-degree: 88%
 ---
 # Structure d&#39;un schéma{#schema-structure}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment décrire des éléments et des attributs, définir des types de données, des libellés et des valeurs par défaut, et utiliser des énumérations afin de fournir des listes déroulantes pour une saisie plus facile et des données cohérentes.
+
+>[!ENDSHADEBOX]
 
 La structure de base d&#39;un `<srcschema>` est la suivante :
 

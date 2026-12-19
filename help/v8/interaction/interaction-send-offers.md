@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: d39b1768-4c39-4d64-b9b6-d9c9424a2b0d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/K-eSL7fzZ0mPQgyumhnWSDBPbvkEml80n0aGrJWazd8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1643'
-ht-degree: 73%
+source-wordcount: '1684'
+ht-degree: 71%
 ---
 # Envoi d&#39;une offre{#send}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment insérer des offres dans une diffusion, sélectionner une ou plusieurs catégories afin d&#39;affiner le choix des offres du moteur et présenter des offres dans des workflows avec les activités Enrichissement , Moteur d&#39;offres et Offres par cellule .
+
+>[!ENDSHADEBOX]
 
 Pour qu&#39;une offre puisse être sélectionnée par le moteur d&#39;offres, elle doit avoir été validée et être disponible dans un environnement **En ligne**. [En savoir plus](interaction-offer.md#approve-offers)
 
@@ -170,7 +177,7 @@ Cependant, il est possible de stocker ces informations de la manière suivante 
 
 1. Ajoutez les colonnes **[!UICONTROL @rank]** pour le rang et **[!UICONTROL @weight]** pour le poids des offres.
 
-   ![Boîte de dialogue Sélectionner des colonnes supplémentaires avec les colonnes de sortie Poids et Classement ajoutées sous la proposition](assets/ita_enrichment_rankweight_2.png)
+   ![Boîte de dialogue des colonnes supplémentaires de Select avec les colonnes de sortie Poids et Classement ajoutées sous la proposition](assets/ita_enrichment_rankweight_2.png)
 
 1. Validez votre ajout et enregistrez votre workflow.
 

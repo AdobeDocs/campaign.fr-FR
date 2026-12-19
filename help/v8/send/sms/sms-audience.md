@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '598'
-ht-degree: 69%
+source-wordcount: '637'
+ht-degree: 65%
 ---
 # Sélectionner l’audience de votre diffusion SMS {#sms-audience}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner une cible dans la base de données Adobe Campaign et ajouter des filtres de restriction, ou utilisez un fichier externe afin de pouvoir envoyer une diffusion sur une audience qui ne se trouve pas dans sa base de données.
+
+>[!ENDSHADEBOX]
 
 Avant de sélectionner votre audience, [apprenez-en plus sur l’audience ici](../../audiences/gs-audiences.md).
 
@@ -45,7 +51,7 @@ Pour sélectionner l’audience d’une diffusion, procédez comme suit :
 
 1. L&#39;audience étant stockée dans la base de données Adobe Campaign, dans l&#39;onglet **[!UICONTROL Cible principale]**, choisissez l&#39;option **[!UICONTROL Définie dans la base de données]**.
 
-   ![Sélectionnez la boîte de dialogue cible avec l&#39;option Définie dans la base de données sélectionnée, ouverte à partir du lien À](assets/audience_to.png){zoomable="yes"}
+   Boîte de dialogue de la cible ![Select avec l&#39;option Défini dans la base de données sélectionnée, ouverte à partir du lien À](assets/audience_to.png){zoomable="yes"}
 
 1. Sélectionnez le **[!UICONTROL Mapping de ciblage]** dans la liste déroulante. Le mapping de ciblage par défaut d&#39;Adobe Campaign est Destinataire , selon le schéma **[!UICONTROL nms:recipient]**.
 
@@ -55,7 +61,7 @@ Pour sélectionner l’audience d’une diffusion, procédez comme suit :
 
    Vous pouvez alors sélectionner le type de filtrage à appliquer :
 
-   ![Boîte de dialogue Sélectionner un élément cible répertoriant les types de cible et les filtres utilisateur à sélectionner](assets/audience_filters.png){zoomable="yes"}
+   Boîte de dialogue de l’élément cible ![Select répertoriant les types de cible et les filtres utilisateur parmi lesquels choisir](assets/audience_filters.png){zoomable="yes"}
 
    Pour utiliser un type de cible, sélectionnez-le et cliquez sur **[!UICONTROL Suivant]**.
 
@@ -88,7 +94,7 @@ Pour cela, procédez comme suit :
 
 1. Sélectionnez l’option **[!UICONTROL Définie dans un fichier externe]**.
 
-   ![Sélectionnez la boîte de dialogue cible avec l&#39;option Défini dans un fichier externe sélectionnée et le lien de définition du format de fichier](assets/audience_externalfile.png){zoomable="yes"}
+   ![Boîte de dialogue de la cible Select avec l&#39;option Défini dans un fichier externe sélectionnée et lien de définition du format de fichier](assets/audience_externalfile.png){zoomable="yes"}
 
 1. Par défaut, les personnes destinataires sont importées dans la base de données. Vous devez sélectionner le **[!UICONTROL mapping de ciblage]** dans ce cas. Pour plus d’informations sur les mappings de ciblage, voir la section [Utiliser un mapping de ciblage](../../audiences/target-mappings.md).
 

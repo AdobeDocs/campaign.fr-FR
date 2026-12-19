@@ -39,12 +39,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 100%
+source-wordcount: '611'
+ht-degree: 93%
 ---
 # Utiliser les schémas de données dans Campaign{#data-schemas}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment structurer un schéma de gestion de contenu avec des types de données, des propriétés, des éléments de collection et un référencement d’élément afin de factoriser la définition d’un élément et de la réutiliser sur d’autres éléments avec la même structure.
+
+>[!ENDSHADEBOX]
 
 Vous trouverez ci-après quelques principes généraux sur l&#39;utilisation des schémas de données dans Adobe Campaign.
 

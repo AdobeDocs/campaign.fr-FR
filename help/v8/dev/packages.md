@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2105'
-ht-degree: 80%
+source-wordcount: '2139'
+ht-degree: 79%
 ---
 # Utiliser les packages de données{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment choisir un type de package, exporter des packages, gérer les définitions de package et importer des packages afin de pouvoir exporter une configuration de données et l&#39;intégrer dans un autre environnement Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Commencer avec les packages {#gs-data-packages}
 
@@ -134,7 +140,7 @@ Pour exporter un ensemble d’objets dans un package de données, procédez comm
 
    >[!CAUTION]
    >
-   >Si vous exportez un dossier de type **[!UICONTROL Catégorie d’offres]**, **[!UICONTROL Environnement d’offres]**, **[!UICONTROL Programme]** ou **[!UICONTROL Plan]**, ne sélectionnez jamais le **xtk:folder**, car vous risquez de perdre des données. Sélectionnez l’entité correspondant au dossier : **nms:offerCategory** pour les catégories d’offres, **nms:offerEnv** pour les environnements d’offres, **nms:program** pour les programmes et **nms:plan** pour les plans.
+   >Si vous exportez un dossier de type **[!UICONTROL Catégorie d’offres]**, **[!UICONTROL Environnement d’offres]**, **[!UICONTROL Programme]** ou **[!UICONTROL Plan]**, ne sélectionnez jamais le **xtk:folder**, car vous risquez de perdre des données. Select de l’entité correspondant au dossier : **nms:offerCategory** pour les catégories d’offres, **nms:offerEnv** pour les environnements d’offres, **nms:program** pour les programmes et **nms:plan** pour les plans.
 
    Le mécanisme de dépendance contrôle la séquence d&#39;exportation des entités. Pour plus d&#39;informations, consultez la section [Gestion des dépendances](#manage-dependencies).
 

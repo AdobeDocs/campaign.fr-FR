@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '317'
-ht-degree: 52%
+source-wordcount: '354'
+ht-degree: 46%
 ---
 # Surveiller et suivre un SMS
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire les onglets Résumé, Diffusion, Exclusions, Tracking et Audit du tableau de bord des diffusions SMS et comprenez les échecs des SMS afin de savoir ce qui se passe après l&#39;envoi de votre diffusion.
+
+>[!ENDSHADEBOX]
 
 Il est important de surveiller votre diffusion par SMS, afin de vous assurer que vos campagnes marketing sont efficaces.
 

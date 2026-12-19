@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1354'
-ht-degree: 77%
+source-wordcount: '1387'
+ht-degree: 75%
 ---
 # Rendu du formulaire{#form-rendering}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment sélectionner un modèle de rendu, personnaliser la disposition, les en-têtes et les pieds de page, définir des paramètres de contrôle et importer des éléments d&#39;un formulaire existant pour créer une bibliothèque de blocs réutilisables.
+
+>[!ENDSHADEBOX]
 
 ## Choisir le modèle de rendu du formulaire {#selecting-the-form-rendering-template}
 
@@ -162,7 +166,7 @@ Les conditions peuvent porter sur la valeur de champs de la base ou de variables
 
 Dans la fenêtre de sélection d&#39;un champ, vous pouvez sélectionner parmi les données disponibles :
 
-![Sélectionnez une boîte de dialogue de champ affichant l&#39;arborescence contextuelle avec l&#39;identifiant, la langue, l&#39;origine, les destinataires et les variables.](assets/s_ncs_admin_survey_condition_select.png)
+![Select une boîte de dialogue de champ affichant l&#39;arborescence contextuelle avec l&#39;identifiant, la langue, l&#39;origine, les destinataires et les variables.](assets/s_ncs_admin_survey_condition_select.png)
 
 * L’arborescence principale contient les paramètres du contexte du formulaire. Les paramètres par défaut sont Identifiant (qui correspond à l’identifiant chiffré de la personne destinataire), Langue et Origine.
 

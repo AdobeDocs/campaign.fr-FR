@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
-ht-degree: 100%
+source-wordcount: '424'
+ht-degree: 90%
 ---
 # Caractéristiques du schéma{#schema-characteristics}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment définir l&#39;attribut view et forcer les noms SQL des tables et des colonnes, puis déclarer des champs indexés afin d&#39;obtenir de meilleures performances lors du tri des enregistrements d&#39;une liste à partir de la console cliente.
+
+>[!ENDSHADEBOX]
 
 Les particularités propres à un schéma qui référence une table existante sont les suivantes :
 

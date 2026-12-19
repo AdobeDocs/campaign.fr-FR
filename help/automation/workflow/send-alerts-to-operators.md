@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '495'
-ht-degree: 75%
+source-wordcount: '536'
+ht-degree: 69%
 ---
 # Envoi d’alertes personnalisées aux opérateurs{#sending-personalized-alerts-to-operators}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment enregistrer la population de requête dans une variable d&#39;instance, tester le nombre de populations et configurer l&#39;activité Alerte afin d&#39;inclure des champs de la population ciblée dans une alerte envoyée à un opérateur.
+
+>[!ENDSHADEBOX]
 
 Dans cet exemple, nous souhaitons envoyer à un opérateur une alerte qui contiendra le nom des profils qui ont ouvert une newsletter, sans toutefois cliquer sur le lien qu&#39;il contient.
 

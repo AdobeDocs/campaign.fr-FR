@@ -5,6 +5,7 @@ feature: Analytics Integration, Reporting
 role: Admin, User
 level: Beginner
 exl-id: 11370fb6-e192-4626-944e-b80a7496e50d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/AdMAot4jNWYNIbQVxEYvvodsffQ-kc405Dk8D5FwHFk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2074'
-ht-degree: 67%
+source-wordcount: '2114'
+ht-degree: 66%
 ---
 # Utilisation de Campaign et Adobe Analytics {#ac-aa}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une suite de rapports, des variables de conversion, des événements de succès et un ensemble de classifications dans Adobe Analytics, puis configurer votre compte externe Campaign afin de pouvoir envoyer des indicateurs et des attributs de campagne par e-mail à Adobe Analytics.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez également configurer Adobe Analytics pour intégrer Campaign et Analytics.
 

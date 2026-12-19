@@ -27,12 +27,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '910'
-ht-degree: 80%
+source-wordcount: '943'
+ht-degree: 78%
 ---
 # Diffusions de campagnes marketing {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter des diffusions à une campagne, démarrer des diffusions par e-mail ou mobile et démarrer des diffusions par publipostage direct afin de pouvoir les envoyer une fois les validations accordées.
+
+>[!ENDSHADEBOX]
 
 Orchestrer vos diffusions cross-canal dans vos campagnes : rationalisez vos communications avec Adobe Campaign par le biais d&#39;e-mails personnalisés, de SMS, de notifications push et de messages in-app. Vous pouvez utiliser des médias riches tels que des vidéos, des émoticônes ou des GIF et les intégrer directement.
 

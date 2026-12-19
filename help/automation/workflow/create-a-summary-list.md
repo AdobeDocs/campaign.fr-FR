@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
-ht-degree: 78%
+source-wordcount: '1374'
+ht-degree: 76%
 ---
 # Créer une liste récapitulative{#creating-a-summary-list}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment charger un fichier, enrichir les données par un lien vers une table de référence, mettre à jour la base de données après une réconciliation et créer une liste récapitulative afin de pouvoir créer une vue globale des données enrichies.
+
+>[!ENDSHADEBOX]
 
 Ce cas d’utilisation détaille la création d’un workflow permettant, à partir d’une collecte de fichiers et suite à plusieurs enrichissements, de créer une liste récapitulative. L’exemple est basé sur une liste de contacts ayant effectué des achats dans un magasin.
 

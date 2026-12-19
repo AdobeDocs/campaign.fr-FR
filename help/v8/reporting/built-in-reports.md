@@ -5,6 +5,7 @@ feature: Reporting
 role: User
 level: Beginner
 exl-id: b63e6905-3bd4-4de4-9e7e-7638e5fc1192
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RhCg7xBGV7zT23x2WGHFHDPhk3mYF9YB8GPqWLI5Hcs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -30,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1326'
-ht-degree: 78%
+source-wordcount: '1361'
+ht-degree: 76%
 ---
 # Rapports intégrés d’Adobe Campaign {#ootb-reports}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ouvrir des rapports intégrés à partir de la page d&#39;accueil de Campaign et de l&#39;onglet Rapports, et comprenez la fraîcheur des données et les taux de diffusion des e-mails, afin d&#39;accéder rapidement aux données de diffusion.
+
+>[!ENDSHADEBOX]
 
 Cette page fournit la liste des rapports intégrés d’Adobe Campaign, leur contenu et leur contexte. Toute une gamme de rapports intégrés est comprise dans Adobe Campaign. Vous pouvez y accéder à partir de la console cliente ou d’un navigateur Internet.
 

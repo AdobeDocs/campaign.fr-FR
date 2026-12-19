@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '398'
-ht-degree: 94%
+source-wordcount: '433'
+ht-degree: 86%
 ---
 # Diffusion continue{#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment ajouter de nouveaux destinataires à une diffusion existante avec une action de diffusion au fil de l&#39;eau, traiter les erreurs et la configurer afin d&#39;éviter de créer une diffusion à chaque fois.
+
+>[!ENDSHADEBOX]
 
 L’activité de type **Diffusion continue** permet d’ajouter de nouvelles personnes destinataires à une diffusion existante. Ce type de diffusion évite d’avoir à créer une diffusion à chaque fois : ce mode est souvent plus efficace, plus particulièrement pour les alertes ou notifications à faible volume envoyées selon les besoins.
 

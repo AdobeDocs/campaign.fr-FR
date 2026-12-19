@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1484'
-ht-degree: 98%
+source-wordcount: '1515'
+ht-degree: 96%
 ---
 # Mise en forme{#formatting}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des modèles JavaScript et des feuilles de style XSL, des images de référence et des dates de format afin de générer un aperçu du document de sortie à tout moment.
+
+>[!ENDSHADEBOX]
 
 ## Templates JavaScript {#javascript-templates}
 

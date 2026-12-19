@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 78%
+source-wordcount: '377'
+ht-degree: 69%
 ---
 # Envoyer un BAT pour une diffusion SMS {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment envoyer un BAT d&#39;une diffusion SMS avec une cible de BAT spécifique, une substitution d&#39;adresse ou des adresses de contrôle, et exécutez l&#39;analyse pour vous assurer que votre contenu est approuvé avant de l&#39;envoyer à votre audience.
+
+>[!ENDSHADEBOX]
 
 Adobe recommande vivement de configurer un cycle de validation de diffusion. Assurez-vous que votre contenu est approuvé avant de l’envoyer à votre audience.
 

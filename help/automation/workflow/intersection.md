@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '451'
-ht-degree: 91%
+source-wordcount: '493'
+ht-degree: 83%
 ---
 # Intersection{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment configurer l&#39;activité Intersection , générer un complémentaire pour la population restante et créer une liste à partir des résultats de plusieurs requêtes afin de pouvoir extraire la population commune à tous les résultats de l&#39;activité entrante.
+
+>[!ENDSHADEBOX]
 
 Une activité de type **Intersection** crée une cible à partir de l&#39;intersection des cibles reçues.
 

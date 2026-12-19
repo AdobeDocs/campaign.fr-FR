@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1024'
-ht-degree: 76%
+source-wordcount: '1063'
+ht-degree: 73%
 ---
 # Création de diffusions courrier
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une diffusion courrier, définir son audience et son contenu de fichier, et valider ce dernier afin de partager un fichier d&#39;extraction avec le fournisseur qui diffusera les messages aux populations cibles.
+
+>[!ENDSHADEBOX]
 
 Les diffusions courrier permettent de générer un fichier d&#39;extraction contenant les données relatives à la population cible. Vous pouvez ensuite partager ce fichier avec le fournisseur qui enverra les messages aux populations cibles.
 

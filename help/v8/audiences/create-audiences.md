@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1080'
-ht-degree: 77%
+source-wordcount: '1119'
+ht-degree: 74%
 ---
 # Créer une audience dans une liste {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une liste de contacts, convertir des contacts filtrés en liste et créer une liste avec un workflow afin de pouvoir créer un ensemble statique de contacts à cibler dans les actions de diffusion.
+
+>[!ENDSHADEBOX]
 
 Utilisez les listes Campaign pour créer et organiser vos audiences.
 
@@ -87,7 +94,7 @@ Vous pouvez sélectionner des profils et les ajouter à une liste. Pour ce faire
 
 1. Sélectionnez une liste existante ou créez-en une, puis cliquez sur **[!UICONTROL Suivant]**
 
-   ![Étape Sélectionner une liste de l&#39;Assistant Destinataires et listes avec une liste sélectionnée et le bouton Suivant](assets/select-the-list.png)
+   ![Étape de liste Select de l&#39;Assistant Destinataires et listes avec une liste sélectionnée et le bouton Suivant](assets/select-the-list.png)
 
 1. Cliquez sur le bouton **[!UICONTROL Démarrer]** pour lancer l’opération.
 

@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '915'
-ht-degree: 78%
+source-wordcount: '950'
+ht-degree: 75%
 ---
 # Utiliser les données d&#39;un workflow{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment afficher et analyser la table de travail temporaire du workflow, utiliser les champs targetData dans une diffusion et mettre à jour les listes et la base de données afin de personnaliser les messages avec les données de workflow.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez utiliser des activités de workflow pour effectuer plusieurs tâches. Vous trouverez ci-dessous des exemples d&#39;utilisation pour mettre à jour la base de données en créant des listes, gérer les abonnements, envoyer des messages par le biais d&#39;un workflow ou enrichir vos diffusions et leurs audiences.
 

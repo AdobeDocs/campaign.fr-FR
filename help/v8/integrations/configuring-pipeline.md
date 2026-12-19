@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '890'
-ht-degree: 94%
+source-wordcount: '927'
+ht-degree: 92%
 ---
 # Configurer le pipeline {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un projet Adobe Developer, configurer l’option de pipeline et le paramètre Consommateur et valider la configuration afin que des déclencheurs soient utilisés pour le ciblage par un workflow de campagne qui envoie des e-mails.
+
+>[!ENDSHADEBOX]
 
 Les paramètres d’authentification tels que l’identifiant client, la clé privée et le point d’entrée de l’authentification sont configurés dans les fichiers de configuration de l’instance.
 
@@ -60,7 +66,7 @@ Avant de commencer cette configuration, vérifiez que vous disposez des élémen
 * Un accès de développement à votre organisation.
 * Une configuration de déclencheurs valide dans Adobe Analytics.
 
-L&#39;authentification est requise, car le pipeline est hébergé dans le [!DNL Adobe CX Enterprise]. Celui-ci utilise une authentification prise en charge via un projet Adobe Developer.
+Une authentification est requise, car le pipeline est hébergé dans [!DNL Adobe CX Enterprise]. Celui-ci utilise une authentification prise en charge via un projet Adobe Developer.
 
 ## Étape 1 : créer/mettre à jour votre projet Adobe Developer {#creating-adobe-io-project}
 

@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2663'
-ht-degree: 100%
+source-wordcount: '2705'
+ht-degree: 98%
 ---
 # Création d’un tableau{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment créer une liste avec un tableau de groupes, ajouter des lignes et des colonnes, définir le contenu et le format des cellules et créer un tableau de répartition ou croisé dynamique afin de regrouper les données du tableau et de produire des statistiques dessus.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez ajouter un tableau dans un rapport pour afficher les données. Il peut sʼagir dʼun tableau croisé dynamique, créé sur la base des mesures dʼun cube, dʼune liste avec groupement ou dʼun tableau de répartition des valeurs.
 

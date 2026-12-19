@@ -25,14 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '152'
-ht-degree: 77%
+source-wordcount: '187'
+ht-degree: 63%
 ---
 # Modification du schéma{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment renommer les colonnes de sortie, modifier leur contenu et créer des jointures par le biais de l&#39;onglet Liens avec l&#39;activité Modifier le schéma afin de normaliser la structure des données dans un workflow.
+
+>[!ENDSHADEBOX]
 
 Les données peuvent être transformées, normalisées et, au besoin, enrichies dans le workflow à l’aide de l’activité **[!UICONTROL Modifier le schéma]**. Celle-ci est généralement utilisée pour normaliser la structure des données : vous pouvez renommer les colonnes de sortie ou modifier leur contenu, par exemple en calculant la moyenne des valeurs d’un champ ou d’un agrégat.
 

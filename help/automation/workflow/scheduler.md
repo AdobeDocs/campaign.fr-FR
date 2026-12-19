@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 73%
+source-wordcount: '516'
+ht-degree: 68%
 ---
 # Planificateur {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment appliquer les bonnes pratiques du planificateur, telles que la limitation de la fréquence pour éviter une dégradation des performances du système et une congestion de la base de données, et configurez la fréquence d&#39;activation et la période de validité de l&#39;activité Planificateur.
+
+>[!ENDSHADEBOX]
 
 Le **Planificateur** est une tâche persistante qui active sa transition aux moments spécifiés par son planning.
 
@@ -56,7 +60,7 @@ Un assistant permet de définir la fréquence et la période de validité de l&#
 
 1. Sélectionnez la fréquence d&#39;activation et cliquez sur **[!UICONTROL Suivant]**.
 
-   ![Assistant de modification de planification, Sélectionner le type de fréquence : plusieurs fois par jour, quotidien, hebdomadaire, mensuel, une fois](assets/s_user_segmentation_scheduler2.png)
+   ![Assistant de modification de planning, type de fréquence Select : plusieurs fois par jour, quotidien, hebdomadaire, mensuel, une fois](assets/s_user_segmentation_scheduler2.png)
 
 1. Indiquez les heures et jours d’activation. Les paramètres de cette étape dépendent de la fréquence sélectionnée à l’étape précédente. Si vous choisissez de lancer l’activité plusieurs fois par jour, les options de configuration seront les suivantes :
 

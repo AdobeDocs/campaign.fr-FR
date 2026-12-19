@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '588'
-ht-degree: 76%
+source-wordcount: '624'
+ht-degree: 72%
 ---
 # Requête de la table des destinataires {#querying-recipient-table}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment choisir les colonnes de sortie, trier les résultats, combiner les conditions de filtrage et prévisualiser le résultat de la requête dans le requêteur générique afin de récupérer les destinataires qui remplissent plusieurs conditions.
+
+>[!ENDSHADEBOX]
 
 Dans cet exemple, vous allez récupérer les noms et emails des destinataires dont le domaine d&#39;email est &quot;free.fr&quot; et non domiciliés à Paris.
 

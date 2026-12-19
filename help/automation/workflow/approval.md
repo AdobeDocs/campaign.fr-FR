@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '631'
-ht-degree: 90%
+source-wordcount: '668'
+ht-degree: 85%
 ---
 # Validation{#approval}
 
+>[!BEGINSHADEBOX]
 
+**Sur cette page :** Découvrez comment affecter une tâche d&#39;approbation aux opérateurs, personnaliser le message qu&#39;ils reçoivent et définir les réponses possibles afin de permettre au workflow d&#39;effectuer d&#39;autres tâches en attendant une réponse.
+
+>[!ENDSHADEBOX]
 
 Une tâche **Validation** requiert la participation d’un opérateur ou d’une opératrice. La personne se voit attribuer une tâche à laquelle elle peut répondre par e-mail, à l’aide de la page web liée dans l’e-mail ou via la console.
 
