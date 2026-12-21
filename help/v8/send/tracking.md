@@ -5,6 +5,7 @@ feature: Monitoring, Email
 role: User
 level: Beginner
 exl-id: f3de901f-519f-42ae-846c-f20c7cb560df
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ICNcjYpWx5Pa-ZqvTcAAAIlQSi5PWwIUxSz7l9dmEKE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -28,7 +29,7 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 73%
@@ -39,7 +40,7 @@ Grâce à ses fonctionnalités de tracking, Adobe Campaign permet de tracker les
 
 Ces informations sont récupérées dans l&#39;onglet **[!UICONTROL Tracking]** du profil de chaque destinataire de la diffusion. Cet onglet présente tous les liens URL trackés sur lesquels le destinataire sélectionné dans la liste a cliqué. Il s’agit de l’accumulation de toutes les URL trackées dans les diffusions qui sont toujours présentes dans l’écran de diffusion. La liste peut être configurée et contient généralement les informations suivantes : l’URL sur laquelle l’utilisateur ou l’utilisatrice a cliqué, la date et l’heure du clic et le document dans lequel l’URL a été trouvée.
 
-Le **tableau de bord des diffusions** est également un outil essentiel pour surveiller les diffusions et les problèmes potentiels rencontrés lors de l’envoi des messages.
+Le tableau de bord des **diffusions** est également un outil essentiel pour surveiller les diffusions et les problèmes potentiels rencontrés lors de l’envoi des messages.
 
 Le diagramme suivant présente les étapes de la conversation entre l’utilisateur ou l’utilisatrice et les différents serveurs.
 

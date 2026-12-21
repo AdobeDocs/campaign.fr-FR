@@ -7,6 +7,7 @@ role: Admin
 level: Experienced
 hide: true
 exl-id: 45ac6f8f-eb2a-4599-a930-1c1fcaa3095b
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -24,7 +25,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '1832'
 ht-degree: 96%

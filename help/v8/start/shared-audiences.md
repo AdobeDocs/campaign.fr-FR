@@ -6,6 +6,7 @@ role: User
 level: Beginner
 hide: true
 exl-id: c4d30771-db5e-40be-8af6-50f0fab9f9af
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Q7eY7lPXlHWEcaj-Hx4Bbqj-hwzMvrlxGGYeN5AxzRE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,10 +25,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '349'
-ht-degree: 62%
+ht-degree: 71%
 ---
 # Partager les audiences avec [!DNL Adobe CX Enterprise] solutions{#shared-audiences}
 
@@ -41,8 +42,8 @@ Avec Adobe Campaign, vous pouvez partager des audiences et des segments avec les
 * **Option 1 : Sources et destinations Adobe Experience Platform.** Envoyer des données de segment Adobe Experience Platform à Adobe Campaign. Pour implémenter cette intégration, vous devez connecter votre Real-Time Customer Data Platform (RTCDP) à Campaign. [En savoir plus dans cette section](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=fr){target="_blank"}
 * **Option 2 : Adobe People core service ou Adobe Audience Manager.** Intégrer **Adobe Campaign** à **People core service** ou Adobe Audience Manager. Vous pourrez alors :
 
-  * Importez les audiences/segments partagés de différentes solutions [!DNL CX Enterprise] dans Adobe Campaign. L’import d’audiences peut être réalisé depuis les listes dans Adobe Campaign.
-  * Exporter les listes sous la forme de [!DNL CX Enterprise] audiences partagées. Ces audiences peuvent être utilisées dans les différentes solutions [!DNL CX Enterprise] que vous utilisez. L’export d’audiences peut être réalisé à la suite d’un ciblage dans un workflow, à l’aide d’une activité dédiée **[!UICONTROL Mise à jour d’audience partagée]**.
+  * Importez dans Adobe Campaign des audiences/segments partagés provenant de différentes solutions [!DNL CX Enterprise]. L’import d’audiences peut être réalisé depuis les listes dans Adobe Campaign.
+  * Exportez des listes sous la forme d’audiences partagées [!DNL CX Enterprise]. Ces audiences peuvent être exploitées dans les différentes solutions [!DNL CX Enterprise] que vous utilisez. L’export d’audiences peut être réalisé à la suite d’un ciblage dans un workflow, à l’aide d’une activité dédiée **[!UICONTROL Mise à jour d’audience partagée]**.
 
 L’intégration prend en charge deux types d’identifiants Adobe Experience Cloud :
 
