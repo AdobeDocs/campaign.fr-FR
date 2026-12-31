@@ -222,7 +222,7 @@ Le Panneau de Contrôle Campaign permet aux administrateurs de surveiller et de 
 | **Infrastructure** | Surveiller la capacité de stockage SFTP, suivre la configuration des sous-domaines, surveiller l’expiration des certificats SSL, gérer les listes autorisées d’adresses IP |
 | **Instance** | Afficher la version de build et les packages installés, surveiller la configuration du système, gérer les domaines externes autorisés |
 
-En savoir plus sur la surveillance des performances des Panneaux de Contrôle [1} et [Panneaux de Contrôle](https://experienceleague.adobe.com/en/docs/control-panel/using/performance-monitoring/about-performance-monitoring#_blank)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/permissions/self-service)
+En savoir plus sur la surveillance des performances des Panneaux de Contrôle [&#128279;](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/permissions/self-service)1&rbrace; et [Panneaux de Contrôle](https://experienceleague.adobe.com/en/docs/control-panel/using/performance-monitoring/about-performance-monitoring#_blank)
 
 >[!NOTE]
 >
